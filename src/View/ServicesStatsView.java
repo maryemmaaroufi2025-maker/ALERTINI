@@ -19,9 +19,7 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
-import models.Coupure;
 import models.LieuRepli;
-import models.Utilisateur;
 
 import java.time.LocalTime;
 import java.util.ArrayList;

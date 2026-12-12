@@ -1,9 +1,7 @@
 package View;
 
 import Service.LieuStatService;
-import models.Coupure;
 import models.LieuRepli;
-import models.Utilisateur;
 
 import java.util.ArrayList;
 

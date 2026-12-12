@@ -1,11 +1,9 @@
 package Service;
 
-import models.Coupure;
 import models.CoupureImprevue;
 import models.CoupureImprevueConfirmee;
 import models.CoupureOfficielle;
 import models.LieuRepli;
-import models.Utilisateur;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
