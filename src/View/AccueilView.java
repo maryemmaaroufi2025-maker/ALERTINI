@@ -2,18 +2,19 @@ package View;
 
 import Service.AppSessionService;
 import Service.NotificationService;
-import javafx.geometry.Insets;
 import javafx.scene.Parent;
+import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
+import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import models.Notification;
 
 public class AccueilView {
 
-    private final AppSessionService session;
-    private final NotificationService notificationService;
+    private final AppSessionService session;                // qui est connecté
+    private final NotificationService notificationService;  // les messages
 
     public AccueilView(AppSessionService session, NotificationService notificationService) {
         this.session = session;
@@ -21,30 +22,47 @@ public class AccueilView {
     }
 
     public Parent creer() {
-        Label bienvenue = new Label("Bonjour " + session.getNom());
-        bienvenue.setStyle("-fx-font-size: 22px; -fx-font-weight: bold;");
+        int id = session.getIdUtilisateur();   // numéro de la personne connectée
 
-        Label statut = new Label("État de votre zone : bientôt disponible");
-        Label meteo = new Label("Météo : bientôt disponible");
+        // Deux cartes côte à côte (HBox = en ligne)
+        HBox cartes = new HBox(12,
+                Style.carte(Style.texte("État de votre zone"), new Label("Bientôt disponible")),
+                Style.carte(Style.texte("Météo"), new Label("Bientôt disponible")));
 
-        int nombre = notificationService.getNonLues(session.getIdUtilisateur()).size();
-        Label compteur = new Label("Notifications non lues : " + nombre);
+        Label compteur = Style.texte("Notifications non lues : "
+                + notificationService.getNonLues(id).size());
 
-        ListView<String> liste = new ListView<>();
-        Button ouvrir = new Button("Ouvrir mes notifications");
+        ListView<String> liste = new ListView<>();   // la liste des messages
+        liste.setStyle(Style.CADRE);
+        liste.setPrefHeight(250);                    // sa hauteur
+        liste.setPlaceholder(new Label("Aucune notification affichée"));
 
-        ouvrir.setOnAction(e -> {   // ce qui se passe quand on clique
-            for (Notification n : notificationService.getNonLues(session.getIdUtilisateur())) {
-                liste.getItems().add(n.getMessage());
+        Button ouvrir = Style.boutonPrincipal("Ouvrir mes notifications");
+        ouvrir.setOnAction(e -> {                    // au clic :
+            for (Notification n : notificationService.getNonLues(id)) {
+                liste.getItems().add(n.getMessage());      // on affiche chaque message
             }
-            notificationService.marquerToutesCommeLues(session.getIdUtilisateur());
+            notificationService.marquerToutesCommeLues(id); // puis on les marque lus
             compteur.setText("Notifications non lues : 0");
-            ouvrir.setDisable(true);
+            ouvrir.setDisable(true);                        // bouton grisé
         });
 
-        VBox page = new VBox(12, bienvenue, statut, meteo, compteur, ouvrir, liste);
-        page.setPadding(new Insets(20));   // marge autour
+        HBox boutons = new HBox(10, ouvrir);         // la rangée de boutons
+
+        VBox page = new VBox(14, Style.titre("Bonjour " + session.getNom()),
+                cartes, compteur, liste, boutons);   // tout, de haut en bas
+        page.setStyle(Style.PAGE);
+
+
+        if (session.estAdmin()) {                    // seulement pour l'admin
+            Button admin = Style.boutonSecondaire("Tableau de bord");
+            admin.setOnAction(e -> {
+                Scene scene = page.getScene();       // on retient la fenêtre
+                scene.setRoot(new AdminDashboardView(notificationService,
+                        () -> scene.setRoot(creer())).creer());
+            });
+            boutons.getChildren().add(admin);
+        }
         return page;
     }
 }
-

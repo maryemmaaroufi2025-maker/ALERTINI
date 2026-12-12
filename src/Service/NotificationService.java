@@ -66,5 +66,16 @@ public class NotificationService {
             n.marquerCommeLue();
         }
     }
+    public int compterTout() { // donne un nombre entier
+        return notifications.size();// combien de messages dans la liste
+    }
+
+    public int compterNonLues() {
+        int total = 0;// on commence à zéro
+        for (Notification n : notifications) {// on regarde chaque message, un par un
+            if (!n.isLue()) total++;// "!" = pas : s'il n'est pas lu, on ajoute 1
+        }
+        return total;       // on donne le résultat
+    }
 }
 
