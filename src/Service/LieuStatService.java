@@ -18,7 +18,7 @@ public class LieuStatService {
 
     public LieuStatService() {
         this.lieux = new ArrayList<LieuRepli>();
-        chargerLieux("data/lieux_repli.csv");
+        chargerLieux("data/lieux_repli.csv.csv");
     }
 
     public void chargerLieux(String cheminFichier) {
@@ -37,7 +37,7 @@ public class LieuStatService {
                         LieuRepli l = new LieuRepli(cols[0], cols[1], cols[2], cols[3], cols[4], avecGen);
                         this.lieux.add(l);
                     } catch (IllegalArgumentException e) {
-                        System.out.println("Ligne ignorée dans lieux_repli.csv : " + e.getMessage());
+                        System.out.println("Ligne ignorée dans lieux_repli.csv.csv : " + e.getMessage());
                     }
                 }
             }
