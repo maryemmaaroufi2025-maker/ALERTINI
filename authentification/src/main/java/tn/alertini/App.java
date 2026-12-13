@@ -21,7 +21,7 @@ public class App extends Application {
     }
     public static void afficher(String vue) {
         try {
-            Scene scene = new Scene(FXMLLoader.load(App.class.getResource(vue + ".fxml")), 460, 560);
+            Scene scene = new Scene(FXMLLoader.load(App.class.getResource(vue + ".fxml")), 460, 720);
             scene.getStylesheets().add(App.class.getResource("style.css").toExternalForm());
             stage.setScene(scene);
         } catch (IOException e) { throw new UncheckedIOException(e); }

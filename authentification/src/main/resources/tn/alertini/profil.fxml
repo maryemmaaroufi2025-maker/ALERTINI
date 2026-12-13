@@ -9,6 +9,10 @@
     <ComboBox fx:id="delegation" promptText="Délégation" maxWidth="Infinity"/>
     <ComboBox fx:id="quartier" promptText="Quartier" maxWidth="Infinity"/>
     <Button text="Enregistrer" onAction="#enregistrer"/>
+    <PasswordField fx:id="ancien" promptText="Ancien mot de passe"/>
+    <PasswordField fx:id="nouveau" promptText="Nouveau mot de passe"/>
+    <PasswordField fx:id="confirmation" promptText="Confirmer le nouveau mot de passe"/>
+    <Button text="Changer le mot de passe" onAction="#changerMotDePasse"/>
     <Hyperlink text="Retour à l'accueil" onAction="#retour"/>
     <Label fx:id="message" wrapText="true"/>
 </VBox>

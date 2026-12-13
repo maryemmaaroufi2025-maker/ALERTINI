@@ -48,4 +48,18 @@ public class ProfilController {
     }
 
     @FXML private void retour() { App.afficher("accueil"); }
+
+    @FXML private PasswordField ancien, nouveau, confirmation;
+
+    @FXML private void changerMotDePasse() {
+        try {
+            new AuthService().changerMotDePasse(ancien.getText(), nouveau.getText(), confirmation.getText());
+            ancien.clear();
+            nouveau.clear();
+            confirmation.clear();
+            message.setText("Mot de passe modifié.");
+        } catch (IllegalArgumentException e) {
+            message.setText(e.getMessage());
+        }
+    }
 }

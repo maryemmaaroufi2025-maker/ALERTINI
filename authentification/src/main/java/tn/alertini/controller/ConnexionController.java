@@ -10,6 +10,7 @@ public class ConnexionController {
     @FXML private PasswordField motDePasse;
     @FXML private Label message;
 
+
     @FXML private void seConnecter() {
         try {
             new AuthService().connecter(email.getText(), motDePasse.getText());
