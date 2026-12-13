@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="tn.alertini.controller.AccueilController" spacing="10" alignment="CENTER_LEFT" styleClass="page">
+    <Label fx:id="bienvenue" styleClass="titre"/>
+    <Label fx:id="details" wrapText="true"/>
+    <Button text="Mon profil" onAction="#ouvrirProfil"/>
+    <Button text="Se déconnecter" onAction="#deconnecter"/>
+</VBox>
