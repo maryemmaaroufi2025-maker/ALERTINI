@@ -1,0 +1,6 @@
+idLieu;nom;idZone;adresse;horaires;groupeElectrogene
+L1;Bibliotheque Municipale Centre;Z1;Avenue Habib Bourguiba, Tunis;08:00-20:00;true
+L2;Cafe Coworking El Menzah;Z1;Rue Moez, El Menzah 6;07:30-23:00;true
+L3;Maison des Jeunes Ariana;Z2;Rue de la Republique, Ariana;09:00-18:00;false
+L4;Espace Culturel Sousse;Z3;Boulevard 14 Janvier, Sousse;08:30-22:00;true
+L5;Mediatheque Sfax;Z4;Avenue Majida Boulila, Sfax;08:00-19:00;false
