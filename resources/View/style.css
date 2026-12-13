@@ -1,0 +1,6 @@
+.root { -fx-font-size: 14px; -fx-background-color: #f3f8f4; }
+.page { -fx-padding: 32; }
+.titre { -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #1b5e20; }
+.button { -fx-background-color: #1b5e20; -fx-text-fill: white; -fx-padding: 9 18; }
+.button:focused { -fx-border-color: #f9a825; -fx-border-width: 2; }
+.erreur { -fx-text-fill: #b3261e; }
