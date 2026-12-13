@@ -11,7 +11,7 @@ public class AccueilController {
 
     @FXML private void initialize() {
         Utilisateur u = AuthService.getConnecte();
-        bienvenue.setText("Bonjour " + u.getNom());
+        bienvenue.setText("Bienvenue " + u.getNom());
         String texte = switch (u.getRole()) {
             case "ADMIN" -> "Espace administrateur";
             case "PARTENAIRE" -> u.getStatutCompte().equals("VALIDE") ? "Espace partenaire"
