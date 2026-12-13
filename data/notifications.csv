@@ -1,0 +1,11 @@
+idNotification;idUtilisateur;message;dateEnvoi;lue
+1;1;Coupure signalée dans votre quartier;2026-12-12T18:30:00;false
+2;1;Le courant est revenu;2026-12-11T20:00:00;true
+3;1;La coupure est confirmée dans votre quartier;2026-12-12T08:45:00;false
+4;2;La coupure est confirmée dans votre quartier;2026-12-12T08:45:00;true
+5;1;Le courant est revenu dans votre quartier;2026-12-11T20:00:00;true
+6;2;Le courant est revenu dans votre quartier;2026-12-11T20:00:00;true
+7;3;Coupure signalée dans votre quartier;2026-12-10T14:15:00;true
+8;3;Le courant est revenu dans votre quartier;2026-12-10T16:00:00;false
+9;1;Coupure programmée le 15 décembre de 9h à 11h;2026-12-09T10:00:00;false
+10;3;Attention : vous avez atteint 80 % de votre quota;2026-12-12T09:00:00;false

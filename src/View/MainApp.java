@@ -1,23 +1,33 @@
 package View;
 
+import Service.AppSessionService;
+import Service.NotificationService;
 import javafx.application.Application;
 import javafx.scene.Scene;
-import javafx.scene.control.Label;
-import javafx.scene.layout.StackPane;
 import javafx.stage.Stage;
 
 public class MainApp extends Application {
 
     @Override
-    public void start(Stage stage) {             // stage = la fenêtre
-        Label titre = new Label("Bienvenue sur Alertini");
-        StackPane racine = new StackPane(titre); // place le texte au centre
-        stage.setScene(new Scene(racine, 800, 500));
+    public void start(Stage stage) {
+        NotificationService notificationService = new NotificationService();
+        notificationService.chargerCsv();
+
+        AppSessionService session = new AppSessionService();
+        // PROVISOIRE : sera remplacé par l'écran de connexion
+        session.ouvrirSession(1, "Utilisateur test", "CITOYEN", 1);
+        //session.ouvrirSession(4, "Admin", "ADMIN", 1);
+
+        AccueilView accueil = new AccueilView(session, notificationService);
+        stage.setScene(new Scene(accueil.creer(), 800, 500));
         stage.setTitle("Alertini");
-        stage.show();                            // affiche la fenêtre
+        stage.getIcons().add(Style.imageLogo());   // notre logo dans la barre du haut
+        stage.show();
     }
 
     public static void main(String[] args) {
-        launch(args);                            // démarre JavaFX
+        launch(args);
     }
 }
+
+
