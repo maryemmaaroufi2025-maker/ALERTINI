@@ -1,8 +1,8 @@
-package tn.alertini.dao;
+package Service;
 
 import java.nio.file.Path;
 import java.util.*;
-import tn.alertini.model.Utilisateur;
+import models.Utilisateur;
 
 public class UtilisateurDAO {
     private static final Path FICHIER = Path.of("data", "utilisateurs.csv");

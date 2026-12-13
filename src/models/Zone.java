@@ -1,4 +1,4 @@
-package tn.alertini.model;
+package models;
 
 public class Zone {
     private final int idZone;

@@ -1,9 +1,9 @@
-package tn.alertini.controller;
+package View;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import tn.alertini.App;
-import tn.alertini.service.AuthService;
+import View.MainApp;
+import Service.AuthService;
 
 public class ConnexionController {
     @FXML private TextField email;
@@ -13,10 +13,10 @@ public class ConnexionController {
     @FXML private void seConnecter() {
         try {
             new AuthService().connecter(email.getText(), motDePasse.getText());
-            App.afficher("accueil");
+            MainApp.afficher("accueil");
         } catch (IllegalArgumentException e) {
             message.setText(e.getMessage());
         }
     }
-    @FXML private void ouvrirInscription() { App.afficher("inscription"); }
+    @FXML private void ouvrirInscription() { MainApp.afficher("inscription"); }
 }

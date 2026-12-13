@@ -1,8 +1,8 @@
-package tn.alertini.dao;
+package Service;
 
 import java.nio.file.Path;
 import java.util.List;
-import tn.alertini.model.Zone;
+import models.Zone;
 
 public class ZoneDAO {
     private static final Path FICHIER = Path.of("data", "zones.csv");

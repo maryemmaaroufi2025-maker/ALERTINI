@@ -81,6 +81,10 @@ public class AccueilView {
             });
             boutons.getChildren().add(admin);
         }
+        // Bouton de déconnexion
+        Button quitter = Style.boutonSecondaire("Se déconnecter");
+        quitter.setOnAction(e -> MainApp.deconnecter());   // retour à la connexion
+        boutons.getChildren().add(quitter);
         return page;
     }
 }

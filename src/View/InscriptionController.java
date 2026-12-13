@@ -1,13 +1,13 @@
-package tn.alertini.controller;
+package View;
 
 import java.util.List;
 import java.util.function.Function;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import tn.alertini.App;
-import tn.alertini.dao.ZoneDAO;
-import tn.alertini.model.Zone;
-import tn.alertini.service.AuthService;
+import View.MainApp;
+import Service.ZoneDAO;
+import models.Zone;
+import Service.AuthService;
 
 public class InscriptionController {
     @FXML private TextField nom, email;
@@ -39,10 +39,10 @@ public class InscriptionController {
             new Alert(Alert.AlertType.INFORMATION, role.getValue().equals("PARTENAIRE")
                     ? "Compte créé. Il doit être validé par un administrateur."
                     : "Compte créé. Vous pouvez vous connecter.").showAndWait();
-            App.afficher("connexion");
+            MainApp.afficher("connexion");
         } catch (IllegalArgumentException e) {
             message.setText(e.getMessage());
         }
     }
-    @FXML private void retour() { App.afficher("connexion"); }
+    @FXML private void retour() { MainApp.afficher("connexion"); }
 }

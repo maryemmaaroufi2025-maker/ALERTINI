@@ -1,7 +1,7 @@
-package tn.alertini.service;
+package Service;
 
-import tn.alertini.dao.UtilisateurDAO;
-import tn.alertini.model.*;
+import Service.UtilisateurDAO;
+import models.*;
 
 public class AuthService {
     private static Utilisateur connecte;

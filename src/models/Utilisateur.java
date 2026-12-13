@@ -1,5 +1,5 @@
-package tn.alertini.model;
-import tn.alertini.service.MotDePasse;
+package models;
+import Service.MotDePasse;
 
 public class Utilisateur {
     private final int idUtilisateur;
