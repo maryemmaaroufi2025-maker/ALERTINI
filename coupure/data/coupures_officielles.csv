@@ -1,0 +1,1022 @@
+idCoupure;idZone;debut;fin;motif
+100;4430;2026-06-01T15:45;2026-06-01T16:30;Électricité – élagage près des lignes
+101;9;2026-06-01T16:00;2026-06-01T17:15;Eau potable – nettoyage du réservoir
+102;3692;2026-06-01T16:15;2026-06-01T18:45;Électricité – entretien programmé du réseau
+103;135;2026-06-01T19:15;2026-06-01T20:15;Eau potable – nettoyage du réservoir
+104;2738;2026-06-01T19:45;2026-06-01T22:45;Électricité – modernisation des armoires de distribution
+105;2983;2026-06-02T10:45;2026-06-02T14:45;Électricité – maintenance du poste de transformation
+106;1602;2026-06-02T17:00;2026-06-02T18:15;Électricité – modernisation des armoires de distribution
+107;1913;2026-06-03T08:45;2026-06-03T10:00;Eau potable – raccordement d'un nouveau quartier
+108;3422;2026-06-03T12:15;2026-06-03T13:00;Électricité – élagage près des lignes
+109;274;2026-06-03T14:15;2026-06-03T15:15;Électricité – mise à niveau du transformateur
+110;3026;2026-06-03T14:45;2026-06-03T17:15;Inspection annuelle des installations
+111;1995;2026-06-04T06:45;2026-06-04T07:45;Eau potable – extension du réseau de distribution
+112;1365;2026-06-05T08:45;2026-06-05T12:45;Électricité – maintenance du poste de transformation
+113;2738;2026-06-05T15:30;2026-06-05T19:30;Électricité – remplacement de câbles
+114;4753;2026-06-06T08:15;2026-06-06T09:45;Électricité – remplacement de câbles
+115;1044;2026-06-06T09:30;2026-06-06T10:45;Inspection annuelle des installations
+116;4405;2026-06-06T17:00;2026-06-06T18:00;Travaux; phase 1 (câblage)
+117;3100;2026-06-06T18:00;2026-06-06T19:15;Eau potable – réparation de canalisation
+118;4246;2026-06-06T18:00;2026-06-06T19:00;Eau potable – nettoyage du réservoir
+119;4178;2026-06-06T19:00;2026-06-06T21:30;Électricité – mise à niveau du transformateur
+120;4405;2026-06-07T07:30;2026-06-07T08:45;Travaux de voirie
+121;4739;2026-06-07T09:00;2026-06-07T10:15;Eau potable – raccordement d'un nouveau quartier
+122;733;2026-06-08T09:30;2026-06-08T12:30;Eau potable – remplacement de compteurs
+123;984;2026-06-09T11:00;2026-06-09T12:00;Eau potable – raccordement d'un nouveau quartier
+124;2864;2026-06-10T09:45;2026-06-10T13:45;Électricité – remplacement de câbles
+125;3393;2026-06-11T09:15;2026-06-11T12:15;Eau potable – extension du réseau de distribution
+126;3860;2026-06-11T15:00;2026-06-11T18:00;Eau potable – nettoyage du réservoir
+127;1;2026-06-11T18:15;2026-06-11T19:00;Électricité – mise à niveau du transformateur
+128;3286;2026-06-12T07:30;2026-06-12T08:30;Électricité – remplacement de câbles
+129;1;2026-06-12T08:30;2026-06-12T09:00;Eau potable – extension du réseau de distribution
+130;903;2026-06-12T09:00;2026-06-12T12:00;Eau potable – raccordement d'un nouveau quartier
+131;3129;2026-06-12T16:00;2026-06-12T18:00;Travaux de voirie
+132;3987;2026-06-12T19:00;2026-06-12T20:30;Inspection annuelle des installations
+133;4575;2026-06-13T06:45;2026-06-13T09:15;Eau potable – nettoyage du réservoir
+134;3753;2026-06-13T11:30;2026-06-13T12:30;Électricité – maintenance du poste de transformation
+135;2844;2026-06-14T15:00;2026-06-14T17:00;Eau potable – raccordement d'un nouveau quartier
+136;3248;2026-06-15T10:30;2026-06-15T11:00;Électricité – maintenance du poste de transformation
+137;4424;2026-06-15T12:30;2026-06-15T15:00;Eau potable – nettoyage du réservoir
+138;1913;2026-06-15T14:30;2026-06-15T15:30;Eau potable – réparation de canalisation
+139;289;2026-06-15T17:30;2026-06-15T19:00;Électricité – remplacement de câbles
+140;3119;2026-06-15T18:45;2026-06-15T20:00;Électricité – élagage près des lignes
+141;2275;2026-06-15T19:30;2026-06-15T21:00;Eau potable – raccordement d'un nouveau quartier
+142;2215;2026-06-16T07:15;2026-06-16T08:45;Eau potable – raccordement d'un nouveau quartier
+143;1;2026-06-16T08:30;2026-06-16T09:30;Eau potable – extension du réseau de distribution
+144;2759;2026-06-16T09:30;2026-06-16T12:30;Eau potable – raccordement d'un nouveau quartier
+145;1465;2026-06-17T11:45;2026-06-17T13:15;Eau potable – réparation de canalisation
+146;2506;2026-06-17T12:15;2026-06-17T14:15;Eau potable – extension du réseau de distribution
+147;3569;2026-06-17T12:45;2026-06-17T16:45;Électricité – mise à niveau du transformateur
+148;1537;2026-06-17T18:30;2026-06-17T19:30;Eau potable – extension du réseau de distribution
+149;2983;2026-06-17T19:15;2026-06-17T22:15;Eau potable – nettoyage du réservoir
+150;3286;2026-06-18T06:15;2026-06-18T08:45;Eau potable – remplacement de compteurs
+151;2775;2026-06-18T08:45;2026-06-18T12:45;Électricité – modernisation des armoires de distribution
+152;1582;2026-06-18T12:15;2026-06-18T16:15;Maintenance; remplacement de fusibles
+153;1864;2026-06-18T16:45;2026-06-18T18:00;Électricité – modernisation des armoires de distribution
+154;973;2026-06-19T07:00;2026-06-19T11:00;Travaux de voirie
+155;3421;2026-06-19T09:45;2026-06-19T11:00;Eau potable – extension du réseau de distribution
+156;3289;2026-06-19T16:15;2026-06-19T17:30;Eau potable – remplacement de compteurs
+157;1150;2026-06-20T13:00;2026-06-20T15:00;Électricité – mise à niveau du transformateur
+158;3092;2026-06-21T16:15;2026-06-21T17:30;Eau potable – raccordement d'un nouveau quartier
+159;1252;2026-06-22T09:45;2026-06-22T10:15;Travaux de voirie
+160;3317;2026-06-22T13:00;2026-06-22T15:30;Travaux de voirie
+161;274;2026-06-22T15:45;2026-06-22T16:15;Électricité – élagage près des lignes
+162;4311;2026-06-23T06:00;2026-06-23T07:30;Électricité – maintenance du poste de transformation
+163;3579;2026-06-23T07:15;2026-06-23T08:00;Électricité – remplacement de câbles
+164;1491;2026-06-23T09:00;2026-06-23T09:30;Eau potable – extension du réseau de distribution
+165;636;2026-06-23T12:15;2026-06-23T15:15;Eau potable – remplacement de compteurs
+166;2735;2026-06-23T13:00;2026-06-23T15:00;Électricité – maintenance du poste de transformation
+167;3296;2026-06-23T15:15;2026-06-23T15:45;Électricité – élagage près des lignes
+168;611;2026-06-23T18:00;2026-06-23T18:30;Électricité – mise à niveau du transformateur
+169;825;2026-06-24T18:30;2026-06-24T19:30;Eau potable – nettoyage du réservoir
+170;3317;2026-06-24T18:30;2026-06-24T22:30;Électricité – élagage près des lignes
+171;2057;2026-06-25T08:00;2026-06-25T08:45;Inspection annuelle des installations
+172;1;2026-06-26T06:15;2026-06-26T06:45;Électricité – entretien programmé du réseau
+173;508;2026-06-26T07:30;2026-06-26T10:00;Électricité – maintenance du poste de transformation
+174;2995;2026-06-26T12:15;2026-06-26T14:15;Électricité – entretien programmé du réseau
+175;945;2026-06-26T19:15;2026-06-26T19:45;Électricité – maintenance du poste de transformation
+176;3711;2026-06-27T06:15;2026-06-27T09:15;Électricité – mise à niveau du transformateur
+177;3150;2026-06-27T08:45;2026-06-27T11:45;Électricité – remplacement de câbles
+178;3809;2026-06-27T09:15;2026-06-27T11:45;Eau potable – raccordement d'un nouveau quartier
+179;1;2026-06-27T10:15;2026-06-27T13:15;Eau potable – nettoyage du réservoir
+180;3142;2026-06-27T13:15;2026-06-27T15:15;Électricité – entretien programmé du réseau
+181;4708;2026-06-27T14:00;2026-06-27T14:45;Électricité – remplacement de câbles
+182;4246;2026-06-27T14:45;2026-06-27T16:45;Travaux de voirie
+183;2019;2026-06-27T16:30;2026-06-27T17:00;Électricité – mise à niveau du transformateur
+184;4311;2026-06-28T12:15;2026-06-28T14:15;Travaux de voirie
+185;2589;2026-06-29T06:45;2026-06-29T07:45;Travaux de voirie
+186;1935;2026-06-29T14:00;2026-06-29T14:30;Eau potable – remplacement de compteurs
+187;1227;2026-06-29T19:45;2026-06-29T23:45;Électricité – modernisation des armoires de distribution
+188;4479;2026-06-30T12:30;2026-06-30T13:15;Électricité – modernisation des armoires de distribution
+189;3347;2026-06-30T14:45;2026-06-30T18:45;Inspection annuelle des installations
+190;4575;2026-06-30T16:00;2026-06-30T17:30;Eau potable – réparation de canalisation
+191;3070;2026-06-30T17:00;2026-06-30T19:00;Eau potable – réparation de canalisation
+192;2895;2026-06-30T17:45;2026-06-30T18:45;Travaux de voirie
+193;2261;2026-07-01T12:00;2026-07-01T12:45;Électricité – maintenance du poste de transformation
+194;809;2026-07-01T12:30;2026-07-01T13:30;Électricité – mise à niveau du transformateur
+195;2759;2026-07-01T18:15;2026-07-01T20:45;Électricité – maintenance du poste de transformation
+196;4479;2026-07-02T10:00;2026-07-02T11:00;Électricité – modernisation des armoires de distribution
+197;3025;2026-07-02T11:00;2026-07-02T13:00;Électricité – remplacement de câbles
+198;3182;2026-07-02T19:45;2026-07-02T21:00;Eau potable – réparation de canalisation
+199;4069;2026-07-03T16:45;2026-07-03T18:15;Électricité – maintenance du poste de transformation
+200;2149;2026-07-03T17:15;2026-07-03T17:45;Eau potable – réparation de canalisation
+201;1757;2026-07-03T18:15;2026-07-03T19:15;Électricité – élagage près des lignes
+202;4309;2026-07-04T11:45;2026-07-04T13:00;Électricité – mise à niveau du transformateur
+203;3150;2026-07-05T13:00;2026-07-05T14:30;Eau potable – raccordement d'un nouveau quartier
+204;3711;2026-07-05T18:45;2026-07-05T19:15;Électricité – entretien programmé du réseau
+205;435;2026-07-06T09:15;2026-07-06T10:30;Électricité – élagage près des lignes
+206;159;2026-07-06T14:00;2026-07-06T16:30;Électricité – maintenance du poste de transformation
+207;1;2026-07-06T17:00;2026-07-06T19:30;Eau potable – nettoyage du réservoir
+208;4385;2026-07-08T08:45;2026-07-08T09:45;Eau potable – remplacement de compteurs
+209;3248;2026-07-08T10:45;2026-07-08T11:15;Inspection annuelle des installations
+210;615;2026-07-08T11:15;2026-07-08T15:15;Électricité – entretien programmé du réseau
+211;1650;2026-07-08T14:45;2026-07-08T16:45;Inspection annuelle des installations
+212;3219;2026-07-08T14:45;2026-07-08T15:30;Électricité – modernisation des armoires de distribution
+213;2820;2026-07-09T17:45;2026-07-09T20:15;Inspection annuelle des installations
+214;3126;2026-07-10T10:45;2026-07-10T12:15;Eau potable – réparation de canalisation
+215;4529;2026-07-10T11:45;2026-07-10T13:15;Eau potable – remplacement de compteurs
+216;2500;2026-07-10T19:30;2026-07-10T22:00;Travaux de voirie
+217;2643;2026-07-11T12:45;2026-07-11T15:45;Électricité – entretien programmé du réseau
+218;332;2026-07-11T15:30;2026-07-11T19:30;Travaux; phase 1 (câblage)
+219;3072;2026-07-11T18:00;2026-07-11T18:30;Électricité – élagage près des lignes
+220;1066;2026-07-13T07:15;2026-07-13T08:30;Électricité – maintenance du poste de transformation
+221;4664;2026-07-13T14:15;2026-07-13T14:45;Électricité – modernisation des armoires de distribution
+222;4500;2026-07-13T16:15;2026-07-13T18:45;Électricité – modernisation des armoires de distribution
+223;1855;2026-07-13T17:15;2026-07-13T18:30;Électricité – maintenance du poste de transformation
+224;1687;2026-07-14T16:00;2026-07-14T16:45;Eau potable – raccordement d'un nouveau quartier
+225;3289;2026-07-14T17:15;2026-07-14T18:00;Inspection annuelle des installations
+226;3323;2026-07-15T08:00;2026-07-15T11:00;Électricité – modernisation des armoires de distribution
+227;3849;2026-07-15T12:30;2026-07-15T13:45;Eau potable – réparation de canalisation
+228;1475;2026-07-15T12:45;2026-07-15T13:45;Électricité – mise à niveau du transformateur
+229;4659;2026-07-16T13:00;2026-07-16T15:30;Eau potable – réparation de canalisation
+230;790;2026-07-16T18:30;2026-07-16T19:30;Eau potable – réparation de canalisation
+231;4507;2026-07-16T18:45;2026-07-16T21:45;Travaux de voirie
+232;53;2026-07-17T14:45;2026-07-17T16:45;Électricité – modernisation des armoires de distribution
+233;544;2026-07-17T18:45;2026-07-17T19:30;Eau potable – nettoyage du réservoir
+234;703;2026-07-17T19:45;2026-07-17T20:15;Électricité – entretien programmé du réseau
+235;3109;2026-07-18T07:00;2026-07-18T07:45;Eau potable – nettoyage du réservoir
+236;1;2026-07-18T10:30;2026-07-18T12:00;Travaux de voirie
+237;638;2026-07-19T06:45;2026-07-19T10:45;Eau potable – remplacement de compteurs
+238;2328;2026-07-19T07:45;2026-07-19T11:45;Électricité – entretien programmé du réseau
+239;775;2026-07-19T11:30;2026-07-19T13:00;Maintenance; remplacement de fusibles
+240;3176;2026-07-19T12:30;2026-07-19T15:30;Eau potable – raccordement d'un nouveau quartier
+241;636;2026-07-19T15:30;2026-07-19T16:30;Eau potable – extension du réseau de distribution
+242;764;2026-07-19T19:00;2026-07-19T23:00;Eau potable – extension du réseau de distribution
+243;1936;2026-07-19T19:00;2026-07-19T19:45;Travaux de voirie
+244;2451;2026-07-19T19:00;2026-07-19T21:30;Travaux de voirie
+245;4294;2026-07-20T15:15;2026-07-20T16:45;Électricité – modernisation des armoires de distribution
+246;1854;2026-07-20T16:00;2026-07-20T20:00;Eau potable – extension du réseau de distribution
+247;1672;2026-07-20T19:30;2026-07-20T20:45;Travaux de voirie
+248;4029;2026-07-21T15:30;2026-07-21T16:15;Eau potable – remplacement de compteurs
+249;3719;2026-07-21T18:00;2026-07-21T19:30;Eau potable – remplacement de compteurs
+250;1475;2026-07-21T19:45;2026-07-21T21:15;Eau potable – nettoyage du réservoir
+251;3684;2026-07-22T14:15;2026-07-22T14:45;Eau potable – raccordement d'un nouveau quartier
+252;2525;2026-07-23T12:30;2026-07-23T13:15;Eau potable – raccordement d'un nouveau quartier
+253;611;2026-07-23T15:00;2026-07-23T18:00;Électricité – mise à niveau du transformateur
+254;3557;2026-07-23T15:45;2026-07-23T18:15;Électricité – mise à niveau du transformateur
+255;3100;2026-07-23T16:15;2026-07-23T17:15;Inspection annuelle des installations
+256;1;2026-07-23T18:00;2026-07-23T20:00;Électricité – modernisation des armoires de distribution
+257;1218;2026-07-25T06:15;2026-07-25T09:15;Eau potable – extension du réseau de distribution
+258;1555;2026-07-25T07:15;2026-07-25T08:15;Eau potable – remplacement de compteurs
+259;2842;2026-07-25T08:00;2026-07-25T08:45;Électricité – remplacement de câbles
+260;3569;2026-07-25T10:00;2026-07-25T12:00;Électricité – remplacement de câbles
+261;2884;2026-07-27T08:45;2026-07-27T09:45;Maintenance; remplacement de fusibles
+262;4529;2026-07-27T17:15;2026-07-27T21:15;Eau potable – extension du réseau de distribution
+263;3315;2026-07-27T18:30;2026-07-27T21:30;Eau potable – extension du réseau de distribution
+264;3245;2026-07-27T18:45;2026-07-27T19:30;Travaux de voirie
+265;912;2026-07-28T15:30;2026-07-28T18:00;Eau potable – remplacement de compteurs
+266;4424;2026-07-28T16:15;2026-07-28T19:15;Travaux de voirie
+267;1153;2026-07-28T17:00;2026-07-28T19:30;Électricité – mise à niveau du transformateur
+268;881;2026-07-29T15:15;2026-07-29T19:15;Électricité – modernisation des armoires de distribution
+269;4308;2026-07-29T19:30;2026-07-29T20:45;Électricité – remplacement de câbles
+270;3892;2026-07-30T09:30;2026-07-30T10:00;Électricité – élagage près des lignes
+271;1471;2026-07-30T19:45;2026-07-30T20:45;Électricité – remplacement de câbles
+272;1340;2026-07-31T06:30;2026-07-31T09:30;Inspection annuelle des installations
+273;3454;2026-07-31T07:30;2026-07-31T10:00;Travaux; phase 1 (câblage)
+274;557;2026-07-31T14:30;2026-07-31T17:30;Électricité – élagage près des lignes
+275;3627;2026-07-31T15:00;2026-07-31T15:45;Électricité – élagage près des lignes
+276;3809;2026-07-31T15:30;2026-07-31T16:00;Eau potable – extension du réseau de distribution
+277;3720;2026-08-01T06:00;2026-08-01T07:15;Eau potable – réparation de canalisation
+278;3879;2026-08-01T12:00;2026-08-01T12:30;Électricité – modernisation des armoires de distribution
+279;4029;2026-08-02T17:30;2026-08-02T20:00;Électricité – maintenance du poste de transformation
+280;3483;2026-08-03T08:30;2026-08-03T09:00;Électricité – maintenance du poste de transformation
+281;2918;2026-08-03T09:00;2026-08-03T09:30;Électricité – élagage près des lignes
+282;1;2026-08-03T18:45;2026-08-03T22:45;Électricité – élagage près des lignes
+283;2015;2026-08-03T19:15;2026-08-03T22:15;Électricité – remplacement de câbles
+284;4531;2026-08-04T06:15;2026-08-04T06:45;Électricité – élagage près des lignes
+285;1;2026-08-04T12:15;2026-08-04T13:30;Électricité – élagage près des lignes
+286;89;2026-08-04T15:15;2026-08-04T18:15;Électricité – modernisation des armoires de distribution
+287;221;2026-08-04T18:15;2026-08-04T19:45;Électricité – maintenance du poste de transformation
+288;2818;2026-08-05T06:30;2026-08-05T08:30;Eau potable – remplacement de compteurs
+289;2441;2026-08-05T11:30;2026-08-05T12:15;Électricité – maintenance du poste de transformation
+290;3942;2026-08-05T14:45;2026-08-05T17:15;Électricité – élagage près des lignes
+291;1547;2026-08-06T10:45;2026-08-06T12:45;Électricité – remplacement de câbles
+292;2308;2026-08-06T12:00;2026-08-06T12:30;Inspection annuelle des installations
+293;877;2026-08-06T16:15;2026-08-06T17:30;Électricité – modernisation des armoires de distribution
+294;1647;2026-08-06T17:45;2026-08-06T19:15;Raccordement; extension nord
+295;1084;2026-08-07T11:00;2026-08-07T12:15;Eau potable – extension du réseau de distribution
+296;559;2026-08-07T17:00;2026-08-07T17:30;Eau potable – réparation de canalisation
+297;3684;2026-08-07T17:30;2026-08-07T21:30;Eau potable – extension du réseau de distribution
+298;1384;2026-08-08T06:15;2026-08-08T08:15;Eau potable – nettoyage du réservoir
+299;460;2026-08-08T17:15;2026-08-08T19:45;Raccordement; extension nord
+300;3211;2026-08-08T18:30;2026-08-08T20:00;Eau potable – remplacement de compteurs
+301;4307;2026-08-09T11:30;2026-08-09T12:30;Eau potable – remplacement de compteurs
+302;1465;2026-08-10T13:00;2026-08-10T17:00;Électricité – élagage près des lignes
+303;1227;2026-08-10T14:30;2026-08-10T15:45;Maintenance; remplacement de fusibles
+304;2219;2026-08-11T15:00;2026-08-11T15:45;Eau potable – réparation de canalisation
+305;3851;2026-08-11T17:45;2026-08-11T18:45;Travaux de voirie
+306;856;2026-08-12T12:30;2026-08-12T13:00;Électricité – élagage près des lignes
+307;2201;2026-08-12T15:00;2026-08-12T19:00;Eau potable – remplacement de compteurs
+308;2634;2026-08-12T16:30;2026-08-12T18:00;Électricité – modernisation des armoires de distribution
+309;4317;2026-08-13T12:30;2026-08-13T15:30;Eau potable – raccordement d'un nouveau quartier
+310;893;2026-08-13T13:30;2026-08-13T14:15;Électricité – maintenance du poste de transformation
+311;882;2026-08-13T14:00;2026-08-13T14:45;Électricité – maintenance du poste de transformation
+312;2474;2026-08-13T16:00;2026-08-13T19:00;Électricité – élagage près des lignes
+313;4526;2026-08-14T06:45;2026-08-14T07:45;Électricité – entretien programmé du réseau
+314;597;2026-08-14T10:30;2026-08-14T14:30;Maintenance; remplacement de fusibles
+315;3176;2026-08-15T07:30;2026-08-15T08:00;Électricité – élagage près des lignes
+316;903;2026-08-15T11:45;2026-08-15T12:30;Eau potable – réparation de canalisation
+317;1451;2026-08-15T13:45;2026-08-15T15:45;Électricité – entretien programmé du réseau
+318;1351;2026-08-16T07:00;2026-08-16T10:00;Inspection annuelle des installations
+319;1;2026-08-16T17:45;2026-08-16T19:15;Eau potable – remplacement de compteurs
+320;4492;2026-08-17T12:30;2026-08-17T13:30;Électricité – entretien programmé du réseau
+321;535;2026-08-17T14:15;2026-08-17T16:15;Électricité – mise à niveau du transformateur
+322;985;2026-08-18T06:15;2026-08-18T06:45;Eau potable – raccordement d'un nouveau quartier
+323;2181;2026-08-19T14:15;2026-08-19T17:15;Eau potable – nettoyage du réservoir
+324;3569;2026-08-19T16:15;2026-08-19T17:30;Travaux de voirie
+325;1;2026-08-19T19:00;2026-08-19T21:30;Électricité – remplacement de câbles
+326;2553;2026-08-20T06:45;2026-08-20T08:15;Électricité – mise à niveau du transformateur
+327;3142;2026-08-20T13:30;2026-08-20T14:00;Eau potable – nettoyage du réservoir
+328;493;2026-08-20T15:15;2026-08-20T16:00;Travaux de voirie
+329;1673;2026-08-20T16:45;2026-08-20T17:15;Électricité – élagage près des lignes
+330;3417;2026-08-20T18:15;2026-08-20T21:15;Eau potable – raccordement d'un nouveau quartier
+331;1;2026-08-21T07:30;2026-08-21T09:30;Électricité – entretien programmé du réseau
+332;1998;2026-08-21T11:30;2026-08-21T14:30;Eau potable – réparation de canalisation
+333;4530;2026-08-21T19:30;2026-08-21T22:00;Eau potable – réparation de canalisation
+334;3282;2026-08-22T07:45;2026-08-22T09:15;Électricité – élagage près des lignes
+335;2296;2026-08-22T13:30;2026-08-22T16:30;Électricité – remplacement de câbles
+336;4659;2026-08-23T06:30;2026-08-23T08:30;Eau potable – réparation de canalisation
+337;1151;2026-08-23T06:45;2026-08-23T07:45;Eau potable – extension du réseau de distribution
+338;4603;2026-08-23T13:30;2026-08-23T14:30;Travaux de voirie
+339;3417;2026-08-24T10:45;2026-08-24T13:45;Électricité – maintenance du poste de transformation
+340;2158;2026-08-24T11:30;2026-08-24T12:45;Eau potable – réparation de canalisation
+341;3528;2026-08-25T06:00;2026-08-25T07:15;Électricité – remplacement de câbles
+342;3423;2026-08-25T13:45;2026-08-25T14:45;Eau potable – raccordement d'un nouveau quartier
+343;900;2026-08-25T18:30;2026-08-25T20:30;Électricité – mise à niveau du transformateur
+344;636;2026-08-25T19:00;2026-08-25T19:30;Électricité – élagage près des lignes
+345;3347;2026-08-26T18:45;2026-08-26T21:45;Électricité – élagage près des lignes
+346;3666;2026-08-27T14:15;2026-08-27T15:15;Électricité – modernisation des armoires de distribution
+347;1596;2026-08-28T07:15;2026-08-28T07:45;Électricité – maintenance du poste de transformation
+348;177;2026-08-28T15:45;2026-08-28T18:15;Électricité – entretien programmé du réseau
+349;4752;2026-08-28T16:30;2026-08-28T17:15;Eau potable – nettoyage du réservoir
+350;4217;2026-08-29T17:30;2026-08-29T19:30;Électricité – modernisation des armoires de distribution
+351;985;2026-08-30T06:15;2026-08-30T07:30;Travaux de voirie
+352;1633;2026-08-30T12:30;2026-08-30T13:15;Eau potable – réparation de canalisation
+353;3003;2026-08-31T10:15;2026-08-31T11:15;Eau potable – extension du réseau de distribution
+354;1605;2026-08-31T14:45;2026-08-31T16:15;Électricité – remplacement de câbles
+355;1650;2026-09-01T12:45;2026-09-01T13:15;Eau potable – extension du réseau de distribution
+356;790;2026-09-02T18:15;2026-09-02T20:45;Maintenance; remplacement de fusibles
+357;881;2026-09-03T18:45;2026-09-03T19:30;Électricité – maintenance du poste de transformation
+358;4569;2026-09-03T18:45;2026-09-03T21:15;Eau potable – remplacement de compteurs
+359;3875;2026-09-03T19:30;2026-09-03T22:30;Inspection annuelle des installations
+360;177;2026-09-04T12:30;2026-09-04T15:30;Eau potable – réparation de canalisation
+361;3126;2026-09-04T12:30;2026-09-04T14:00;Travaux de voirie
+362;1840;2026-09-04T13:15;2026-09-04T17:15;Électricité – maintenance du poste de transformation
+363;1293;2026-09-04T19:15;2026-09-04T20:45;Inspection annuelle des installations
+364;1678;2026-09-04T19:30;2026-09-04T23:30;Électricité – modernisation des armoires de distribution
+365;1472;2026-09-05T06:15;2026-09-05T06:45;Électricité – entretien programmé du réseau
+366;3727;2026-09-05T06:45;2026-09-05T07:45;Eau potable – nettoyage du réservoir
+367;1919;2026-09-05T07:45;2026-09-05T10:45;Électricité – mise à niveau du transformateur
+368;1687;2026-09-05T10:45;2026-09-05T11:30;Électricité – mise à niveau du transformateur
+369;3282;2026-09-05T19:00;2026-09-05T20:15;Travaux de voirie
+370;4246;2026-09-06T06:15;2026-09-06T10:15;Inspection annuelle des installations
+371;3298;2026-09-06T12:00;2026-09-06T12:45;Électricité – mise à niveau du transformateur
+372;3393;2026-09-06T13:30;2026-09-06T14:45;Inspection annuelle des installations
+373;557;2026-09-06T17:00;2026-09-06T20:00;Eau potable – remplacement de compteurs
+374;3211;2026-09-07T10:30;2026-09-07T14:30;Eau potable – raccordement d'un nouveau quartier
+375;1981;2026-09-07T17:30;2026-09-07T19:30;Électricité – mise à niveau du transformateur
+376;3129;2026-09-08T08:15;2026-09-08T08:45;Électricité – modernisation des armoires de distribution
+377;1711;2026-09-08T09:15;2026-09-08T12:15;Eau potable – remplacement de compteurs
+378;2876;2026-09-08T11:00;2026-09-08T11:45;Eau potable – réparation de canalisation
+379;4565;2026-09-08T16:30;2026-09-08T18:30;Travaux de voirie
+380;3881;2026-09-08T17:15;2026-09-08T20:15;Eau potable – remplacement de compteurs
+381;790;2026-09-09T07:45;2026-09-09T08:15;Électricité – entretien programmé du réseau
+382;615;2026-09-09T16:30;2026-09-09T17:45;Inspection annuelle des installations
+383;4507;2026-09-10T07:00;2026-09-10T10:00;Eau potable – raccordement d'un nouveau quartier
+384;2621;2026-09-10T14:30;2026-09-10T15:45;Eau potable – remplacement de compteurs
+385;3119;2026-09-10T15:00;2026-09-10T16:00;Travaux de voirie
+386;1768;2026-09-11T09:00;2026-09-11T13:00;Électricité – remplacement de câbles
+387;3498;2026-09-11T11:45;2026-09-11T13:45;Eau potable – réparation de canalisation
+388;1582;2026-09-11T14:30;2026-09-11T18:30;Électricité – mise à niveau du transformateur
+389;53;2026-09-11T18:30;2026-09-11T19:45;Électricité – remplacement de câbles
+390;1;2026-09-11T19:00;2026-09-11T20:15;Électricité – élagage près des lignes
+391;4752;2026-09-12T06:00;2026-09-12T07:00;Électricité – élagage près des lignes
+392;2684;2026-09-12T15:00;2026-09-12T15:45;Travaux de voirie
+393;2549;2026-09-12T18:15;2026-09-12T22:15;Électricité – mise à niveau du transformateur
+394;3692;2026-09-13T06:30;2026-09-13T09:30;Eau potable – extension du réseau de distribution
+395;1757;2026-09-13T10:00;2026-09-13T12:30;Eau potable – raccordement d'un nouveau quartier
+396;3298;2026-09-15T15:00;2026-09-15T19:00;Inspection annuelle des installations
+397;2261;2026-09-15T18:15;2026-09-15T21:15;Électricité – élagage près des lignes
+398;3542;2026-09-16T09:45;2026-09-16T10:45;Inspection annuelle des installations
+399;1218;2026-09-16T10:15;2026-09-16T12:15;Électricité – mise à niveau du transformateur
+400;4160;2026-09-16T10:30;2026-09-16T13:00;Eau potable – remplacement de compteurs
+401;4173;2026-09-16T14:30;2026-09-16T18:30;Eau potable – extension du réseau de distribution
+402;4677;2026-09-16T15:00;2026-09-16T16:15;Électricité – entretien programmé du réseau
+403;2231;2026-09-16T16:45;2026-09-16T19:15;Inspection annuelle des installations
+404;4724;2026-09-17T13:00;2026-09-17T16:00;Travaux; phase 1 (câblage)
+405;825;2026-09-17T16:00;2026-09-17T18:00;Électricité – élagage près des lignes
+406;1774;2026-09-18T18:00;2026-09-18T22:00;Travaux de voirie
+407;4588;2026-09-19T08:15;2026-09-19T08:45;Électricité – remplacement de câbles
+408;1518;2026-09-19T08:45;2026-09-19T09:15;Électricité – remplacement de câbles
+409;2523;2026-09-20T07:15;2026-09-20T11:15;Travaux de voirie
+410;398;2026-09-20T12:15;2026-09-20T15:15;Eau potable – remplacement de compteurs
+411;3875;2026-09-21T13:45;2026-09-21T15:00;Inspection annuelle des installations
+412;1735;2026-09-21T17:45;2026-09-21T18:30;Électricité – entretien programmé du réseau
+413;2261;2026-09-22T11:15;2026-09-22T14:15;Eau potable – réparation de canalisation
+414;2823;2026-09-22T13:45;2026-09-22T15:15;Eau potable – extension du réseau de distribution
+415;4307;2026-09-22T19:15;2026-09-22T20:00;Eau potable – réparation de canalisation
+416;298;2026-09-23T09:30;2026-09-23T10:45;Inspection annuelle des installations
+417;3108;2026-09-24T08:45;2026-09-24T11:45;Électricité – remplacement de câbles
+418;4565;2026-09-24T10:45;2026-09-24T11:30;Eau potable – raccordement d'un nouveau quartier
+419;2634;2026-09-24T17:45;2026-09-24T20:15;Inspection annuelle des installations
+420;2634;2026-09-25T11:15;2026-09-25T11:45;Eau potable – extension du réseau de distribution
+421;3775;2026-09-25T12:30;2026-09-25T16:30;Eau potable – nettoyage du réservoir
+422;2643;2026-09-25T17:15;2026-09-25T18:30;Électricité – entretien programmé du réseau
+423;1136;2026-09-25T17:45;2026-09-25T19:00;Eau potable – réparation de canalisation
+424;3644;2026-09-25T18:45;2026-09-25T19:15;Eau potable – nettoyage du réservoir
+425;163;2026-09-26T06:15;2026-09-26T09:15;Inspection annuelle des installations
+426;3765;2026-09-26T10:45;2026-09-26T11:45;Eau potable – remplacement de compteurs
+427;880;2026-09-26T14:15;2026-09-26T15:00;Eau potable – remplacement de compteurs
+428;9;2026-09-26T19:15;2026-09-26T22:15;Électricité – remplacement de câbles
+429;1672;2026-09-27T11:45;2026-09-27T12:30;Électricité – remplacement de câbles
+430;1670;2026-09-27T15:00;2026-09-27T16:00;Électricité – entretien programmé du réseau
+431;912;2026-09-28T12:15;2026-09-28T15:15;Inspection annuelle des installations
+432;2451;2026-09-28T15:15;2026-09-28T16:45;Électricité – maintenance du poste de transformation
+433;3592;2026-09-28T18:30;2026-09-28T21:30;Travaux de voirie
+434;1486;2026-09-28T19:15;2026-09-28T20:45;Électricité – remplacement de câbles
+435;608;2026-09-29T09:45;2026-09-29T11:00;Eau potable – nettoyage du réservoir
+436;202;2026-09-29T11:30;2026-09-29T12:30;Électricité – modernisation des armoires de distribution
+437;2887;2026-09-30T06:45;2026-09-30T07:15;Travaux de voirie
+438;3652;2026-09-30T09:45;2026-09-30T11:00;Électricité – élagage près des lignes
+439;4640;2026-09-30T10:15;2026-09-30T12:45;Eau potable – nettoyage du réservoir
+440;4500;2026-09-30T10:30;2026-09-30T13:30;Eau potable – réparation de canalisation
+441;2296;2026-09-30T11:15;2026-09-30T14:15;Eau potable – raccordement d'un nouveau quartier
+442;2829;2026-10-01T12:45;2026-10-01T14:45;Eau potable – réparation de canalisation
+443;1545;2026-10-01T15:15;2026-10-01T16:30;Eau potable – raccordement d'un nouveau quartier
+444;4608;2026-10-01T17:00;2026-10-01T21:00;Électricité – modernisation des armoires de distribution
+445;1028;2026-10-02T07:30;2026-10-02T08:30;Eau potable – remplacement de compteurs
+446;3295;2026-10-02T14:30;2026-10-02T17:00;Électricité – entretien programmé du réseau
+447;1602;2026-10-02T18:00;2026-10-02T21:00;Électricité – remplacement de câbles
+448;2549;2026-10-02T19:30;2026-10-02T20:15;Travaux de voirie
+449;4599;2026-10-03T11:30;2026-10-03T14:30;Eau potable – réparation de canalisation
+450;1678;2026-10-03T19:45;2026-10-03T21:15;Électricité – entretien programmé du réseau
+451;546;2026-10-04T07:45;2026-10-04T10:45;Électricité – remplacement de câbles
+452;809;2026-10-04T12:30;2026-10-04T15:30;Électricité – élagage près des lignes
+453;877;2026-10-04T16:15;2026-10-04T17:30;Travaux de voirie
+454;1076;2026-10-05T07:00;2026-10-05T09:30;Électricité – mise à niveau du transformateur
+455;1745;2026-10-05T10:45;2026-10-05T13:15;Eau potable – raccordement d'un nouveau quartier
+456;2993;2026-10-05T17:45;2026-10-05T20:15;Eau potable – remplacement de compteurs
+457;1016;2026-10-06T10:15;2026-10-06T12:45;Eau potable – réparation de canalisation
+458;490;2026-10-06T10:30;2026-10-06T12:30;Inspection annuelle des installations
+459;3241;2026-10-06T15:15;2026-10-06T16:15;Travaux de voirie
+460;4043;2026-10-06T16:30;2026-10-06T20:30;Eau potable – nettoyage du réservoir
+461;3684;2026-10-06T19:30;2026-10-06T21:00;Électricité – entretien programmé du réseau
+462;4511;2026-10-07T10:00;2026-10-07T13:00;Électricité – entretien programmé du réseau
+463;2633;2026-10-07T13:45;2026-10-07T17:45;Eau potable – réparation de canalisation
+464;1028;2026-10-07T14:00;2026-10-07T17:00;Eau potable – raccordement d'un nouveau quartier
+465;1356;2026-10-08T12:15;2026-10-08T13:30;Eau potable – nettoyage du réservoir
+466;3861;2026-10-08T16:00;2026-10-08T16:45;Électricité – entretien programmé du réseau
+467;2030;2026-10-08T16:15;2026-10-08T17:45;Électricité – mise à niveau du transformateur
+468;3690;2026-10-09T13:30;2026-10-09T16:30;Eau potable – extension du réseau de distribution
+469;1260;2026-10-09T15:15;2026-10-09T17:45;Électricité – modernisation des armoires de distribution
+470;1115;2026-10-10T09:00;2026-10-10T11:00;Eau potable – remplacement de compteurs
+471;460;2026-10-11T06:45;2026-10-11T09:45;Eau potable – raccordement d'un nouveau quartier
+472;1949;2026-10-11T16:00;2026-10-11T19:00;Eau potable – remplacement de compteurs
+473;597;2026-10-11T19:00;2026-10-11T20:15;Eau potable – remplacement de compteurs
+474;2294;2026-10-12T07:00;2026-10-12T08:00;Eau potable – remplacement de compteurs
+475;2182;2026-10-12T11:00;2026-10-12T12:00;Eau potable – réparation de canalisation
+476;111;2026-10-12T17:00;2026-10-12T20:00;Électricité – remplacement de câbles
+477;2522;2026-10-13T17:00;2026-10-13T18:30;Électricité – élagage près des lignes
+478;2621;2026-10-14T07:00;2026-10-14T10:00;Électricité – élagage près des lignes
+479;3477;2026-10-14T09:30;2026-10-14T10:45;Électricité – maintenance du poste de transformation
+480;4392;2026-10-14T17:30;2026-10-14T18:15;Eau potable – réparation de canalisation
+481;2522;2026-10-15T08:30;2026-10-15T09:15;Inspection annuelle des installations
+482;89;2026-10-15T15:30;2026-10-15T18:30;Électricité – entretien programmé du réseau
+483;3875;2026-10-15T17:00;2026-10-15T20:00;Maintenance; remplacement de fusibles
+484;685;2026-10-16T10:30;2026-10-16T13:00;Eau potable – remplacement de compteurs
+485;559;2026-10-16T13:30;2026-10-16T14:45;Électricité – remplacement de câbles
+486;100;2026-10-16T17:00;2026-10-16T18:30;Électricité – élagage près des lignes
+487;1356;2026-10-17T08:15;2026-10-17T10:45;Électricité – modernisation des armoires de distribution
+488;3108;2026-10-17T10:30;2026-10-17T12:00;Électricité – mise à niveau du transformateur
+489;1076;2026-10-17T12:15;2026-10-17T13:00;Travaux de voirie
+490;3652;2026-10-17T15:30;2026-10-17T16:30;Électricité – remplacement de câbles
+491;4094;2026-10-17T15:45;2026-10-17T17:45;Eau potable – nettoyage du réservoir
+492;4043;2026-10-18T19:15;2026-10-18T20:30;Eau potable – extension du réseau de distribution
+493;1057;2026-10-19T15:30;2026-10-19T16:45;Eau potable – extension du réseau de distribution
+494;3673;2026-10-19T16:15;2026-10-19T17:45;Eau potable – réparation de canalisation
+495;3696;2026-10-20T06:00;2026-10-20T10:00;Électricité – remplacement de câbles
+496;3100;2026-10-21T06:45;2026-10-21T07:30;Eau potable – remplacement de compteurs
+497;1;2026-10-21T07:15;2026-10-21T09:45;Eau potable – raccordement d'un nouveau quartier
+498;1013;2026-10-21T14:45;2026-10-21T15:15;Travaux de voirie
+499;4575;2026-10-21T16:00;2026-10-21T18:30;Électricité – remplacement de câbles
+500;3070;2026-10-21T16:15;2026-10-21T19:15;Électricité – remplacement de câbles
+501;1605;2026-10-22T09:45;2026-10-22T12:45;Travaux de voirie
+502;3662;2026-10-22T19:15;2026-10-22T21:15;Eau potable – extension du réseau de distribution
+503;1596;2026-10-23T09:00;2026-10-23T09:45;Électricité – élagage près des lignes
+504;1774;2026-10-23T10:30;2026-10-23T13:00;Électricité – remplacement de câbles
+505;1568;2026-10-24T13:00;2026-10-24T16:00;Électricité – mise à niveau du transformateur
+506;922;2026-10-24T15:15;2026-10-24T16:45;Électricité – remplacement de câbles
+507;1;2026-10-24T17:00;2026-10-24T19:30;Inspection annuelle des installations
+508;3163;2026-10-24T18:30;2026-10-24T19:45;Électricité – remplacement de câbles
+509;152;2026-10-25T12:45;2026-10-25T16:45;Électricité – entretien programmé du réseau
+510;4193;2026-10-25T17:00;2026-10-25T19:30;Électricité – entretien programmé du réseau
+511;585;2026-10-26T06:00;2026-10-26T08:30;Eau potable – nettoyage du réservoir
+512;2677;2026-10-26T07:30;2026-10-26T10:00;Eau potable – raccordement d'un nouveau quartier
+513;1057;2026-10-26T17:45;2026-10-26T19:15;Électricité – entretien programmé du réseau
+514;4483;2026-10-26T19:45;2026-10-26T21:00;Électricité – mise à niveau du transformateur
+515;492;2026-10-27T10:45;2026-10-27T12:15;Électricité – mise à niveau du transformateur
+516;4511;2026-10-27T12:30;2026-10-27T13:15;Eau potable – nettoyage du réservoir
+517;1;2026-10-28T08:15;2026-10-28T10:45;Électricité – entretien programmé du réseau
+518;4530;2026-10-28T08:30;2026-10-28T11:00;Électricité – remplacement de câbles
+519;2107;2026-10-28T16:30;2026-10-28T19:00;Électricité – entretien programmé du réseau
+520;4529;2026-10-29T10:30;2026-10-29T12:00;Eau potable – réparation de canalisation
+521;2191;2026-10-29T15:45;2026-10-29T16:45;Électricité – remplacement de câbles
+522;2684;2026-10-29T16:15;2026-10-29T17:00;Eau potable – réparation de canalisation
+523;3129;2026-10-30T07:15;2026-10-30T11:15;Eau potable – remplacement de compteurs
+524;3347;2026-10-30T15:15;2026-10-30T16:00;Eau potable – extension du réseau de distribution
+525;100;2026-10-30T16:15;2026-10-30T18:45;Électricité – remplacement de câbles
+526;4392;2026-10-30T17:45;2026-10-30T18:15;Électricité – remplacement de câbles
+527;893;2026-10-30T18:30;2026-10-30T19:45;Électricité – mise à niveau du transformateur
+528;3150;2026-10-30T18:45;2026-10-30T21:45;Électricité – remplacement de câbles
+529;681;2026-10-31T09:30;2026-10-31T10:45;Électricité – remplacement de câbles
+530;3241;2026-10-31T14:00;2026-10-31T14:30;Électricité – entretien programmé du réseau
+531;3851;2026-10-31T16:45;2026-10-31T19:15;Inspection annuelle des installations
+532;912;2026-11-01T19:00;2026-11-01T19:30;Eau potable – nettoyage du réservoir
+533;3905;2026-11-02T07:15;2026-11-02T08:00;Inspection annuelle des installations
+534;1;2026-11-02T08:30;2026-11-02T09:30;Inspection annuelle des installations
+535;2668;2026-11-02T10:15;2026-11-02T11:45;Électricité – élagage près des lignes
+536;1586;2026-11-02T12:15;2026-11-02T13:30;Électricité – entretien programmé du réseau
+537;221;2026-11-02T17:45;2026-11-02T18:15;Maintenance; remplacement de fusibles
+538;1688;2026-11-02T19:00;2026-11-02T19:30;Électricité – élagage près des lignes
+539;1678;2026-11-03T06:15;2026-11-03T08:45;Eau potable – raccordement d'un nouveau quartier
+540;563;2026-11-03T06:45;2026-11-03T08:45;Travaux de voirie
+541;4571;2026-11-03T07:15;2026-11-03T11:15;Électricité – élagage près des lignes
+542;1415;2026-11-03T13:45;2026-11-03T17:45;Électricité – entretien programmé du réseau
+543;3652;2026-11-03T14:00;2026-11-03T18:00;Travaux de voirie
+544;3456;2026-11-03T17:30;2026-11-03T20:00;Électricité – maintenance du poste de transformation
+545;3323;2026-11-04T09:15;2026-11-04T10:45;Électricité – maintenance du poste de transformation
+546;4592;2026-11-04T13:15;2026-11-04T15:45;Électricité – mise à niveau du transformateur
+547;1473;2026-11-04T19:30;2026-11-04T22:30;Électricité – modernisation des armoires de distribution
+548;4166;2026-11-05T07:00;2026-11-05T08:15;Eau potable – nettoyage du réservoir
+549;422;2026-11-05T07:45;2026-11-05T08:30;Électricité – mise à niveau du transformateur
+550;3490;2026-11-05T11:15;2026-11-05T12:30;Électricité – entretien programmé du réseau
+551;3146;2026-11-05T14:15;2026-11-05T17:15;Eau potable – raccordement d'un nouveau quartier
+552;2580;2026-11-06T13:30;2026-11-06T14:45;Électricité – élagage près des lignes
+553;1819;2026-11-07T11:00;2026-11-07T12:15;Travaux de voirie
+554;2633;2026-11-07T14:15;2026-11-07T15:00;Électricité – maintenance du poste de transformation
+555;1403;2026-11-07T18:00;2026-11-07T19:30;Électricité – modernisation des armoires de distribution
+556;1351;2026-11-08T06:00;2026-11-08T08:00;Eau potable – raccordement d'un nouveau quartier
+557;1403;2026-11-09T10:30;2026-11-09T13:00;Eau potable – remplacement de compteurs
+558;4677;2026-11-09T11:00;2026-11-09T13:00;Inspection annuelle des installations
+559;1714;2026-11-09T15:45;2026-11-09T16:15;Électricité – mise à niveau du transformateur
+560;2535;2026-11-09T16:30;2026-11-09T19:00;Électricité – modernisation des armoires de distribution
+561;2793;2026-11-10T11:00;2026-11-10T12:15;Électricité – remplacement de câbles
+562;2136;2026-11-10T13:00;2026-11-10T14:30;Eau potable – nettoyage du réservoir
+563;3577;2026-11-11T11:00;2026-11-11T15:00;Électricité – entretien programmé du réseau
+564;2876;2026-11-11T12:00;2026-11-11T16:00;Eau potable – nettoyage du réservoir
+565;3421;2026-11-11T12:45;2026-11-11T16:45;Électricité – remplacement de câbles
+566;4538;2026-11-11T13:15;2026-11-11T14:45;Électricité – maintenance du poste de transformation
+567;1788;2026-11-11T15:30;2026-11-11T18:00;Électricité – modernisation des armoires de distribution
+568;1491;2026-11-12T08:30;2026-11-12T11:00;Inspection annuelle des installations
+569;1136;2026-11-12T09:45;2026-11-12T11:00;Eau potable – remplacement de compteurs
+570;1555;2026-11-12T10:15;2026-11-12T12:15;Électricité – entretien programmé du réseau
+571;3792;2026-11-13T07:00;2026-11-13T08:00;Électricité – entretien programmé du réseau
+572;184;2026-11-13T11:30;2026-11-13T12:15;Inspection annuelle des installations
+573;3102;2026-11-13T13:45;2026-11-13T15:00;Électricité – élagage près des lignes
+574;4299;2026-11-13T16:45;2026-11-13T18:15;Électricité – maintenance du poste de transformation
+575;3031;2026-11-13T18:15;2026-11-13T18:45;Eau potable – réparation de canalisation
+576;963;2026-11-13T18:30;2026-11-13T19:15;Eau potable – raccordement d'un nouveau quartier
+577;1264;2026-11-13T19:00;2026-11-13T20:30;Eau potable – nettoyage du réservoir
+578;4303;2026-11-13T19:00;2026-11-13T22:00;Eau potable – raccordement d'un nouveau quartier
+579;4069;2026-11-13T19:15;2026-11-13T21:45;Eau potable – réparation de canalisation
+580;3720;2026-11-14T13:00;2026-11-14T14:15;Eau potable – réparation de canalisation
+581;3830;2026-11-14T17:45;2026-11-14T19:45;Électricité – entretien programmé du réseau
+582;378;2026-11-15T07:30;2026-11-15T08:15;Travaux de voirie
+583;2158;2026-11-15T09:30;2026-11-15T13:30;Électricité – remplacement de câbles
+584;3785;2026-11-15T10:15;2026-11-15T11:30;Eau potable – nettoyage du réservoir
+585;4646;2026-11-15T12:30;2026-11-15T14:30;Électricité – entretien programmé du réseau
+586;2884;2026-11-15T16:30;2026-11-15T17:15;Électricité – mise à niveau du transformateur
+587;1316;2026-11-15T18:00;2026-11-15T20:30;Inspection annuelle des installations
+588;1688;2026-11-15T19:15;2026-11-15T21:45;Raccordement; extension nord
+589;535;2026-11-16T09:15;2026-11-16T09:45;Eau potable – raccordement d'un nouveau quartier
+590;1522;2026-11-16T12:15;2026-11-16T13:30;Inspection annuelle des installations
+591;1788;2026-11-16T18:45;2026-11-16T21:45;Eau potable – extension du réseau de distribution
+592;880;2026-11-16T19:45;2026-11-16T22:45;Électricité – maintenance du poste de transformation
+593;3720;2026-11-18T08:45;2026-11-18T11:15;Électricité – élagage près des lignes
+594;2553;2026-11-18T09:30;2026-11-18T10:30;Eau potable – raccordement d'un nouveau quartier
+595;298;2026-11-18T13:15;2026-11-18T13:45;Électricité – remplacement de câbles
+596;2764;2026-11-19T12:45;2026-11-19T15:45;Inspection annuelle des installations
+597;2088;2026-11-20T06:15;2026-11-20T07:45;Électricité – mise à niveau du transformateur
+598;2406;2026-11-21T10:00;2026-11-21T11:00;Eau potable – réparation de canalisation
+599;1069;2026-11-22T06:30;2026-11-22T07:45;Électricité – modernisation des armoires de distribution
+600;2992;2026-11-22T06:45;2026-11-22T09:15;Eau potable – réparation de canalisation
+601;791;2026-11-23T07:00;2026-11-23T08:15;Électricité – entretien programmé du réseau
+602;508;2026-11-23T13:15;2026-11-23T14:00;Inspection annuelle des installations
+603;2966;2026-11-24T08:45;2026-11-24T10:00;Eau potable – extension du réseau de distribution
+604;815;2026-11-24T10:45;2026-11-24T13:45;Eau potable – réparation de canalisation
+605;1291;2026-11-24T14:15;2026-11-24T18:15;Inspection annuelle des installations
+606;1633;2026-11-24T15:00;2026-11-24T19:00;Électricité – remplacement de câbles
+607;4173;2026-11-24T19:00;2026-11-24T23:00;Eau potable – extension du réseau de distribution
+608;3558;2026-11-26T09:45;2026-11-26T13:45;Électricité – élagage près des lignes
+609;2294;2026-11-26T13:00;2026-11-26T15:00;Électricité – entretien programmé du réseau
+610;3456;2026-11-26T16:15;2026-11-26T16:45;Électricité – mise à niveau du transformateur
+611;1491;2026-11-26T16:45;2026-11-26T17:15;Travaux de voirie
+612;1184;2026-11-26T18:45;2026-11-26T20:15;Eau potable – nettoyage du réservoir
+613;4562;2026-11-27T06:15;2026-11-27T08:15;Électricité – élagage près des lignes
+614;1711;2026-11-27T11:00;2026-11-27T15:00;Eau potable – remplacement de compteurs
+615;1;2026-11-27T14:30;2026-11-27T15:15;Travaux; phase 1 (câblage)
+616;1415;2026-11-28T07:00;2026-11-28T10:00;Eau potable – remplacement de compteurs
+617;685;2026-11-28T11:15;2026-11-28T14:15;Électricité – entretien programmé du réseau
+618;1;2026-11-28T19:15;2026-11-28T21:15;Inspection annuelle des installations
+619;1602;2026-11-29T18:30;2026-11-29T19:30;Eau potable – extension du réseau de distribution
+620;4173;2026-11-29T18:30;2026-11-29T21:00;Électricité – entretien programmé du réseau
+621;1650;2026-11-29T19:15;2026-11-29T20:45;Électricité – élagage près des lignes
+622;2525;2026-12-01T15:30;2026-12-01T16:30;Électricité – mise à niveau du transformateur
+623;2955;2026-12-01T15:30;2026-12-01T18:00;Eau potable – réparation de canalisation
+624;612;2026-12-01T16:45;2026-12-01T17:15;Travaux de voirie
+625;4309;2026-12-01T19:00;2026-12-01T23:00;Eau potable – remplacement de compteurs
+626;1332;2026-12-02T07:15;2026-12-02T09:15;Électricité – remplacement de câbles
+627;1998;2026-12-02T09:00;2026-12-02T09:30;Eau potable – réparation de canalisation
+628;3666;2026-12-02T11:30;2026-12-02T15:30;Travaux; phase 1 (câblage)
+629;2993;2026-12-02T14:00;2026-12-02T18:00;Eau potable – extension du réseau de distribution
+630;2104;2026-12-02T16:15;2026-12-02T17:30;Électricité – modernisation des armoires de distribution
+631;2215;2026-12-03T07:30;2026-12-03T09:30;Électricité – mise à niveau du transformateur
+632;4571;2026-12-03T13:30;2026-12-03T16:30;Électricité – maintenance du poste de transformation
+633;2296;2026-12-04T16:45;2026-12-04T17:45;Travaux de voirie
+634;1632;2026-12-05T07:00;2026-12-05T10:00;Eau potable – réparation de canalisation
+635;1182;2026-12-05T09:30;2026-12-05T12:30;Inspection annuelle des installations
+636;4385;2026-12-05T15:45;2026-12-05T19:45;Électricité – entretien programmé du réseau
+637;2182;2026-12-05T19:15;2026-12-05T20:15;Électricité – entretien programmé du réseau
+638;2138;2026-12-06T12:30;2026-12-06T13:00;Électricité – élagage près des lignes
+639;2477;2026-12-06T16:15;2026-12-06T19:15;Eau potable – nettoyage du réservoir
+640;4578;2026-12-06T18:00;2026-12-06T20:30;Travaux de voirie
+641;2222;2026-12-07T06:15;2026-12-07T07:30;Électricité – mise à niveau du transformateur
+642;4655;2026-12-07T15:30;2026-12-07T18:30;Eau potable – remplacement de compteurs
+643;1;2026-12-08T06:30;2026-12-08T09:00;Électricité – entretien programmé du réseau
+644;984;2026-12-08T07:00;2026-12-08T07:45;Eau potable – raccordement d'un nouveau quartier
+645;2406;2026-12-08T07:30;2026-12-08T09:00;Électricité – modernisation des armoires de distribution
+646;546;2026-12-08T12:45;2026-12-08T14:15;Travaux de voirie
+647;9;2026-12-09T09:00;2026-12-09T09:30;Travaux; phase 1 (câblage)
+648;1356;2026-12-09T10:15;2026-12-09T11:00;Eau potable – remplacement de compteurs
+649;1198;2026-12-10T11:00;2026-12-10T13:30;Électricité – entretien programmé du réseau
+650;1;2026-12-15T11:15;2026-12-15T12:15;Eau potable – remplacement de compteurs
+651;4069;2026-12-16T09:15;2026-12-16T10:00;Électricité – entretien programmé du réseau
+652;2299;2026-12-16T19:15;2026-12-16T20:00;Eau potable – remplacement de compteurs
+653;184;2026-12-16T19:30;2026-12-16T20:30;Électricité – modernisation des armoires de distribution
+654;3711;2026-12-17T11:30;2026-12-17T12:00;Eau potable – remplacement de compteurs
+655;3690;2026-12-17T12:15;2026-12-17T13:15;Eau potable – réparation de canalisation
+656;3296;2026-12-17T14:00;2026-12-17T14:30;Électricité – modernisation des armoires de distribution
+657;3274;2026-12-17T14:45;2026-12-17T15:45;Travaux de voirie
+658;1547;2026-12-18T15:30;2026-12-18T19:30;Eau potable – nettoyage du réservoir
+659;4562;2026-12-18T17:15;2026-12-18T21:15;Eau potable – raccordement d'un nouveau quartier
+660;1472;2026-12-18T18:15;2026-12-18T18:45;Inspection annuelle des installations
+661;3979;2026-12-18T18:45;2026-12-18T22:45;Eau potable – réparation de canalisation
+662;3372;2026-12-19T09:30;2026-12-19T12:00;Eau potable – nettoyage du réservoir
+663;4594;2026-12-19T15:00;2026-12-19T15:45;Eau potable – raccordement d'un nouveau quartier
+664;274;2026-12-20T07:00;2026-12-20T11:00;Électricité – remplacement de câbles
+665;1761;2026-12-20T09:45;2026-12-20T12:15;Électricité – modernisation des armoires de distribution
+666;3666;2026-12-22T08:15;2026-12-22T10:15;Électricité – modernisation des armoires de distribution
+667;1057;2026-12-22T09:15;2026-12-22T11:45;Électricité – remplacement de câbles
+668;3718;2026-12-22T18:00;2026-12-22T18:30;Eau potable – extension du réseau de distribution
+669;1;2026-12-23T09:45;2026-12-23T10:15;Eau potable – nettoyage du réservoir
+670;4526;2026-12-23T19:45;2026-12-23T21:45;Eau potable – raccordement d'un nouveau quartier
+671;3644;2026-12-24T09:00;2026-12-24T10:00;Électricité – élagage près des lignes
+672;3592;2026-12-24T18:00;2026-12-24T18:30;Électricité – remplacement de câbles
+673;1628;2026-12-24T19:00;2026-12-24T20:15;Eau potable – nettoyage du réservoir
+674;4659;2026-12-24T19:15;2026-12-24T21:45;Eau potable – remplacement de compteurs
+675;4531;2026-12-25T11:45;2026-12-25T12:45;Eau potable – raccordement d'un nouveau quartier
+676;3246;2026-12-25T14:00;2026-12-25T18:00;Eau potable – extension du réseau de distribution
+677;3217;2026-12-26T08:45;2026-12-26T10:00;Électricité – mise à niveau du transformateur
+678;398;2026-12-26T12:30;2026-12-26T13:15;Eau potable – réparation de canalisation
+679;1198;2026-12-26T18:15;2026-12-26T20:15;Électricité – maintenance du poste de transformation
+680;1;2026-12-27T16:15;2026-12-27T18:45;Électricité – mise à niveau du transformateur
+681;3323;2026-12-28T10:00;2026-12-28T12:30;Électricité – modernisation des armoires de distribution
+682;1714;2026-12-28T11:15;2026-12-28T12:45;Électricité – entretien programmé du réseau
+683;4408;2026-12-29T15:30;2026-12-29T17:30;Électricité – entretien programmé du réseau
+684;764;2026-12-29T16:15;2026-12-29T17:15;Eau potable – nettoyage du réservoir
+685;1465;2026-12-30T12:00;2026-12-30T16:00;Eau potable – remplacement de compteurs
+686;1315;2026-12-31T07:00;2026-12-31T10:00;Eau potable – nettoyage du réservoir
+687;2665;2026-12-31T12:45;2026-12-31T16:45;Eau potable – extension du réseau de distribution
+688;4395;2026-12-31T17:00;2026-12-31T21:00;Électricité – modernisation des armoires de distribution
+689;1218;2026-12-31T18:30;2026-12-31T20:00;Eau potable – réparation de canalisation
+690;1913;2027-01-01T10:45;2027-01-01T12:15;Inspection annuelle des installations
+691;4538;2027-01-01T11:30;2027-01-01T13:30;Eau potable – réparation de canalisation
+692;2764;2027-01-01T14:15;2027-01-01T14:45;Électricité – mise à niveau du transformateur
+693;1949;2027-01-01T15:30;2027-01-01T18:00;Inspection annuelle des installations
+694;1293;2027-01-02T07:00;2027-01-02T07:30;Eau potable – extension du réseau de distribution
+695;1951;2027-01-02T09:15;2027-01-02T13:15;Électricité – remplacement de câbles
+696;3483;2027-01-02T17:15;2027-01-02T17:45;Travaux de voirie
+697;4449;2027-01-02T19:30;2027-01-02T21:30;Électricité – maintenance du poste de transformation
+698;2823;2027-01-02T19:45;2027-01-02T22:15;Électricité – remplacement de câbles
+699;1714;2027-01-03T06:45;2027-01-03T07:15;Travaux de voirie
+700;812;2027-01-03T18:15;2027-01-03T21:15;Inspection annuelle des installations
+701;486;2027-01-04T11:15;2027-01-04T12:15;Électricité – modernisation des armoires de distribution
+702;544;2027-01-04T19:30;2027-01-04T22:30;Électricité – entretien programmé du réseau
+703;4599;2027-01-05T14:45;2027-01-05T17:15;Travaux de voirie
+704;882;2027-01-07T10:30;2027-01-07T11:15;Électricité – remplacement de câbles
+705;687;2027-01-07T13:45;2027-01-07T14:15;Électricité – maintenance du poste de transformation
+706;2880;2027-01-08T19:00;2027-01-08T22:00;Électricité – maintenance du poste de transformation
+707;1167;2027-01-08T19:15;2027-01-08T22:15;Eau potable – extension du réseau de distribution
+708;4651;2027-01-09T09:15;2027-01-09T11:45;Eau potable – réparation de canalisation
+709;1151;2027-01-09T19:30;2027-01-09T20:45;Eau potable – réparation de canalisation
+710;3864;2027-01-10T11:00;2027-01-10T13:00;Eau potable – nettoyage du réservoir
+711;2308;2027-01-10T15:00;2027-01-10T17:00;Électricité – mise à niveau du transformateur
+712;3477;2027-01-11T12:15;2027-01-11T13:00;Inspection annuelle des installations
+713;2589;2027-01-12T10:45;2027-01-12T13:15;Eau potable – raccordement d'un nouveau quartier
+714;1819;2027-01-12T13:15;2027-01-12T15:45;Travaux de voirie
+715;2658;2027-01-12T13:15;2027-01-12T14:45;Travaux; phase 1 (câblage)
+716;825;2027-01-12T14:30;2027-01-12T15:15;Travaux de voirie
+717;338;2027-01-13T10:15;2027-01-13T10:45;Électricité – remplacement de câbles
+718;563;2027-01-13T10:45;2027-01-13T11:15;Travaux de voirie
+719;3332;2027-01-13T11:45;2027-01-13T12:45;Travaux de voirie
+720;388;2027-01-13T15:00;2027-01-13T19:00;Eau potable – raccordement d'un nouveau quartier
+721;486;2027-01-14T08:30;2027-01-14T10:30;Électricité – maintenance du poste de transformation
+722;2853;2027-01-14T19:15;2027-01-14T21:15;Électricité – remplacement de câbles
+723;2845;2027-01-15T06:15;2027-01-15T07:00;Eau potable – extension du réseau de distribution
+724;4402;2027-01-15T18:15;2027-01-15T19:30;Inspection annuelle des installations
+725;1457;2027-01-16T10:00;2027-01-16T10:45;Eau potable – raccordement d'un nouveau quartier
+726;1384;2027-01-17T19:00;2027-01-17T20:30;Électricité – entretien programmé du réseau
+727;3690;2027-01-19T08:45;2027-01-19T10:45;Eau potable – extension du réseau de distribution
+728;4511;2027-01-19T14:15;2027-01-19T18:15;Électricité – mise à niveau du transformateur
+729;3128;2027-01-20T14:00;2027-01-20T14:45;Électricité – maintenance du poste de transformation
+730;1994;2027-01-21T18:15;2027-01-21T19:15;Eau potable – nettoyage du réservoir
+731;1796;2027-01-21T19:00;2027-01-21T21:30;Électricité – maintenance du poste de transformation
+732;501;2027-01-22T10:45;2027-01-22T12:00;Électricité – remplacement de câbles
+733;1182;2027-01-22T18:30;2027-01-22T19:45;Eau potable – remplacement de compteurs
+734;4120;2027-01-22T19:45;2027-01-22T21:00;Électricité – élagage près des lignes
+735;2132;2027-01-23T09:30;2027-01-23T12:30;Eau potable – nettoyage du réservoir
+736;1473;2027-01-23T10:45;2027-01-23T13:15;Électricité – entretien programmé du réseau
+737;3521;2027-01-24T07:15;2027-01-24T08:00;Électricité – maintenance du poste de transformation
+738;4530;2027-01-24T08:15;2027-01-24T09:00;Eau potable – nettoyage du réservoir
+739;984;2027-01-24T16:15;2027-01-24T17:00;Eau potable – nettoyage du réservoir
+740;3052;2027-01-24T18:00;2027-01-24T19:30;Électricité – remplacement de câbles
+741;435;2027-01-25T11:00;2027-01-25T14:00;Eau potable – remplacement de compteurs
+742;2406;2027-01-25T16:00;2027-01-25T16:45;Inspection annuelle des installations
+743;2549;2027-01-26T13:45;2027-01-26T15:15;Électricité – mise à niveau du transformateur
+744;4392;2027-01-26T15:00;2027-01-26T17:30;Électricité – entretien programmé du réseau
+745;1167;2027-01-26T17:15;2027-01-26T18:45;Électricité – mise à niveau du transformateur
+746;2665;2027-01-27T17:30;2027-01-27T20:30;Électricité – modernisation des armoires de distribution
+747;4480;2027-01-28T07:30;2027-01-28T08:45;Électricité – élagage près des lignes
+748;4193;2027-01-28T08:45;2027-01-28T09:30;Maintenance; remplacement de fusibles
+749;3592;2027-01-28T11:00;2027-01-28T11:45;Eau potable – remplacement de compteurs
+750;3504;2027-01-28T13:45;2027-01-28T16:45;Eau potable – extension du réseau de distribution
+751;1293;2027-01-28T15:00;2027-01-28T19:00;Eau potable – remplacement de compteurs
+752;3775;2027-01-28T16:00;2027-01-28T17:15;Travaux de voirie
+753;398;2027-01-28T17:30;2027-01-28T18:45;Travaux; phase 1 (câblage)
+754;3010;2027-01-28T17:30;2027-01-28T20:30;Maintenance; remplacement de fusibles
+755;1468;2027-01-28T18:45;2027-01-28T20:00;Électricité – modernisation des armoires de distribution
+756;893;2027-01-29T19:45;2027-01-29T20:15;Eau potable – raccordement d'un nouveau quartier
+757;3727;2027-01-30T12:30;2027-01-30T13:45;Eau potable – réparation de canalisation
+758;4036;2027-01-30T16:00;2027-01-30T16:45;Maintenance; remplacement de fusibles
+759;2064;2027-02-01T06:45;2027-02-01T10:45;Électricité – mise à niveau du transformateur
+760;4006;2027-02-01T09:00;2027-02-01T10:00;Eau potable – réparation de canalisation
+761;1908;2027-02-01T10:00;2027-02-01T10:30;Eau potable – réparation de canalisation
+762;3673;2027-02-01T10:00;2027-02-01T11:00;Travaux de voirie
+763;472;2027-02-01T14:30;2027-02-01T16:30;Électricité – modernisation des armoires de distribution
+764;1786;2027-02-03T11:00;2027-02-03T11:45;Électricité – élagage près des lignes
+765;1501;2027-02-03T12:00;2027-02-03T13:15;Travaux de voirie
+766;4317;2027-02-04T08:45;2027-02-04T09:30;Travaux de voirie
+767;880;2027-02-04T13:15;2027-02-04T13:45;Eau potable – raccordement d'un nouveau quartier
+768;2759;2027-02-04T16:45;2027-02-04T17:30;Eau potable – réparation de canalisation
+769;2174;2027-02-05T16:15;2027-02-05T16:45;Électricité – maintenance du poste de transformation
+770;1647;2027-02-05T16:30;2027-02-05T18:30;Électricité – élagage près des lignes
+771;3696;2027-02-06T09:15;2027-02-06T13:15;Électricité – mise à niveau du transformateur
+772;1999;2027-02-06T17:45;2027-02-06T18:15;Inspection annuelle des installations
+773;2242;2027-02-07T06:00;2027-02-07T07:30;Eau potable – raccordement d'un nouveau quartier
+774;2775;2027-02-07T08:30;2027-02-07T12:30;Eau potable – extension du réseau de distribution
+775;2132;2027-02-07T09:30;2027-02-07T10:45;Électricité – modernisation des armoires de distribution
+776;260;2027-02-07T14:45;2027-02-07T15:30;Inspection annuelle des installations
+777;1403;2027-02-09T17:30;2027-02-09T21:30;Électricité – mise à niveau du transformateur
+778;1136;2027-02-10T06:00;2027-02-10T08:30;Électricité – remplacement de câbles
+779;3696;2027-02-10T08:15;2027-02-10T09:30;Eau potable – nettoyage du réservoir
+780;1745;2027-02-10T12:00;2027-02-10T12:30;Eau potable – extension du réseau de distribution
+781;4133;2027-02-10T13:45;2027-02-10T14:45;Eau potable – remplacement de compteurs
+782;1951;2027-02-11T07:00;2027-02-11T08:15;Électricité – mise à niveau du transformateur
+783;2057;2027-02-11T12:45;2027-02-11T15:45;Eau potable – nettoyage du réservoir
+784;3477;2027-02-11T15:30;2027-02-11T16:30;Travaux de voirie
+785;4408;2027-02-12T08:30;2027-02-12T12:30;Inspection annuelle des installations
+786;1578;2027-02-12T09:15;2027-02-12T10:00;Électricité – remplacement de câbles
+787;1291;2027-02-13T08:30;2027-02-13T10:00;Électricité – entretien programmé du réseau
+788;388;2027-02-13T10:15;2027-02-13T13:15;Inspection annuelle des installations
+789;2724;2027-02-13T12:00;2027-02-13T14:30;Électricité – entretien programmé du réseau
+790;2966;2027-02-13T14:00;2027-02-13T15:30;Électricité – élagage près des lignes
+791;1;2027-02-13T14:15;2027-02-13T15:30;Travaux de voirie
+792;3211;2027-02-13T17:15;2027-02-13T19:45;Travaux de voirie
+793;4424;2027-02-13T19:00;2027-02-13T19:45;Électricité – maintenance du poste de transformation
+794;1605;2027-02-14T08:15;2027-02-14T12:15;Électricité – maintenance du poste de transformation
+795;544;2027-02-14T12:00;2027-02-14T14:00;Eau potable – réparation de canalisation
+796;79;2027-02-14T12:15;2027-02-14T15:15;Inspection annuelle des installations
+797;2668;2027-02-14T18:00;2027-02-14T22:00;Eau potable – raccordement d'un nouveau quartier
+798;3146;2027-02-15T07:15;2027-02-15T08:15;Électricité – élagage près des lignes
+799;2552;2027-02-15T08:00;2027-02-15T10:00;Électricité – remplacement de câbles
+800;4592;2027-02-15T09:30;2027-02-15T11:30;Électricité – modernisation des armoires de distribution
+801;2474;2027-02-15T12:30;2027-02-15T13:00;Eau potable – raccordement d'un nouveau quartier
+802;3072;2027-02-15T17:15;2027-02-15T18:30;Électricité – élagage près des lignes
+803;2311;2027-02-16T06:00;2027-02-16T06:30;Eau potable – nettoyage du réservoir
+804;2295;2027-02-16T09:15;2027-02-16T09:45;Électricité – remplacement de câbles
+805;1264;2027-02-16T17:15;2027-02-16T19:15;Eau potable – nettoyage du réservoir
+806;681;2027-02-16T19:00;2027-02-16T19:45;Eau potable – nettoyage du réservoir
+807;4309;2027-02-17T10:15;2027-02-17T14:15;Eau potable – remplacement de compteurs
+808;945;2027-02-17T13:45;2027-02-17T14:30;Inspection annuelle des installations
+809;3579;2027-02-17T19:30;2027-02-17T21:00;Électricité – modernisation des armoires de distribution
+810;3552;2027-02-19T11:00;2027-02-19T15:00;Raccordement; extension nord
+811;4480;2027-02-19T14:30;2027-02-19T17:30;Électricité – entretien programmé du réseau
+812;2816;2027-02-19T15:00;2027-02-19T16:30;Électricité – maintenance du poste de transformation
+813;3719;2027-02-19T17:30;2027-02-19T18:45;Électricité – maintenance du poste de transformation
+814;2823;2027-02-20T09:30;2027-02-20T13:30;Électricité – modernisation des armoires de distribution
+815;2399;2027-02-20T13:15;2027-02-20T14:45;Eau potable – extension du réseau de distribution
+816;3423;2027-02-20T19:30;2027-02-20T21:30;Inspection annuelle des installations
+817;856;2027-02-21T16:00;2027-02-21T16:30;Électricité – maintenance du poste de transformation
+818;3241;2027-02-21T18:00;2027-02-21T22:00;Électricité – mise à niveau du transformateur
+819;3060;2027-02-22T18:45;2027-02-22T19:15;Eau potable – extension du réseau de distribution
+820;4452;2027-02-22T19:30;2027-02-22T21:30;Électricité – maintenance du poste de transformation
+821;2294;2027-02-23T12:00;2027-02-23T14:30;Eau potable – nettoyage du réservoir
+822;2643;2027-02-23T15:00;2027-02-23T16:00;Travaux de voirie
+823;2215;2027-02-23T18:30;2027-02-23T19:00;Eau potable – nettoyage du réservoir
+824;3785;2027-02-24T08:15;2027-02-24T09:00;Eau potable – réparation de canalisation
+825;2665;2027-02-24T12:30;2027-02-24T13:15;Eau potable – réparation de canalisation
+826;1483;2027-02-24T14:00;2027-02-24T15:30;Eau potable – remplacement de compteurs
+827;585;2027-02-24T14:45;2027-02-24T16:15;Eau potable – raccordement d'un nouveau quartier
+828;135;2027-02-24T15:00;2027-02-24T16:00;Eau potable – réparation de canalisation
+829;1472;2027-02-24T18:30;2027-02-24T19:00;Eau potable – nettoyage du réservoir
+830;2552;2027-02-25T07:00;2027-02-25T11:00;Eau potable – raccordement d'un nouveau quartier
+831;1486;2027-02-25T09:15;2027-02-25T10:15;Eau potable – extension du réseau de distribution
+832;3864;2027-02-25T14:15;2027-02-25T18:15;Électricité – remplacement de câbles
+833;1346;2027-02-25T15:00;2027-02-25T16:30;Eau potable – extension du réseau de distribution
+834;388;2027-02-25T16:15;2027-02-25T17:15;Eau potable – raccordement d'un nouveau quartier
+835;4285;2027-02-25T16:15;2027-02-25T16:45;Électricité – modernisation des armoires de distribution
+836;2649;2027-02-26T19:45;2027-02-26T21:15;Électricité – élagage près des lignes
+837;1;2027-02-27T08:00;2027-02-27T12:00;Eau potable – raccordement d'un nouveau quartier
+838;4754;2027-02-27T12:15;2027-02-27T13:45;Électricité – entretien programmé du réseau
+839;2918;2027-02-27T13:15;2027-02-27T15:45;Travaux de voirie
+840;775;2027-02-27T14:30;2027-02-27T17:30;Maintenance; remplacement de fusibles
+841;3615;2027-02-27T19:45;2027-02-27T21:45;Eau potable – raccordement d'un nouveau quartier
+842;1711;2027-02-28T07:00;2027-02-28T09:00;Électricité – modernisation des armoires de distribution
+843;4538;2027-02-28T12:15;2027-02-28T14:15;Inspection annuelle des installations
+844;1028;2027-02-28T13:00;2027-02-28T17:00;Eau potable – réparation de canalisation
+845;3552;2027-02-28T14:15;2027-02-28T15:30;Eau potable – remplacement de compteurs
+846;4006;2027-02-28T14:45;2027-02-28T15:30;Eau potable – raccordement d'un nouveau quartier
+847;3224;2027-03-01T11:30;2027-03-01T12:00;Électricité – mise à niveau du transformateur
+848;3417;2027-03-01T14:45;2027-03-01T16:00;Raccordement; extension nord
+849;3860;2027-03-01T19:00;2027-03-01T20:00;Eau potable – réparation de canalisation
+850;4308;2027-03-02T11:30;2027-03-02T15:30;Eau potable – extension du réseau de distribution
+851;1501;2027-03-02T11:45;2027-03-02T14:45;Eau potable – réparation de canalisation
+852;3217;2027-03-02T14:30;2027-03-02T16:30;Inspection annuelle des installations
+853;3943;2027-03-02T14:30;2027-03-02T16:00;Travaux de voirie
+854;1547;2027-03-02T18:15;2027-03-02T19:00;Eau potable – remplacement de compteurs
+855;915;2027-03-03T11:00;2027-03-03T14:00;Eau potable – réparation de canalisation
+856;1000;2027-03-03T12:00;2027-03-03T14:30;Eau potable – raccordement d'un nouveau quartier
+857;1747;2027-03-03T17:30;2027-03-03T21:30;Travaux de voirie
+858;2764;2027-03-04T09:00;2027-03-04T10:00;Électricité – élagage près des lignes
+859;4210;2027-03-04T12:30;2027-03-04T14:30;Eau potable – raccordement d'un nouveau quartier
+860;1673;2027-03-05T09:30;2027-03-05T10:45;Eau potable – remplacement de compteurs
+861;3504;2027-03-05T16:45;2027-03-05T19:45;Travaux; phase 1 (câblage)
+862;4385;2027-03-06T10:45;2027-03-06T12:15;Travaux de voirie
+863;1972;2027-03-06T13:15;2027-03-06T15:15;Eau potable – remplacement de compteurs
+864;3289;2027-03-06T18:15;2027-03-06T21:15;Eau potable – extension du réseau de distribution
+865;3119;2027-03-06T19:45;2027-03-06T20:30;Travaux de voirie
+866;4471;2027-03-07T10:15;2027-03-07T13:15;Électricité – élagage près des lignes
+867;2658;2027-03-07T14:15;2027-03-07T17:15;Travaux de voirie
+868;177;2027-03-08T06:15;2027-03-08T08:15;Électricité – maintenance du poste de transformation
+869;1468;2027-03-09T09:30;2027-03-09T10:30;Eau potable – réparation de canalisation
+870;2945;2027-03-09T13:45;2027-03-09T14:30;Eau potable – réparation de canalisation
+871;153;2027-03-10T06:00;2027-03-10T07:15;Eau potable – nettoyage du réservoir
+872;3026;2027-03-10T07:15;2027-03-10T08:30;Travaux de voirie
+873;2801;2027-03-10T09:15;2027-03-10T11:15;Eau potable – extension du réseau de distribution
+874;1;2027-03-10T12:30;2027-03-10T16:30;Eau potable – raccordement d'un nouveau quartier
+875;1768;2027-03-10T18:00;2027-03-10T19:15;Eau potable – remplacement de compteurs
+876;2956;2027-03-11T07:00;2027-03-11T09:00;Eau potable – réparation de canalisation
+877;3785;2027-03-11T11:15;2027-03-11T12:45;Électricité – entretien programmé du réseau
+878;1761;2027-03-12T08:15;2027-03-12T09:45;Inspection annuelle des installations
+879;1936;2027-03-12T18:45;2027-03-12T20:15;Travaux de voirie
+880;2399;2027-03-13T06:30;2027-03-13T08:00;Eau potable – réparation de canalisation
+881;3072;2027-03-13T11:15;2027-03-13T12:45;Électricité – maintenance du poste de transformation
+882;1;2027-03-14T18:00;2027-03-14T19:00;Électricité – remplacement de câbles
+883;615;2027-03-14T18:30;2027-03-14T19:30;Eau potable – réparation de canalisation
+884;1922;2027-03-15T12:45;2027-03-15T13:30;Travaux; phase 1 (câblage)
+885;1840;2027-03-15T14:45;2027-03-15T16:15;Eau potable – nettoyage du réservoir
+886;597;2027-03-15T15:30;2027-03-15T17:30;Électricité – élagage près des lignes
+887;1637;2027-03-16T10:00;2027-03-16T11:00;Électricité – modernisation des armoires de distribution
+888;4299;2027-03-16T11:00;2027-03-16T13:30;Électricité – mise à niveau du transformateur
+889;2983;2027-03-16T12:00;2027-03-16T14:00;Eau potable – remplacement de compteurs
+890;2117;2027-03-16T15:15;2027-03-16T15:45;Eau potable – raccordement d'un nouveau quartier
+891;4578;2027-03-17T09:15;2027-03-17T11:15;Eau potable – nettoyage du réservoir
+892;2816;2027-03-17T11:30;2027-03-17T12:00;Eau potable – réparation de canalisation
+893;490;2027-03-17T19:00;2027-03-17T23:00;Travaux de voirie
+894;4369;2027-03-18T11:45;2027-03-18T14:45;Électricité – remplacement de câbles
+895;3124;2027-03-18T13:00;2027-03-18T14:30;Raccordement; extension nord
+896;3579;2027-03-18T17:00;2027-03-18T19:00;Inspection annuelle des installations
+897;2589;2027-03-19T09:15;2027-03-19T13:15;Travaux de voirie
+898;3490;2027-03-19T14:15;2027-03-19T14:45;Électricité – modernisation des armoires de distribution
+899;378;2027-03-19T16:30;2027-03-19T17:15;Électricité – remplacement de câbles
+900;260;2027-03-19T17:15;2027-03-19T19:15;Électricité – élagage près des lignes
+901;2149;2027-03-19T17:15;2027-03-19T18:45;Électricité – remplacement de câbles
+902;1332;2027-03-19T17:45;2027-03-19T21:45;Eau potable – remplacement de compteurs
+903;1153;2027-03-20T06:15;2027-03-20T06:45;Eau potable – remplacement de compteurs
+904;3790;2027-03-20T14:00;2027-03-20T16:30;Eau potable – nettoyage du réservoir
+905;1084;2027-03-20T16:15;2027-03-20T17:30;Travaux de voirie
+906;486;2027-03-21T07:15;2027-03-21T08:15;Électricité – mise à niveau du transformateur
+907;1628;2027-03-21T10:45;2027-03-21T11:45;Eau potable – raccordement d'un nouveau quartier
+908;3031;2027-03-21T11:00;2027-03-21T13:00;Eau potable – nettoyage du réservoir
+909;3336;2027-03-21T13:00;2027-03-21T13:30;Électricité – mise à niveau du transformateur
+910;3736;2027-03-22T06:30;2027-03-22T07:45;Eau potable – extension du réseau de distribution
+911;3993;2027-03-22T11:00;2027-03-22T11:30;Eau potable – extension du réseau de distribution
+912;4754;2027-03-22T13:00;2027-03-22T14:30;Travaux de voirie
+913;3025;2027-03-22T15:30;2027-03-22T16:30;Travaux; phase 1 (câblage)
+914;3126;2027-03-23T07:15;2027-03-23T08:30;Électricité – remplacement de câbles
+915;1735;2027-03-23T09:45;2027-03-23T12:45;Eau potable – raccordement d'un nouveau quartier
+916;1227;2027-03-23T11:45;2027-03-23T13:00;Maintenance; remplacement de fusibles
+917;69;2027-03-23T17:15;2027-03-23T19:15;Électricité – remplacement de câbles
+918;2658;2027-03-25T08:15;2027-03-25T12:15;Eau potable – remplacement de compteurs
+919;2154;2027-03-25T17:00;2027-03-25T20:00;Raccordement; extension nord
+920;2724;2027-03-25T18:30;2027-03-25T19:00;Eau potable – extension du réseau de distribution
+921;3142;2027-03-27T07:00;2027-03-27T10:00;Eau potable – nettoyage du réservoir
+922;4603;2027-03-27T08:30;2027-03-27T11:30;Électricité – maintenance du poste de transformation
+923;973;2027-03-27T09:45;2027-03-27T11:45;Eau potable – extension du réseau de distribution
+924;812;2027-03-27T15:15;2027-03-27T16:45;Eau potable – nettoyage du réservoir
+925;1;2027-03-28T08:45;2027-03-28T12:45;Électricité – modernisation des armoires de distribution
+926;4210;2027-03-28T18:45;2027-03-28T19:45;Électricité – élagage près des lignes
+927;3298;2027-03-29T12:00;2027-03-29T15:00;Eau potable – raccordement d'un nouveau quartier
+928;3692;2027-03-29T14:15;2027-03-29T18:15;Électricité – mise à niveau du transformateur
+929;3736;2027-03-30T08:15;2027-03-30T09:45;Inspection annuelle des installations
+930;3662;2027-03-30T12:15;2027-03-30T16:15;Eau potable – réparation de canalisation
+931;1291;2027-03-30T17:45;2027-03-30T18:30;Électricité – maintenance du poste de transformation
+932;1237;2027-03-30T18:30;2027-03-30T20:00;Électricité – élagage près des lignes
+933;1486;2027-04-01T14:45;2027-04-01T15:30;Eau potable – raccordement d'un nouveau quartier
+934;387;2027-04-01T19:15;2027-04-01T20:15;Eau potable – raccordement d'un nouveau quartier
+935;2552;2027-04-02T06:00;2027-04-02T07:30;Électricité – modernisation des armoires de distribution
+936;1819;2027-04-02T19:00;2027-04-02T21:00;Eau potable – nettoyage du réservoir
+937;1522;2027-04-03T08:00;2027-04-03T10:30;Travaux de voirie
+938;1332;2027-04-03T08:30;2027-04-03T09:45;Eau potable – raccordement d'un nouveau quartier
+939;2580;2027-04-03T17:00;2027-04-03T21:00;Inspection annuelle des installations
+940;2201;2027-04-04T07:00;2027-04-04T07:45;Électricité – maintenance du poste de transformation
+941;3804;2027-04-04T10:45;2027-04-04T13:45;Inspection annuelle des installations
+942;764;2027-04-04T11:00;2027-04-04T11:30;Électricité – élagage près des lignes
+943;3456;2027-04-04T12:15;2027-04-04T12:45;Électricité – entretien programmé du réseau
+944;1864;2027-04-04T14:15;2027-04-04T16:45;Eau potable – remplacement de compteurs
+945;2015;2027-04-04T14:15;2027-04-04T15:45;Électricité – remplacement de câbles
+946;4160;2027-04-04T17:15;2027-04-04T20:15;Eau potable – extension du réseau de distribution
+947;1451;2027-04-04T17:30;2027-04-04T19:30;Eau potable – réparation de canalisation
+948;904;2027-04-05T15:30;2027-04-05T16:15;Travaux de voirie
+949;2955;2027-04-06T12:00;2027-04-06T12:30;Eau potable – remplacement de compteurs
+950;1402;2027-04-06T14:15;2027-04-06T15:30;Travaux de voirie
+951;1545;2027-04-06T19:30;2027-04-06T22:30;Inspection annuelle des installations
+952;3504;2027-04-07T07:15;2027-04-07T08:15;Eau potable – raccordement d'un nouveau quartier
+953;1621;2027-04-07T10:15;2027-04-07T11:15;Eau potable – raccordement d'un nouveau quartier
+954;2219;2027-04-07T11:45;2027-04-07T14:15;Électricité – mise à niveau du transformateur
+955;2330;2027-04-07T14:15;2027-04-07T15:45;Eau potable – remplacement de compteurs
+956;2580;2027-04-07T19:30;2027-04-07T20:45;Inspection annuelle des installations
+957;2054;2027-04-08T11:15;2027-04-08T12:45;Eau potable – extension du réseau de distribution
+958;563;2027-04-08T17:15;2027-04-08T21:15;Électricité – entretien programmé du réseau
+959;2734;2027-04-09T08:00;2027-04-09T09:30;Électricité – remplacement de câbles
+960;4408;2027-04-09T08:30;2027-04-09T09:15;Électricité – maintenance du poste de transformation
+961;260;2027-04-09T11:15;2027-04-09T12:15;Électricité – modernisation des armoires de distribution
+962;3295;2027-04-09T12:00;2027-04-09T13:00;Électricité – maintenance du poste de transformation
+963;1757;2027-04-09T17:30;2027-04-09T18:15;Électricité – mise à niveau du transformateur
+964;818;2027-04-10T10:00;2027-04-10T11:00;Eau potable – nettoyage du réservoir
+965;2585;2027-04-10T11:45;2027-04-10T12:45;Maintenance; remplacement de fusibles
+966;153;2027-04-10T15:00;2027-04-10T18:00;Électricité – modernisation des armoires de distribution
+967;2182;2027-04-11T08:30;2027-04-11T09:00;Électricité – élagage près des lignes
+968;632;2027-04-11T08:45;2027-04-11T09:15;Eau potable – remplacement de compteurs
+969;3979;2027-04-11T13:00;2027-04-11T14:30;Travaux de voirie
+970;2738;2027-04-11T14:00;2027-04-11T14:45;Travaux de voirie
+971;659;2027-04-11T19:45;2027-04-11T21:15;Électricité – modernisation des armoires de distribution
+972;3943;2027-04-12T06:45;2027-04-12T08:45;Électricité – mise à niveau du transformateur
+973;881;2027-04-12T12:00;2027-04-12T13:30;Électricité – mise à niveau du transformateur
+974;4217;2027-04-12T12:00;2027-04-12T14:30;Électricité – remplacement de câbles
+975;4043;2027-04-12T16:15;2027-04-12T16:45;Électricité – modernisation des armoires de distribution
+976;1013;2027-04-12T18:45;2027-04-12T20:00;Eau potable – raccordement d'un nouveau quartier
+977;2086;2027-04-12T19:45;2027-04-12T20:15;Eau potable – remplacement de compteurs
+978;1415;2027-04-14T15:15;2027-04-14T15:45;Électricité – élagage près des lignes
+979;1621;2027-04-14T16:15;2027-04-14T17:45;Électricité – remplacement de câbles
+980;1382;2027-04-15T19:15;2027-04-15T20:00;Électricité – mise à niveau du transformateur
+981;152;2027-04-16T07:30;2027-04-16T08:00;Eau potable – remplacement de compteurs
+982;945;2027-04-16T09:30;2027-04-16T10:30;Électricité – mise à niveau du transformateur
+983;2030;2027-04-16T09:30;2027-04-16T10:30;Eau potable – nettoyage du réservoir
+984;4405;2027-04-16T10:15;2027-04-16T12:15;Eau potable – réparation de canalisation
+985;2295;2027-04-16T13:00;2027-04-16T14:00;Eau potable – nettoyage du réservoir
+986;4664;2027-04-16T17:45;2027-04-16T19:15;Inspection annuelle des installations
+987;4640;2027-04-17T07:45;2027-04-17T10:15;Électricité – modernisation des armoires de distribution
+988;1066;2027-04-17T10:00;2027-04-17T11:00;Eau potable – nettoyage du réservoir
+989;1384;2027-04-17T13:45;2027-04-17T17:45;Eau potable – remplacement de compteurs
+990;4569;2027-04-17T19:30;2027-04-17T20:30;Électricité – mise à niveau du transformateur
+991;4229;2027-04-18T07:30;2027-04-18T10:00;Électricité – remplacement de câbles
+992;2553;2027-04-18T08:30;2027-04-18T12:30;Électricité – maintenance du poste de transformation
+993;3542;2027-04-18T08:30;2027-04-18T12:30;Électricité – mise à niveau du transformateur
+994;1854;2027-04-18T11:15;2027-04-18T12:15;Eau potable – extension du réseau de distribution
+995;2668;2027-04-18T12:15;2027-04-18T13:45;Eau potable – remplacement de compteurs
+996;1264;2027-04-18T12:30;2027-04-18T15:30;Eau potable – raccordement d'un nouveau quartier
+997;2043;2027-04-18T14:00;2027-04-18T16:30;Électricité – élagage près des lignes
+998;1150;2027-04-18T15:30;2027-04-18T16:15;Maintenance; remplacement de fusibles
+999;2506;2027-04-18T16:00;2027-04-18T17:00;Travaux de voirie
+1000;3490;2027-04-19T11:30;2027-04-19T14:00;Travaux de voirie
+1001;3892;2027-04-19T15:30;2027-04-19T16:45;Électricité – modernisation des armoires de distribution
+1002;53;2027-04-19T16:30;2027-04-19T19:30;Eau potable – nettoyage du réservoir
+1003;4599;2027-04-19T17:30;2027-04-19T18:15;Électricité – maintenance du poste de transformation
+1004;1066;2027-04-20T06:30;2027-04-20T09:30;Inspection annuelle des installations
+1005;3124;2027-04-20T10:00;2027-04-20T13:00;Électricité – entretien programmé du réseau
+1006;1864;2027-04-20T15:30;2027-04-20T16:00;Électricité – élagage près des lignes
+1007;1578;2027-04-20T18:00;2027-04-20T20:00;Électricité – modernisation des armoires de distribution
+1008;1854;2027-04-21T07:15;2027-04-21T11:15;Électricité – mise à niveau du transformateur
+1009;1000;2027-04-21T10:45;2027-04-21T12:15;Inspection annuelle des installations
+1010;4592;2027-04-21T12:00;2027-04-21T14:30;Électricité – mise à niveau du transformateur
+1011;3849;2027-04-21T14:00;2027-04-21T16:00;Électricité – remplacement de câbles
+1012;2394;2027-04-21T17:15;2027-04-21T19:15;Électricité – maintenance du poste de transformation
+1013;135;2027-04-22T08:15;2027-04-22T12:15;Eau potable – remplacement de compteurs
+1014;4571;2027-04-22T11:00;2027-04-22T12:00;Électricité – mise à niveau du transformateur
+1015;3804;2027-04-22T11:30;2027-04-22T13:30;Eau potable – réparation de canalisation
+1016;1084;2027-04-22T18:00;2027-04-22T18:30;Eau potable – remplacement de compteurs
+1017;2107;2027-04-22T18:45;2027-04-22T19:15;Électricité – élagage près des lignes
+1018;1687;2027-04-22T19:45;2027-04-22T20:30;Eau potable – raccordement d'un nouveau quartier
+1019;3421;2027-04-23T10:15;2027-04-23T12:45;Électricité – élagage près des lignes
+1020;501;2027-04-23T12:15;2027-04-23T13:00;Eau potable – réparation de canalisation
+1021;1;2027-04-23T19:30;2027-04-23T20:00;Eau potable – raccordement d'un nouveau quartier
+1022;1383;2027-04-24T15:15;2027-04-24T16:30;Électricité – maintenance du poste de transformation
+1023;2219;2027-04-25T06:00;2027-04-25T09:00;Eau potable – nettoyage du réservoir
+1024;4480;2027-04-25T06:00;2027-04-25T07:30;Eau potable – remplacement de compteurs
+1025;973;2027-04-26T19:30;2027-04-26T23:30;Eau potable – réparation de canalisation
+1026;1;2027-04-27T10:15;2027-04-27T12:45;Eau potable – extension du réseau de distribution
+1027;2694;2027-04-27T12:45;2027-04-27T14:45;Eau potable – réparation de canalisation
+1028;4724;2027-04-28T11:45;2027-04-28T14:45;Eau potable – réparation de canalisation
+1029;1237;2027-04-28T13:00;2027-04-28T14:15;Travaux; phase 1 (câblage)
+1030;877;2027-04-28T13:30;2027-04-28T15:00;Électricité – remplacement de câbles
+1031;4340;2027-04-28T15:00;2027-04-28T19:00;Eau potable – réparation de canalisation
+1032;1688;2027-04-28T19:45;2027-04-28T22:45;Électricité – maintenance du poste de transformation
+1033;3804;2027-04-29T16:45;2027-04-29T18:00;Eau potable – nettoyage du réservoir
+1034;922;2027-04-30T11:15;2027-04-30T15:15;Eau potable – raccordement d'un nouveau quartier
+1035;3454;2027-04-30T11:30;2027-04-30T13:00;Électricité – élagage près des lignes
+1036;1;2027-04-30T14:30;2027-04-30T15:45;Eau potable – remplacement de compteurs
+1037;4739;2027-04-30T15:00;2027-04-30T16:30;Eau potable – remplacement de compteurs
+1038;3775;2027-04-30T15:30;2027-04-30T16:00;Électricité – entretien programmé du réseau
+1039;221;2027-04-30T16:00;2027-04-30T17:15;Eau potable – raccordement d'un nouveau quartier
+1040;4307;2027-05-02T11:45;2027-05-02T12:15;Électricité – remplacement de câbles
+1041;2086;2027-05-03T13:00;2027-05-03T15:00;Électricité – élagage près des lignes
+1042;777;2027-05-04T09:15;2027-05-04T10:45;Eau potable – raccordement d'un nouveau quartier
+1043;301;2027-05-04T12:30;2027-05-04T16:30;Eau potable – réparation de canalisation
+1044;1365;2027-05-04T18:15;2027-05-04T19:15;Électricité – élagage près des lignes
+1045;3372;2027-05-04T18:15;2027-05-04T19:30;Eau potable – raccordement d'un nouveau quartier
+1046;963;2027-05-04T19:15;2027-05-04T22:15;Eau potable – raccordement d'un nouveau quartier
+1047;2636;2027-05-05T15:45;2027-05-05T18:15;Inspection annuelle des installations
+1048;2486;2027-05-05T18:30;2027-05-05T21:30;Eau potable – extension du réseau de distribution
+1049;638;2027-05-05T18:45;2027-05-05T21:15;Eau potable – raccordement d'un nouveau quartier
+1050;2030;2027-05-06T06:15;2027-05-06T07:15;Travaux de voirie
+1051;2287;2027-05-07T06:00;2027-05-07T08:30;Travaux de voirie
+1052;3146;2027-05-07T07:15;2027-05-07T11:15;Électricité – mise à niveau du transformateur
+1053;3727;2027-05-07T08:15;2027-05-07T09:15;Travaux de voirie
+1054;4479;2027-05-08T07:45;2027-05-08T10:15;Travaux de voirie
+1055;1518;2027-05-08T15:00;2027-05-08T15:30;Électricité – remplacement de câbles
+1056;2394;2027-05-08T17:00;2027-05-08T17:45;Électricité – remplacement de câbles
+1057;2657;2027-05-08T19:00;2027-05-08T23:00;Travaux de voirie
+1058;3860;2027-05-09T08:30;2027-05-09T09:45;Électricité – maintenance du poste de transformation
+1059;1316;2027-05-09T10:45;2027-05-09T12:15;Travaux de voirie
+1060;3790;2027-05-09T19:15;2027-05-09T19:45;Maintenance; remplacement de fusibles
+1061;4171;2027-05-10T08:15;2027-05-10T09:15;Électricité – modernisation des armoires de distribution
+1062;4430;2027-05-10T08:30;2027-05-10T10:00;Électricité – mise à niveau du transformateur
+1063;665;2027-05-10T16:00;2027-05-10T17:15;Inspection annuelle des installations
+1064;4317;2027-05-11T07:30;2027-05-11T08:00;Eau potable – réparation de canalisation
+1065;922;2027-05-11T08:15;2027-05-11T10:15;Électricité – entretien programmé du réseau
+1066;963;2027-05-11T09:45;2027-05-11T11:00;Électricité – élagage près des lignes
+1067;3092;2027-05-11T17:30;2027-05-11T18:30;Eau potable – raccordement d'un nouveau quartier
+1068;1402;2027-05-12T08:45;2027-05-12T09:30;Eau potable – nettoyage du réservoir
+1069;632;2027-05-12T10:45;2027-05-12T13:45;Électricité – maintenance du poste de transformation
+1070;2136;2027-05-12T17:15;2027-05-12T20:15;Eau potable – remplacement de compteurs
+1071;2993;2027-05-13T12:15;2027-05-13T13:15;Électricité – entretien programmé du réseau
+1072;1365;2027-05-13T12:45;2027-05-13T13:15;Eau potable – raccordement d'un nouveau quartier
+1073;4294;2027-05-13T15:45;2027-05-13T18:15;Eau potable – nettoyage du réservoir
+1074;818;2027-05-15T06:45;2027-05-15T09:15;Eau potable – raccordement d'un nouveau quartier
+1075;2158;2027-05-15T12:15;2027-05-15T13:30;Eau potable – extension du réseau de distribution
+1076;2308;2027-05-15T16:15;2027-05-15T16:45;Eau potable – remplacement de compteurs
+1077;2677;2027-05-16T07:30;2027-05-16T08:30;Électricité – élagage près des lignes
+1078;985;2027-05-16T13:45;2027-05-16T15:00;Eau potable – extension du réseau de distribution
+1079;4578;2027-05-16T13:45;2027-05-16T14:15;Maintenance; remplacement de fusibles
+1080;4236;2027-05-17T10:00;2027-05-17T11:00;Électricité – entretien programmé du réseau
+1081;3296;2027-05-18T16:45;2027-05-18T19:15;Eau potable – réparation de canalisation
+1082;2694;2027-05-18T18:15;2027-05-18T19:30;Électricité – entretien programmé du réseau
+1083;2149;2027-05-19T15:00;2027-05-19T16:15;Eau potable – nettoyage du réservoir
+1084;3052;2027-05-19T15:00;2027-05-19T16:15;Inspection annuelle des installations
+1085;1919;2027-05-20T06:00;2027-05-20T09:00;Électricité – entretien programmé du réseau
+1086;2064;2027-05-20T07:15;2027-05-20T07:45;Électricité – mise à niveau du transformateur
+1087;4299;2027-05-20T07:45;2027-05-20T10:45;Électricité – élagage près des lignes
+1088;4311;2027-05-20T16:45;2027-05-20T19:45;Électricité – modernisation des armoires de distribution
+1089;211;2027-05-20T18:15;2027-05-20T20:15;Électricité – remplacement de câbles
+1090;703;2027-05-21T10:30;2027-05-21T11:00;Eau potable – raccordement d'un nouveau quartier
+1091;3796;2027-05-21T11:15;2027-05-21T15:15;Eau potable – nettoyage du réservoir
+1092;4665;2027-05-22T06:15;2027-05-22T08:45;Électricité – remplacement de câbles
+1093;2117;2027-05-22T10:30;2027-05-22T11:45;Eau potable – remplacement de compteurs
+1094;1013;2027-05-22T11:00;2027-05-22T13:00;Eau potable – raccordement d'un nouveau quartier
+1095;1745;2027-05-22T16:45;2027-05-22T18:00;Électricité – entretien programmé du réseau
+1096;882;2027-05-22T18:15;2027-05-22T19:15;Électricité – élagage près des lignes
+1097;2334;2027-05-23T06:00;2027-05-23T10:00;Électricité – modernisation des armoires de distribution
+1098;1537;2027-05-23T08:15;2027-05-23T10:15;Eau potable – remplacement de compteurs
+1099;1364;2027-05-23T10:45;2027-05-23T11:45;Électricité – maintenance du poste de transformation
+1100;3245;2027-05-24T06:00;2027-05-24T07:00;Électricité – élagage près des lignes
+1101;2585;2027-05-24T07:15;2027-05-24T11:15;Électricité – remplacement de câbles
+1102;4664;2027-05-24T08:00;2027-05-24T10:30;Électricité – remplacement de câbles
+1103;4562;2027-05-24T10:45;2027-05-24T11:15;Eau potable – remplacement de compteurs
+1104;1320;2027-05-25T10:30;2027-05-25T12:00;Eau potable – remplacement de compteurs
+1105;4379;2027-05-25T15:30;2027-05-25T18:00;Eau potable – remplacement de compteurs
+1106;3741;2027-05-25T19:15;2027-05-25T19:45;Eau potable – nettoyage du réservoir
+1107;3003;2027-05-26T08:45;2027-05-26T12:45;Électricité – élagage près des lignes
+1108;1383;2027-05-26T12:00;2027-05-26T12:30;Électricité – maintenance du poste de transformation
+1109;3928;2027-05-27T09:00;2027-05-27T10:00;Électricité – entretien programmé du réseau
+1110;3393;2027-05-28T09:30;2027-05-28T11:30;Eau potable – réparation de canalisation
+1111;2181;2027-05-28T11:30;2027-05-28T13:30;Inspection annuelle des installations
+1112;3332;2027-05-28T15:45;2027-05-28T17:45;Eau potable – extension du réseau de distribution
+1113;2295;2027-05-29T09:30;2027-05-29T10:00;Inspection annuelle des installations
+1114;791;2027-05-29T15:00;2027-05-29T17:30;Électricité – modernisation des armoires de distribution
+1115;1167;2027-05-29T18:30;2027-05-29T20:00;Inspection annuelle des installations
+1116;3248;2027-05-29T19:15;2027-05-29T20:30;Eau potable – extension du réseau de distribution
+1117;632;2027-05-30T07:30;2027-05-30T08:30;Électricité – élagage près des lignes
+1118;4160;2027-05-30T11:00;2027-05-30T13:00;Eau potable – nettoyage du réservoir
+1119;4295;2027-05-30T14:00;2027-05-30T15:00;Électricité – remplacement de câbles
+1120;1537;2027-05-31T12:00;2027-05-31T15:00;Électricité – élagage près des lignes
