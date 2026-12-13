@@ -24,4 +24,5 @@ public class AccueilController {
         AuthService.deconnecter();
         App.afficher("connexion");
     }
+    @FXML private void ouvrirProfil() { App.afficher("profil"); }
 }

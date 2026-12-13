@@ -18,6 +18,14 @@ public class AuthService {
         String statut = role.equals("PARTENAIRE") ? "EN_ATTENTE" : "VALIDE";
         dao.enregistrer(new Utilisateur(dao.prochainId(), nom, email, MotDePasse.hacher(mdp), role, 0, statut, zone));
     }
+    public void modifierProfil(String nom, Zone zone) {
+        nom = nom.trim();
+        if (nom.isEmpty() || nom.contains(";")) throw new IllegalArgumentException("Saisissez un nom valide.");
+        if (zone == null) throw new IllegalArgumentException("Choisissez un quartier.");
+        connecte.setNom(nom);
+        connecte.setZone(zone);
+        dao.enregistrer(connecte);
+    }
     public Utilisateur connecter(String email, String mdp) {
         Utilisateur u = dao.chercherParEmail(email.trim())
                 .filter(x -> x.verifierMotDePasse(mdp))
