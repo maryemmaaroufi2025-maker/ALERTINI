@@ -19,7 +19,7 @@ public class MainApp extends Application {
         //session.ouvrirSession(4, "Admin", "ADMIN", 1);
 
         AccueilView accueil = new AccueilView(session, notificationService);
-        stage.setScene(new Scene(accueil.creer(), 800, 500));
+        stage.setScene(new Scene(accueil.creer(), 1000, 700));
         stage.setTitle("Alertini");
         stage.getIcons().add(Style.imageLogo());   // notre logo dans la barre du haut
         stage.show();

@@ -1,63 +1,81 @@
-package View;
+package View;                                    // dossier View
 
-import Service.AppSessionService;
-import Service.NotificationService;
-import javafx.scene.Parent;
-import javafx.scene.Scene;
-import javafx.scene.control.Button;
-import javafx.scene.control.Label;
-import javafx.scene.control.ListView;
-import javafx.scene.layout.HBox;
-import javafx.scene.layout.VBox;
+import Service.AppSessionService;                // qui est connecté
+import Service.NotificationService;              // les messages
+import javafx.scene.Parent;                      // un contenu affichable
+import javafx.scene.Scene;                       // l'intérieur de la fenêtre
+import javafx.scene.control.Button;              // bouton
+import javafx.scene.control.Label;               // texte
+import javafx.scene.control.ListView;            // liste
+import javafx.scene.layout.HBox;                 // éléments en ligne
+import javafx.scene.layout.Priority;             // qui prend la place libre
+import javafx.scene.layout.VBox;                 // éléments en colonne
 import models.Notification;
 
 public class AccueilView {
 
-    private final AppSessionService session;                // qui est connecté
-    private final NotificationService notificationService;  // les messages
+    private final AppSessionService session;
+    private final NotificationService notificationService;
+    private ChecklistView vueChecklist;          // gardée pour ne pas perdre la saisie
 
     public AccueilView(AppSessionService session, NotificationService notificationService) {
         this.session = session;
         this.notificationService = notificationService;
     }
 
-    public Parent creer() {
-        int id = session.getIdUtilisateur();   // numéro de la personne connectée
+    public Parent creer() {                      // fabrique l'écran d'accueil
+        int id = session.getIdUtilisateur();
 
-        // Deux cartes côte à côte (HBox = en ligne)
-        HBox cartes = new HBox(12,
+        HBox cartes = new HBox(12,               // deux cartes côte à côte
                 Style.carte(Style.texte("État de votre zone"), new Label("Bientôt disponible")),
                 Style.carte(Style.texte("Météo"), new Label("Bientôt disponible")));
 
         Label compteur = Style.texte("Notifications non lues : "
                 + notificationService.getNonLues(id).size());
 
-        ListView<String> liste = new ListView<>();   // la liste des messages
+        ListView<String> liste = new ListView<>();
         liste.setStyle(Style.CADRE);
-        liste.setPrefHeight(250);                    // sa hauteur
+        liste.setPrefHeight(250);
         liste.setPlaceholder(new Label("Aucune notification affichée"));
 
         Button ouvrir = Style.boutonPrincipal("Ouvrir mes notifications");
-        ouvrir.setOnAction(e -> {                    // au clic :
+        ouvrir.setOnAction(e -> {                // au clic
             for (Notification n : notificationService.getNonLues(id)) {
-                liste.getItems().add(n.getMessage());      // on affiche chaque message
+                liste.getItems().add(n.getMessage());
             }
-            notificationService.marquerToutesCommeLues(id); // puis on les marque lus
+            notificationService.marquerToutesCommeLues(id);
             compteur.setText("Notifications non lues : 0");
-            ouvrir.setDisable(true);                        // bouton grisé
+            ouvrir.setDisable(true);             // bouton grisé
         });
 
-        HBox boutons = new HBox(10, ouvrir);         // la rangée de boutons
+        HBox boutons = new HBox(10, ouvrir);     // la rangée de boutons
 
         VBox page = new VBox(14, Style.titre("Bonjour " + session.getNom()),
-                cartes, compteur, liste, boutons);   // tout, de haut en bas
+                cartes, compteur, liste, boutons);
         page.setStyle(Style.PAGE);
 
+        // ----- Bouton vers la checklist (Membre 2) -----
+        Button checklist = Style.boutonSecondaire("Ma checklist");
+        checklist.setOnAction(e -> {
+            Scene scene = page.getScene();       // retenir la fenêtre
+            if (vueChecklist == null) {          // créée la première fois seulement
+                vueChecklist = new ChecklistView();
+            }
+            Button retour = Style.boutonSecondaire("Retour à l'accueil");
+            retour.setOnAction(ev -> scene.setRoot(creer()));
 
-        if (session.estAdmin()) {                    // seulement pour l'admin
+            VBox ecran = new VBox(10, retour, vueChecklist);
+            VBox.setVgrow(vueChecklist, Priority.ALWAYS); // remplit la place restante
+            ecran.setStyle(Style.PAGE);
+            scene.setRoot(ecran);                // afficher la checklist
+        });
+        boutons.getChildren().add(checklist);
+
+        // ----- Bouton réservé à l'administrateur -----
+        if (session.estAdmin()) {
             Button admin = Style.boutonSecondaire("Tableau de bord");
             admin.setOnAction(e -> {
-                Scene scene = page.getScene();       // on retient la fenêtre
+                Scene scene = page.getScene();
                 scene.setRoot(new AdminDashboardView(notificationService,
                         () -> scene.setRoot(creer())).creer());
             });
