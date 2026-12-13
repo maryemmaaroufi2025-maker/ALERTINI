@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="tn.alertini.controller.ConnexionController" spacing="10" alignment="CENTER_LEFT" styleClass="page">
+    <Label text="Alertini" styleClass="titre"/>
+    <TextField fx:id="email" promptText="E-mail"/>
+    <PasswordField fx:id="motDePasse" promptText="Mot de passe"/>
+    <Button text="Se connecter" onAction="#seConnecter" defaultButton="true"/>
+    <Hyperlink text="Créer un compte" onAction="#ouvrirInscription"/>
+    <Label fx:id="message" styleClass="erreur" wrapText="true"/>
+</VBox>
