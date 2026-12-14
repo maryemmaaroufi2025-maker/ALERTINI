@@ -42,6 +42,8 @@ public class AccueilView {
                         new Label(MainApp.getCoupures().getStatutZone(zone.getIdZone()))),
                 Style.carte(Style.texte("Météo"), new Label(resumeMeteo(zone))));
 
+
+
         // ----- Notifications -----
         Label compteur = Style.texte("Notifications non lues : "
                 + notificationService.getNonLues(id).size());
@@ -65,6 +67,9 @@ public class AccueilView {
         VBox page = new VBox(14, Style.titre("Bonjour " + session.getNom()),
                 cartes, compteur, liste, boutons);
         page.setStyle(Style.PAGE);
+        page.setStyle(Style.PAGE);
+
+
 
         // ----- Un bouton par partie -----
         ajouterBouton(boutons, "Coupures", () -> montrer(page, new AlertesView(
@@ -120,6 +125,8 @@ public class AccueilView {
         }
 
         ajouterBouton(boutons, "Se déconnecter", MainApp::deconnecter);
+
+
         return page;
     }
 
