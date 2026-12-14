@@ -1,8 +1,0 @@
-idMeteo;idZone;gouvernorat;delegation;temperatureC;condition;dateMaj
-M1;Z1;Tunis;Tunis Ville;27.0;Nuageux;10/12/2026
-M2;Z1;Tunis;Tunis Ville;28.5;Ensoleillé;11/12/2026
-M3;Z1;Tunis;Tunis Ville;29.5;Ensoleillé;12/12/2026
-M4;Z2;Sfax;Sfax Ville;31.0;Ensoleillé;10/12/2026
-M5;Z2;Sfax;Sfax Ville;32.0;Ensoleillé;11/12/2026
-M6;Z2;Sfax;Sfax Ville;33.5;Canicule;12/12/2026
-M7;Z3;Ariana;Ennasr;26.0;Nuageux;12/12/2026
