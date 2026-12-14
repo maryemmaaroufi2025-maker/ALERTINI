@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="View.ProfilController" spacing="10" alignment="CENTER_LEFT" styleClass="page">
+    <Label text="Mon profil" styleClass="titre"/>
+    <Label fx:id="email"/>
+    <TextField fx:id="nom" promptText="Nom"/>
+    <ComboBox fx:id="gouvernorat" promptText="Gouvernorat" maxWidth="Infinity"/>
+    <ComboBox fx:id="delegation" promptText="Délégation" maxWidth="Infinity"/>
+    <ComboBox fx:id="quartier" promptText="Quartier" maxWidth="Infinity"/>
+    <Button text="Enregistrer" onAction="#enregistrer"/>
+    <PasswordField fx:id="ancien" promptText="Ancien mot de passe"/>
+    <PasswordField fx:id="nouveau" promptText="Nouveau mot de passe"/>
+    <PasswordField fx:id="confirmation" promptText="Confirmer le nouveau mot de passe"/>
+    <Button text="Changer le mot de passe" onAction="#changerMotDePasse"/>
+    <Hyperlink text="Retour à l'accueil" onAction="#retour"/>
+    <Label fx:id="message" wrapText="true"/>
+</VBox>

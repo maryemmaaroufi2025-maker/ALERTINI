@@ -32,7 +32,7 @@ public final class AlertesView extends VBox {
         this.controller = controller;
         setPadding(new Insets(14, 24, 18, 24));
         getStyleClass().add("alertini");
-        getStylesheets().add(AlertesView.class.getResource("visuel/theme.css").toExternalForm());
+        getStylesheets().add(AlertesView.class.getResource("theme.css").toExternalForm());
         afficherHeure();
         remarque.setPromptText("Remarque facultative");
         message.visibleProperty().bind(message.textProperty().isNotEmpty());

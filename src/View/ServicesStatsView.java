@@ -19,7 +19,9 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
+import models.Coupure;
 import models.LieuRepli;
+import models.Utilisateur;
 
 import java.time.LocalTime;
 import java.util.ArrayList;
@@ -124,7 +126,9 @@ public class ServicesStatsView {
 
         XYChart.Series<String, Number> serie = new XYChart.Series<String, Number>();
         serie.setName("Coupures");
-        String[] zones = {"Z1", "Z2", "Z3", "Z4"};
+        // les 5 premières zones qui ont des coupures
+        String[] zones = this.coupures.stream().map(c -> String.valueOf(c.getIdZone()))
+                .distinct().limit(5).toArray(String[]::new);
         for (int i = 0; i < zones.length; i++) {
             int nb = this.controller.getNbCoupuresZone(this.coupures, zones[i]);
             serie.getData().add(new XYChart.Data<String, Number>(zones[i], nb));

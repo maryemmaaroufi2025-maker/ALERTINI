@@ -42,7 +42,7 @@ public class DemoAlertes extends Application {
         ComboBox<String> profil = new ComboBox<>();
         profil.getItems().addAll("Invité", "Citoyen 1", "Citoyen 2", "Citoyen 3", "Citoyen 4", "Administrateur");
         BorderPane racine = new BorderPane();
-        var logo = new javafx.scene.image.Image(DemoAlertes.class.getResource("visuel/logo.jpg").toExternalForm());
+        var logo = new javafx.scene.image.Image(DemoAlertes.class.getResource("logo.jpg").toExternalForm());
         stage.getIcons().add(logo);
         var marque = new javafx.scene.image.ImageView(logo);
         marque.setFitWidth(30);
@@ -51,7 +51,7 @@ public class DemoAlertes extends Application {
         barre.setAlignment(javafx.geometry.Pos.CENTER_LEFT);
         barre.getStyleClass().add("session");
         racine.setTop(barre);
-        racine.getStylesheets().add(DemoAlertes.class.getResource("visuel/theme.css").toExternalForm());
+        racine.getStylesheets().add(DemoAlertes.class.getResource("theme.css").toExternalForm());
         profil.setOnAction(e -> {
             int id = profil.getSelectionModel().getSelectedIndex();
             racine.setCenter(new AlertesView(new AlertesController(service, id == 0 ? Integer.MAX_VALUE : id, id == 0 ? 0 : (id == 2 ? 2 : 1), id == 5)));

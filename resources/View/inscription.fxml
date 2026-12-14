@@ -6,6 +6,8 @@
     <TextField fx:id="nom" promptText="Nom"/>
     <TextField fx:id="email" promptText="E-mail"/>
     <PasswordField fx:id="motDePasse" promptText="Mot de passe (8 caractères minimum)"/>
+    <ProgressBar fx:id="barre" progress="0" maxWidth="Infinity"/>
+    <Label fx:id="niveau"/>
     <ComboBox fx:id="role" promptText="Rôle" maxWidth="Infinity"/>
     <ComboBox fx:id="gouvernorat" promptText="Gouvernorat" maxWidth="Infinity"/>
     <ComboBox fx:id="delegation" promptText="Délégation" maxWidth="Infinity"/>

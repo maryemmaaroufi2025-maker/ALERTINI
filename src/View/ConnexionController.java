@@ -9,6 +9,17 @@ public class ConnexionController {
     @FXML private TextField email;
     @FXML private PasswordField motDePasse;
     @FXML private Label message;
+    @FXML private TextField motDePasseVisible;
+    @FXML private CheckBox caseAfficher;
+
+    @FXML private void initialize() {
+        motDePasseVisible.textProperty().bindBidirectional(motDePasse.textProperty());
+        var coche = caseAfficher.selectedProperty();
+        motDePasseVisible.visibleProperty().bind(coche);
+        motDePasseVisible.managedProperty().bind(coche);
+        motDePasse.visibleProperty().bind(coche.not());
+        motDePasse.managedProperty().bind(coche.not());
+    }
 
     @FXML private void seConnecter() {
         try {

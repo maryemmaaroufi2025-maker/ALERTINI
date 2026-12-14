@@ -15,9 +15,12 @@ public class InscriptionController {
     @FXML private ComboBox<String> role, gouvernorat, delegation;
     @FXML private ComboBox<Zone> quartier;
     @FXML private Label message;
+    @FXML private ProgressBar barre;
+    @FXML private Label niveau;
     private final List<Zone> zones = new ZoneDAO().lister();
 
     @FXML private void initialize() {
+        motDePasse.textProperty().addListener((obs, avant, mdp) -> afficherForce(mdp));
         role.getItems().setAll("CITOYEN", "PARTENAIRE");
         gouvernorat.getItems().setAll(distinct(zones, Zone::getGouvernorat));
         gouvernorat.setOnAction(e -> {
@@ -45,4 +48,14 @@ public class InscriptionController {
         }
     }
     @FXML private void retour() { MainApp.afficher("connexion"); }
+    private void afficherForce(String mdp) {
+        int types = 0;
+        for (String motif : new String[]{"[a-z]", "[A-Z]", "[0-9]", "[^a-zA-Z0-9]"})
+            if (mdp.matches(".*" + motif + ".*")) types++;
+        boolean fort = mdp.length() >= 10 && types >= 3;
+        boolean moyen = mdp.length() >= 8 && types >= 2;
+        barre.setProgress(mdp.isEmpty() ? 0 : fort ? 1 : moyen ? 0.66 : 0.33);
+        barre.setStyle("-fx-accent: " + (fort ? "green" : moyen ? "orange" : "red") + ";");
+        niveau.setText(mdp.isEmpty() ? "" : fort ? "Fort" : moyen ? "Moyen" : "Faible");
+    }
 }

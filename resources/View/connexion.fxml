@@ -5,6 +5,8 @@
     <Label text="Alertini" styleClass="titre"/>
     <TextField fx:id="email" promptText="E-mail"/>
     <PasswordField fx:id="motDePasse" promptText="Mot de passe"/>
+    <TextField fx:id="motDePasseVisible" promptText="Mot de passe"/>
+    <CheckBox fx:id="caseAfficher" text="Afficher le mot de passe"/>
     <Button text="Se connecter" onAction="#seConnecter" defaultButton="true"/>
     <Hyperlink text="Créer un compte" onAction="#ouvrirInscription"/>
     <Label fx:id="message" styleClass="erreur" wrapText="true"/>

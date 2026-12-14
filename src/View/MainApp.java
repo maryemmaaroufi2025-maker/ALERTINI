@@ -1,7 +1,10 @@
 package View;
 
 import Service.AppSessionService;
-import Service.AuthService;              // connexion (Membre 1)
+import Service.AuthService;
+import Service.ChatBotGestionnaire;
+import Service.CoupureService;
+import Service.UtilisateurDAO;              // connexion (Membre 1)
 import Service.NotificationService;
 import Service.ZoneDAO;                  // lit zones.csv (Membre 1)
 import javafx.application.Application;
@@ -14,6 +17,12 @@ import models.Utilisateur;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
+import java.nio.file.Path;
+import java.time.Clock;
+import java.time.ZoneId;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
 public class MainApp extends Application {
 
@@ -21,10 +30,43 @@ public class MainApp extends Application {
     private static final NotificationService notifications = new NotificationService();
     private static final AppSessionService session = new AppSessionService();
 
+    // Services des autres membres : créés UNE seule fois pour garder les données
+    private static CoupureService coupures;                                    // Membre 3
+    private static final ChatBotGestionnaire assistant = new ChatBotGestionnaire(); // Membre 4
+    private static int alertesEnvoyees = 0;   // alertes déjà transformées en notifications
+
+    // Charge les fichiers CSV au démarrage
+    private static void chargerDonnees() {
+        notifications.chargerCsv();
+        Map<Integer, Integer> moyennes = new HashMap<>();   // zone -> durée moyenne
+        for (models.Zone z : new ZoneDAO().lister()) {
+            moyennes.put(z.getIdZone(), z.getDureeMoyenneMin() > 0 ? z.getDureeMoyenneMin() : 60);
+        }
+        coupures = new CoupureService(moyennes, Clock.system(ZoneId.of("Africa/Tunis")));
+        coupures.importerCsv(Path.of("data", "coupures_officielles.csv"));
+        assistant.chargerQuestionsReponsesCSV("data/questions_reponses.csv");
+        assistant.chargerMeteoCSV("data/meteo.csv");
+    }
+
+    public static CoupureService getCoupures() { return coupures; }
+    public static ChatBotGestionnaire getAssistant() { return assistant; }
+
+    // Règle RG9 : les citoyens de la zone sont prévenus, sauf l'auteur
+    public static void diffuserAlertes() {
+        List<CoupureService.AlerteZone> alertes = coupures.getAlertes();
+        for (int i = alertesEnvoyees; i < alertes.size(); i++) {
+            CoupureService.AlerteZone a = alertes.get(i);
+            List<Integer> citoyens = new UtilisateurDAO().citoyensDeZone(a.idZone())
+                    .stream().map(Utilisateur::getIdUtilisateur).toList();
+            notifications.notifierZone(citoyens, a.auteur(), a.message());
+        }
+        alertesEnvoyees = alertes.size();
+    }
+
     @Override
     public void start(Stage s) {
         stage = s;
-        notifications.chargerCsv();      // lit les notifications
+        chargerDonnees();                // lit tous les CSV
         // crée le compte administrateur la première fois
         new AuthService().creerAdminSiAbsent(new ZoneDAO().lister().get(0));
 
@@ -35,7 +77,7 @@ public class MainApp extends Application {
         stage.show();
     }
 
-    // Change d'écran : "connexion", "inscription" ou "accueil"
+    // Change d'écran : "connexion", "inscription", "profil" ou "accueil"
     public static void afficher(String vue) {
         Parent ecran;
         if (vue.equals("accueil")) {
