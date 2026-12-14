@@ -1,9 +1,6 @@
 package Service;
 
-import models.CoupureImprevue;
-import models.CoupureImprevueConfirmee;
-import models.CoupureOfficielle;
-import models.LieuRepli;
+import models.*;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -16,7 +13,7 @@ public class LieuStatService {
 
     public LieuStatService() {
         this.lieux = new ArrayList<LieuRepli>();
-        chargerLieux("data/lieux_repli.csv.csv");
+        chargerLieux("data/lieux_repli.csv");
     }
 
     public void chargerLieux(String cheminFichier) {
@@ -35,7 +32,7 @@ public class LieuStatService {
                         LieuRepli l = new LieuRepli(cols[0], cols[1], cols[2], cols[3], cols[4], avecGen);
                         this.lieux.add(l);
                     } catch (IllegalArgumentException e) {
-                        System.out.println("Ligne ignorée dans lieux_repli.csv.csv : " + e.getMessage());
+                        System.out.println("Ligne ignorée dans lieux_repli.csv : " + e.getMessage());
                     }
                 }
             }
@@ -99,8 +96,7 @@ public class LieuStatService {
             return 0;
         }
         for (Coupure c : coupures) {
-            if (c.getZone() != null && c.getZone().getIdZone().equals(idZone)) {
-                total++;
+            if (String.valueOf(c.getIdZone()).equals(idZone)) {                total++;
             }
         }
         return total;
