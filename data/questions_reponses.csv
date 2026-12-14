@@ -1,0 +1,13 @@
+idQR;question;motsCles;reponse;idZone
+QR1;Pourquoi y a-t-il une coupure ?;coupure,panne,courant;Une coupure peut être officielle (maintenance) ou imprévue (signalée par les citoyens).;
+QR2;Comment confirmer une coupure ?;confirmer,confirmation,3;Cliquez sur Confirmer dans l'onglet Alertes. À partir de 3 confirmations, elle est confirmée.;
+QR3;Comment réduire ma consommation ?;consommation,quota,economiser,reduire;Réglez la climatisation à 25 °C et suivez votre jauge dans Checklist.;
+QR4;Où aller pendant une coupure ?;repli,lieu,recharge,aller;Consultez Lieux de Repli pour voir les espaces ouverts avec groupe électrogène.;
+QR5;Y a-t-il une coupure dans ma zone ?;zone,situation,statut,actuellement,historique;Tunis Ville : aucune coupure en cours. Dernière coupure : CO1 (maintenance du transformateur) le 10/12/2026 de 09:00 à 11:00, terminée après 120 min.;Z1
+QR6;Quand revient le courant ?;revient,reviendra,retour,quand,heure,fin,duree;Tunis Ville : aucune coupure en cours, le courant est disponible. La dernière coupure (CO1) s'est terminée à 11:00 le 10/12/2026.;Z1
+QR7;Quelle est la cause de la coupure ?;pourquoi,cause,motif,raison;Tunis Ville : la dernière coupure (CO1) était due à la maintenance du transformateur.;Z1
+QR8;Combien de confirmations pour la coupure ?;confirmations,confirmee,confirme,combien;Tunis Ville : aucune coupure imprévue en attente de confirmation.;Z1
+QR9;Y a-t-il une coupure dans ma zone ?;zone,situation,statut,actuellement,historique;Sfax Ville : coupure imprévue CI1 signalée le 12/12/2026 à 10:15, 2 confirmations sur 3, fin inconnue. Avec la canicule, le risque de nouvelles coupures est élevé.;Z2
+QR10;Quand revient le courant ?;revient,reviendra,retour,quand,heure,fin,duree;Sfax Ville : la fin de CI1 est inconnue. En moyenne, les coupures de votre zone durent 90 minutes.;Z2
+QR11;Quelle est la cause de la coupure ?;pourquoi,cause,motif,raison;Sfax Ville : CI1 est un quartier entier sans courant, signalé par un voisin (U1). La cause exacte n'est pas encore connue.;Z2
+QR12;Combien de confirmations pour la coupure ?;confirmations,confirmee,confirme,combien;Sfax Ville : CI1 a 2 confirmations sur 3 (U1 et U3). Une confirmation de plus et elle sera confirmée.;Z2
