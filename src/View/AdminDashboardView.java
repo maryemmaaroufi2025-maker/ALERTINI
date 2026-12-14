@@ -28,7 +28,11 @@ public class AdminDashboardView {
         Button bouton = Style.boutonSecondaire("Retour à l'accueil");
         bouton.setOnAction(e -> retour.run());                          // revenir
 
-        VBox page = new VBox(14, Style.titre("Tableau de bord"), envoyees, nonLues, bouton);
+        // nombre de coupures (code du Membre 3)
+        VBox nbCoupures = Style.carte(Style.texte("Coupures enregistrées"),
+                Style.titre("" + MainApp.getCoupures().toutesLesCoupures().size()));
+
+        VBox page = new VBox(14, Style.titre("Tableau de bord"), nbCoupures, envoyees, nonLues, bouton);
         page.setStyle(Style.PAGE);
         return page;
     }

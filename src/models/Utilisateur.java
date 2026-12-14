@@ -4,7 +4,8 @@ import Service.MotDePasse;
 public class Utilisateur {
     private final int idUtilisateur;
     private String nom;
-    private final String email, motDePasseHache, role;
+    private final String email, role;
+    private String motDePasseHache;
     private int nbConfirmations;
     private String statutCompte; // (en attente/valide/refuse)
     private Zone zone;
@@ -35,5 +36,6 @@ public class Utilisateur {
     public Zone getZone() { return zone; }
     public void setNom(String nom) { this.nom = nom; }
     public void setZone(Zone zone) { this.zone = zone; }
+    public void setMotDePasseHache(String hache) { this.motDePasseHache = hache; }
     public void setStatutCompte(String s) { this.statutCompte = s; }
 }

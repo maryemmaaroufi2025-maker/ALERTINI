@@ -1,6 +1,11 @@
 package Service;
 
-import models.*;
+import models.Coupure;
+import models.Utilisateur;
+import models.CoupureImprevue;
+import models.CoupureImprevueConfirmee;
+import models.CoupureOfficielle;
+import models.LieuRepli;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -96,7 +101,8 @@ public class LieuStatService {
             return 0;
         }
         for (Coupure c : coupures) {
-            if (String.valueOf(c.getIdZone()).equals(idZone)) {                total++;
+            if (String.valueOf(c.getIdZone()).equals(idZone)) {   // idZone des coupures = un nombre
+                total++;
             }
         }
         return total;

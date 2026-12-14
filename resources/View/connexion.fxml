@@ -1,11 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
-<?import javafx.scene.layout.VBox?>
-<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="View.ConnexionController" spacing="10" alignment="CENTER_LEFT" styleClass="page">
-    <Label text="Alertini" styleClass="titre"/>
-    <TextField fx:id="email" promptText="E-mail"/>
-    <PasswordField fx:id="motDePasse" promptText="Mot de passe"/>
-    <Button text="Se connecter" onAction="#seConnecter" defaultButton="true"/>
-    <Hyperlink text="Créer un compte" onAction="#ouvrirInscription"/>
-    <Label fx:id="message" styleClass="erreur" wrapText="true"/>
-</VBox>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.WebView?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="View.ConnexionController"
+           prefWidth="1050" prefHeight="680">
+
+    <!-- Fond : carte interactive OpenStreetMap de la Tunisie -->
+    <WebView fx:id="mapWebView"/>
+
+    <!-- Carte de connexion flottante à gauche -->
+    <VBox fx:id="loginCard" spacing="10" maxWidth="365" maxHeight="510"
+          StackPane.alignment="CENTER_LEFT" styleClass="login-card">
+        <StackPane.margin>
+            <Insets left="38"/>
+        </StackPane.margin>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <ImageView fx:id="logoImage" fitWidth="44" fitHeight="44" preserveRatio="true"/>
+            <Label text="ALERTINI" styleClass="brand-title"/>
+        </HBox>
+
+        <Label text="Connexion" styleClass="card-title"/>
+
+        <Label text="Adresse e-mail" styleClass="field-label"/>
+        <TextField fx:id="email" promptText="exemple@alertini.tn" styleClass="input-field"/>
+
+        <Label text="Mot de passe" styleClass="field-label"/>
+        <PasswordField fx:id="motDePasse" promptText="Votre mot de passe" styleClass="input-field"/>
+        <TextField fx:id="motDePasseVisible" promptText="Votre mot de passe" styleClass="input-field"/>
+
+        <CheckBox fx:id="caseAfficher" text="Afficher le mot de passe"/>
+
+        <Label fx:id="message" styleClass="erreur" wrapText="true"/>
+
+        <Button text="Se connecter" onAction="#seConnecter" defaultButton="true"
+                maxWidth="Infinity" styleClass="btn-primary"/>
+
+        <Button text="Explorer la carte sans compte" onAction="#explorerCarte"
+                maxWidth="Infinity" styleClass="btn-secondary"/>
+
+        <Hyperlink text="Créer un compte" onAction="#ouvrirInscription"
+                   maxWidth="Infinity" alignment="CENTER" styleClass="link-btn"/>
+    </VBox>
+
+    <!-- Bouton Retour (visible en mode exploration) -->
+    <Button fx:id="retourBtn" text="← Retour à la connexion" onAction="#retourConnexion"
+            visible="false" managed="false"
+            StackPane.alignment="TOP_LEFT" styleClass="btn-back">
+        <StackPane.margin>
+            <Insets top="16" left="16"/>
+        </StackPane.margin>
+    </Button>
+
+</StackPane>

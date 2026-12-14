@@ -10,22 +10,29 @@
     </properties>
 
     <dependencies>
+        <!-- les boutons, textes, listes... -->
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
             <version>21.0.5</version>
         </dependency>
-        <!-- NOUVEAU : pour lire les écrans .fxml du Membre 1 -->
+        <!-- pour lire les écrans .fxml -->
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-fxml</artifactId>
+            <version>21.0.5</version>
+        </dependency>
+        <!-- pour afficher la carte -->
+        <dependency>
+            <groupId>org.openjfx</groupId>
+            <artifactId>javafx-web</artifactId>
             <version>21.0.5</version>
         </dependency>
     </dependencies>
 
     <build>
         <sourceDirectory>src</sourceDirectory>
-        <!-- NOUVEAU : dossier des fichiers .fxml et .css -->
+        <!-- dossier des .fxml, .css, images et .html -->
         <resources>
             <resource>
                 <directory>resources</directory>

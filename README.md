@@ -13,3 +13,12 @@
 - Khadija Essid
 - Nouha Grayaa
 - Douaa Khalfaoui
+
+
+### Lancer l'application
+1. Ouvrir le projet dans IntelliJ et charger `pom.xml` (Maven télécharge JavaFX).
+2. Exécuter `src/View/Launcher.java`.
+3. Compte administrateur de démonstration : `admin@alertini.tn` / `admin123` (données fictives).
+
+### Organisation du code
+`src/models` (classes métier), `src/Service` (traitements et CSV), `src/View` (écrans JavaFX), `resources` (FXML et CSS), `data` (CSV).

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml" fx:controller="View.ProfilController" fitToWidth="true" styleClass="profil-scroll">
+    <VBox spacing="10" alignment="CENTER_LEFT" styleClass="page">
+        <Label text="Mon profil" styleClass="titre"/>
+        <Label fx:id="email" styleClass="field-label"/>
+        <TextField fx:id="nom" promptText="Nom" styleClass="input-field"/>
+        <ComboBox fx:id="gouvernorat" promptText="Gouvernorat" maxWidth="Infinity" styleClass="combo-field"/>
+        <ComboBox fx:id="delegation" promptText="Délégation" maxWidth="Infinity" styleClass="combo-field"/>
+        <ComboBox fx:id="quartier" promptText="Quartier" maxWidth="Infinity" styleClass="combo-field"/>
+        <Button text="Enregistrer" onAction="#enregistrer" maxWidth="Infinity" styleClass="btn-primary"/>
+        <Separator/>
+        <Label text="Changer le mot de passe" styleClass="card-title"/>
+        <PasswordField fx:id="ancien" promptText="Ancien mot de passe" styleClass="input-field"/>
+        <PasswordField fx:id="nouveau" promptText="Nouveau mot de passe" styleClass="input-field"/>
+        <PasswordField fx:id="confirmation" promptText="Confirmer le nouveau mot de passe" styleClass="input-field"/>
+        <Button text="Changer le mot de passe" onAction="#changerMotDePasse" maxWidth="Infinity" styleClass="btn-secondary"/>
+        <Hyperlink text="Retour à l'accueil" onAction="#retour" styleClass="link-btn"/>
+        <Label fx:id="message" wrapText="true" styleClass="erreur"/>
+    </VBox>
+</ScrollPane>

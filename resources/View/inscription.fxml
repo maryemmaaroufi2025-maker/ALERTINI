@@ -1,16 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
-<?import javafx.scene.layout.VBox?>
-<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="View.InscriptionController" spacing="10" alignment="CENTER_LEFT" styleClass="page">
-    <Label text="Créer un compte" styleClass="titre"/>
-    <TextField fx:id="nom" promptText="Nom"/>
-    <TextField fx:id="email" promptText="E-mail"/>
-    <PasswordField fx:id="motDePasse" promptText="Mot de passe (8 caractères minimum)"/>
-    <ComboBox fx:id="role" promptText="Rôle" maxWidth="Infinity"/>
-    <ComboBox fx:id="gouvernorat" promptText="Gouvernorat" maxWidth="Infinity"/>
-    <ComboBox fx:id="delegation" promptText="Délégation" maxWidth="Infinity"/>
-    <ComboBox fx:id="quartier" promptText="Quartier" maxWidth="Infinity"/>
-    <Button text="Créer mon compte" onAction="#creerCompte" defaultButton="true"/>
-    <Hyperlink text="Retour à la connexion" onAction="#retour"/>
-    <Label fx:id="message" styleClass="erreur" wrapText="true"/>
-</VBox>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.WebView?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="View.InscriptionController"
+           prefWidth="1050" prefHeight="680">
+
+    <!-- Fond : carte interactive OpenStreetMap de la Tunisie -->
+    <WebView fx:id="mapWebView"/>
+
+    <!-- Carte flottante à gauche -->
+    <VBox spacing="7" maxWidth="365" maxHeight="640"
+          StackPane.alignment="CENTER_LEFT" styleClass="login-card">
+        <StackPane.margin>
+            <Insets left="38"/>
+        </StackPane.margin>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <ImageView fx:id="logoImage" fitWidth="38" fitHeight="38" preserveRatio="true"/>
+            <Label text="ALERTINI" styleClass="brand-title"/>
+        </HBox>
+
+        <Label text="Créer un compte" styleClass="card-title"/>
+
+        <TextField fx:id="nom" promptText="Nom" styleClass="input-field"/>
+        <TextField fx:id="email" promptText="E-mail" styleClass="input-field"/>
+        <PasswordField fx:id="motDePasse" promptText="Mot de passe (8 caractères minimum)" styleClass="input-field"/>
+
+        <!-- Indicateur de force du mot de passe (faible / moyen / fort) -->
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <ProgressBar fx:id="barre" progress="0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+            <Label fx:id="niveau" minWidth="52" styleClass="field-label"/>
+        </HBox>
+
+        <ComboBox fx:id="role" promptText="Rôle" maxWidth="Infinity" styleClass="combo-field"/>
+        <ComboBox fx:id="gouvernorat" promptText="Gouvernorat" maxWidth="Infinity" styleClass="combo-field"/>
+        <ComboBox fx:id="delegation" promptText="Délégation" maxWidth="Infinity" styleClass="combo-field"/>
+        <ComboBox fx:id="quartier" promptText="Quartier" maxWidth="Infinity" styleClass="combo-field"/>
+
+        <Button text="Créer mon compte" onAction="#creerCompte" defaultButton="true"
+                maxWidth="Infinity" styleClass="btn-primary"/>
+        <Hyperlink text="Retour à la connexion" onAction="#retour"
+                   maxWidth="Infinity" alignment="CENTER" styleClass="link-btn"/>
+        <Label fx:id="message" styleClass="erreur" wrapText="true"/>
+    </VBox>
+
+</StackPane>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALERTINI · Carte de Tunisie</title>
+<style>
+*{box-sizing:border-box;user-select:none}
+body{margin:0;font:16px system-ui,sans-serif;color:#153c2d;overflow:hidden;background:#dceee3}
+#map{position:absolute;inset:0;background:#dceee3;overflow:hidden;cursor:grab}
+#map.dragging{cursor:grabbing}
+#tiles{position:absolute;inset:0}
+.tile{position:absolute;width:256px;height:256px;pointer-events:none;image-rendering:auto}
+#markerLayer{position:absolute;inset:0;pointer-events:none}
+.marker-wrap{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+.marker-label{background:white;color:#174832;font-weight:700;font-size:13px;padding:4px 10px;border-radius:8px;border:1px solid #175b3b;box-shadow:0 3px 10px rgba(22,59,40,0.22);margin-bottom:4px;white-space:nowrap}
+.marker-pin{width:18px;height:18px;background:#175b3b;border:3px solid white;border-radius:50%;box-shadow:0 3px 10px rgba(0,0,0,0.35)}
+.card,.city,#notice,.maptools,.zoombox{position:absolute;z-index:1000;background:white;border:1px solid #c1d9c9;border-radius:18px;box-shadow:0 6px 28px #163b2826}
+.card{top:50%;left:4%;transform:translateY(-50%);padding:30px;width:min(365px,38vw);max-height:90%;overflow:auto}
+.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:750;color:#165b38}
+h1{font-size:28px;margin:22px 0 16px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 5px}
+input:not([type=checkbox]){width:100%;background:white;border:1px solid #82988a;padding:11px;border-radius:6px;font:inherit}
+button{cursor:pointer;font:inherit}
+.action{width:100%;border-radius:7px;border:1px solid #175b3b;color:#175b3b;background:white;padding:10px;margin-top:10px;font-weight:650}
+.primary{background:#175b3b;color:white}
+.link{background:none;color:#175b3b;border:0;text-decoration:underline;margin:12px auto 0;display:block}
+.city{top:16px;right:15px;padding:8px 12px;border-radius:9px}
+.city select{font:inherit;color:#175b3b;border:0;background:white;padding:4px;outline:none;font-weight:600}
+.city label{display:inline;margin:0;font-weight:600}
+.zoombox{top:68px;right:15px;border-radius:9px;overflow:hidden;display:flex;flex-direction:column}
+.zoombox button{width:34px;height:32px;background:white;border:0;color:#165b38;font-size:20px;font-weight:700;line-height:1}
+.zoombox button:first-child{border-bottom:1px solid #dcebe1}
+.zoombox button:hover{background:#f1f8f3}
+.maptools{bottom:18px;right:15px;display:flex;gap:12px;align-items:center;padding:8px 14px;border-radius:9px;font-size:13px}
+.maptools a,.maptools button{font:inherit;color:#175b3b;background:none;border:0;padding:0;font-weight:600}
+.maptools button{text-decoration:underline}
+.attrib{position:absolute;bottom:4px;left:10px;z-index:900;font-size:10px;color:#174832;background:rgba(255,255,255,0.8);padding:2px 6px;border-radius:4px}
+#notice{bottom:64px;right:15px;padding:9px 12px;font-size:12px;max-width:300px;color:#8a241c;border-color:#e4b4b0}
+#feedback{font-size:13px;color:#175b3b}
+body.explore .card,#back{display:none}
+body.explore #back{display:inline-block}
+body.maponly #back,body.maponly .card{display:none}
+</style>
+</head>
+<body>
+<div id="map">
+  <div id="tiles"></div>
+  <div id="markerLayer"></div>
+</div>
+<div class="attrib">© Contributeurs OpenStreetMap</div>
+<div class="zoombox">
+  <button id="zoomIn" type="button" title="Zoom avant">+</button>
+  <button id="zoomOut" type="button" title="Zoom arrière">−</button>
+</div>
+<div class="maptools">
+  <button id="reset" type="button">Recentrer</button>
+  <a id="external" target="_blank" rel="noopener">Ouvrir sur OpenStreetMap ↗</a>
+</div>
+<section class="card">
+  <div class="brand">ALERTINI</div>
+  <h1>Connexion</h1>
+  <form id="form">
+    <label for="email">Adresse e-mail</label><input id="email" type="email" required>
+    <label for="pwd">Mot de passe</label><input id="pwd" type="password" required>
+    <label><input type="checkbox" id="show"> Afficher le mot de passe</label>
+    <button class="action primary">Se connecter</button>
+  </form>
+  <button class="action" id="guest">Explorer la carte sans compte</button>
+  <button class="link" id="register">Créer un compte</button>
+  <div id="feedback" role="status"></div>
+</section>
+<div class="city">
+  <button id="back" type="button">Retour</button>
+  <label for="cities">Ville</label>
+  <select id="cities"><option value="">Toute la Tunisie</option></select>
+</div>
+<div id="notice" role="status" hidden></div>
+
+<script>
+const by = id => document.getElementById(id);
+if (location.hash === '#carte') document.body.classList.add('maponly');
+
+const places = [
+  ['Tunis', 36.8065, 10.1815],
+  ['Ariana', 36.8625, 10.1956],
+  ['Bizerte', 37.2744, 9.8739],
+  ['Béja', 36.7256, 9.1817],
+  ['Sousse', 35.8256, 10.6411],
+  ['Kairouan', 35.6781, 10.0963],
+  ['Sfax', 34.7406, 10.7603],
+  ['Gabès', 33.8815, 10.0982],
+  ['Tozeur', 33.9197, 8.1335],
+  ['Tataouine', 32.9297, 10.4518]
+];
+places.forEach((p, i) => by('cities').add(new Option(p[0], i)));
+
+// État de la carte Web Mercator
+let state = { lat: 34.1, lon: 7.4, zoom: 6, marker: null };
+let tileErrors = 0;
+
+function project(lat, lon, z) {
+  const s = 256 * Math.pow(2, z);
+  const x = ((lon + 180) / 360) * s;
+  const rad = (lat * Math.PI) / 180;
+  const y = ((1 - Math.log(Math.tan(rad) + 1 / Math.cos(rad)) / Math.PI) / 2) * s;
+  return { x, y, s };
+}
+
+function unproject(x, y, z) {
+  const s = 256 * Math.pow(2, z);
+  const lon = (x / s) * 360 - 180;
+  const n = Math.PI - (2 * Math.PI * y) / s;
+  const lat = (180 / Math.PI) * Math.atan(0.5 * (Math.exp(n) - Math.exp(-n)));
+  return { lat: Math.max(-85, Math.min(85, lat)), lon };
+}
+
+function renderMap() {
+  const mapEl = by('map');
+  const tilesEl = by('tiles');
+  const markerEl = by('markerLayer');
+  const w = mapEl.clientWidth || window.innerWidth;
+  const h = mapEl.clientHeight || window.innerHeight;
+  const z = state.zoom;
+  const maxTile = Math.pow(2, z);
+
+  const center = project(state.lat, state.lon, z);
+  const x0 = center.x - w / 2;
+  const y0 = center.y - h / 2;
+
+  const txMin = Math.floor(x0 / 256);
+  const txMax = Math.floor((x0 + w) / 256);
+  const tyMin = Math.floor(y0 / 256);
+  const tyMax = Math.floor((y0 + h) / 256);
+
+  const frag = document.createDocumentFragment();
+  for (let tx = txMin; tx <= txMax; tx++) {
+    const wrapX = ((tx % maxTile) + maxTile) % maxTile;
+    for (let ty = tyMin; ty <= tyMax; ty++) {
+      if (ty < 0 || ty >= maxTile) continue;
+      const img = document.createElement('img');
+      img.className = 'tile';
+      img.style.left = Math.round(tx * 256 - x0) + 'px';
+      img.style.top = Math.round(ty * 256 - y0) + 'px';
+      img.src = '/tiles/' + z + '/' + wrapX + '/' + ty + '.png';
+      img.onerror = () => {
+        tileErrors++;
+        if (tileErrors >= 3) {
+          const n = by('notice');
+          n.hidden = false;
+          n.textContent = 'Impossible de charger les tuiles OpenStreetMap. Vérifiez votre connexion Internet.';
+        }
+      };
+      frag.appendChild(img);
+    }
+  }
+  tilesEl.innerHTML = '';
+  tilesEl.appendChild(frag);
+
+  markerEl.innerHTML = '';
+  if (state.marker) {
+    const mp = project(state.marker.lat, state.marker.lon, z);
+    const wrap = document.createElement('div');
+    wrap.className = 'marker-wrap';
+    wrap.style.left = Math.round(mp.x - x0) + 'px';
+    wrap.style.top = Math.round(mp.y - y0) + 'px';
+    wrap.innerHTML = '<div class="marker-label">' + state.marker.nom + '</div><div class="marker-pin"></div>';
+    markerEl.appendChild(wrap);
+  }
+
+  by('external').href = 'https://www.openstreetmap.org/#map=' + z + '/' + state.lat.toFixed(4) + '/' + state.lon.toFixed(4);
+}
+
+function afficher() {
+  const v = by('cities').value;
+  if (v !== '') {
+    const [nom, lat, lon] = places[Number(v)];
+    state = { lat, lon, zoom: 13, marker: { nom, lat, lon } };
+  } else {
+    const decalageOuest = !document.body.classList.contains('explore');
+    state = { lat: 34.1, lon: decalageOuest ? 7.4 : 9.5, zoom: 6, marker: null };
+  }
+  renderMap();
+}
+
+// Déplacement à la souris (pan)
+let drag = null;
+by('map').addEventListener('mousedown', e => {
+  drag = { sx: e.clientX, sy: e.clientY, center: project(state.lat, state.lon, state.zoom) };
+  by('map').classList.add('dragging');
+});
+window.addEventListener('mousemove', e => {
+  if (!drag) return;
+  const nx = drag.center.x - (e.clientX - drag.sx);
+  const ny = drag.center.y - (e.clientY - drag.sy);
+  const pos = unproject(nx, ny, state.zoom);
+  state.lat = pos.lat;
+  state.lon = pos.lon;
+  renderMap();
+});
+window.addEventListener('mouseup', () => {
+  drag = null;
+  by('map').classList.remove('dragging');
+});
+
+// Zoom molette et boutons + / -
+by('map').addEventListener('wheel', e => {
+  e.preventDefault();
+  const dz = e.deltaY < 0 ? 1 : -1;
+  state.zoom = Math.max(5, Math.min(18, state.zoom + dz));
+  renderMap();
+}, { passive: false });
+by('zoomIn').onclick = () => { state.zoom = Math.min(18, state.zoom + 1); renderMap(); };
+by('zoomOut').onclick = () => { state.zoom = Math.max(5, state.zoom - 1); renderMap(); };
+window.addEventListener('resize', renderMap);
+
+by('cities').onchange = afficher;
+by('reset').onclick = () => { by('cities').value = ''; afficher(); };
+afficher();
+by('guest').onclick = () => { document.body.classList.add('explore'); afficher(); };
+by('back').onclick = () => { document.body.classList.remove('explore'); afficher(); };
+by('show').onchange = e => by('pwd').type = e.target.checked ? 'text' : 'password';
+by('form').onsubmit = e => {
+  e.preventDefault();
+  by('pwd').value = '';
+  by('feedback').textContent = 'Aperçu de la carte. La connexion est gérée par JavaFX.';
+};
+by('register').onclick = () => by('feedback').textContent = 'L’inscription se fait dans le module de comptes JavaFX.';
+</script>
+</body>
+</html>

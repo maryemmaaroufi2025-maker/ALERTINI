@@ -4,3 +4,107 @@
 .button { -fx-background-color: #1b5e20; -fx-text-fill: white; -fx-padding: 9 18; }
 .button:focused { -fx-border-color: #f9a825; -fx-border-width: 2; }
 .erreur { -fx-text-fill: #b3261e; }
+
+/* ===== Thème ALERTINI (carte OSM) ===== */
+.button {
+    -fx-background-color: #1b5e20;
+    -fx-text-fill: white;
+    -fx-padding: 9 18;
+    -fx-cursor: hand;
+}
+
+.button:focused {
+    -fx-border-color: #f9a825;
+    -fx-border-width: 2;
+}
+
+.erreur {
+    -fx-text-fill: #b3261e;
+    -fx-font-size: 13px;
+}
+
+/* Styles de la carte flottante ALERTINI sur OpenStreetMap */
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 18;
+    -fx-border-color: #c1d9c9;
+    -fx-border-radius: 18;
+    -fx-padding: 24 28 22 28;
+    -fx-effect: dropshadow(gaussian, rgba(22, 59, 40, 0.22), 24, 0, 0, 6);
+}
+
+.brand-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #165b38;
+}
+
+.card-title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #153c2d;
+    -fx-padding: 2 0 4 0;
+}
+
+.field-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #153c2d;
+}
+
+.input-field {
+    -fx-background-color: white;
+    -fx-border-color: #82988a;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 10;
+}
+
+.combo-field {
+    -fx-background-color: white;
+    -fx-border-color: #82988a;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 2 4;
+}
+
+.btn-primary {
+    -fx-background-color: #175b3b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7;
+    -fx-padding: 10 16;
+    -fx-cursor: hand;
+}
+
+.btn-secondary {
+    -fx-background-color: white;
+    -fx-text-fill: #175b3b;
+    -fx-font-weight: bold;
+    -fx-border-color: #175b3b;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 9 16;
+    -fx-cursor: hand;
+}
+
+.btn-back {
+    -fx-background-color: white;
+    -fx-text-fill: #175b3b;
+    -fx-font-weight: bold;
+    -fx-border-color: #c1d9c9;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-padding: 8 14;
+    -fx-effect: dropshadow(gaussian, rgba(22, 59, 40, 0.18), 10, 0, 0, 3);
+    -fx-cursor: hand;
+}
+
+.link-btn {
+    -fx-text-fill: #175b3b;
+    -fx-underline: true;
+}
+
+.profil-scroll { -fx-background-color: transparent; -fx-background: #f3f8f4; }
+.profil-scroll > .viewport { -fx-background-color: #f3f8f4; }
+.progress-bar { -fx-pref-height: 10; }

@@ -26,6 +26,14 @@ public class AuthService {
         connecte.setZone(zone);
         dao.enregistrer(connecte);
     }
+    public void changerMotDePasse(String ancien, String nouveau, String confirmation) {
+        if (!connecte.verifierMotDePasse(ancien)) throw new IllegalArgumentException("Ancien mot de passe incorrect.");
+        if (nouveau.length() < 8) throw new IllegalArgumentException("Le nouveau mot de passe doit avoir au moins 8 caractères.");
+        if (!nouveau.equals(confirmation)) throw new IllegalArgumentException("La confirmation ne correspond pas.");
+        connecte.setMotDePasseHache(MotDePasse.hacher(nouveau));
+        dao.enregistrer(connecte);
+    }
+
     public Utilisateur connecter(String email, String mdp) {
         Utilisateur u = dao.chercherParEmail(email.trim())
                 .filter(x -> x.verifierMotDePasse(mdp))
