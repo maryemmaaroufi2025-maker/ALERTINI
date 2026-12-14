@@ -3,262 +3,241 @@ package View;
 import Service.ChatBotGestionnaire;
 import models.Meteo;
 
-import java.util.ArrayList;
-
+import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.ScrollPane;
 import javafx.scene.control.TextField;
-
 import javafx.scene.layout.BorderPane;
-import javafx.scene.layout.FlowPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.VBox;
 
+import java.io.File;
+import java.net.URL;
+import java.util.ArrayList;
+import java.util.Locale;
+
+
 public class ChatBotView {
+    private  ChatBotGestionnaire gestionnaire;
+    private  ArrayList<String> idsZones;
 
-    private ChatBotGestionnaire gestionnaire;
-    private BorderPane root;
+    private final BorderPane root = new BorderPane();
+    private final VBox messages = new VBox(10);
+    private final ScrollPane scroll = new ScrollPane(messages);
+    private final TextField champQuestion = new TextField();
+    private final Button boutonEnvoyer = new Button("Envoyer ➤");
 
-    private ComboBox<String> comboGouvernorat;
-    private Label lblTemperature;
-    private Label lblDescription;
-    private Label lblMiseAJour;
-    private TextField champDate;
-    private Button btnRechercherMeteo;
-
-    private VBox zoneMessages;
-    private ScrollPane scrollMessages;
-    private TextField champQuestion;
-    private Button btnEnvoyer;
-    private FlowPane zoneQuestionsSuggerees;
+    private final ComboBox<String> choixZone = new ComboBox<>();
+    private final Label temperature = new Label("--");
+    private final Label condition = new Label("Pas de donnée");
+    private final Label majMeteo = new Label("");
+    private final TextField champDate = new TextField();
+    private final Button boutonMeteo = new Button("Rechercher météo");
+    private final Label erreurDate = new Label();
 
     public ChatBotView(ChatBotGestionnaire gestionnaire) {
         this.gestionnaire = gestionnaire;
-        this.root = new BorderPane();
-        initialiserComposants();
-        remplirListes();
-        configurerEvenements();
+        this.idsZones = gestionnaire.getIdsZones();
+        chargerFeuilleDeStyle();
+        construire();
+        if (!idsZones.isEmpty()) {
+            choixZone.getSelectionModel().select(0);
+            zoneChangee();                                    // affiche la meteo de la premiere zone
+        }
+        ajouterMessage("Bonjour ! Posez-moi une question sur les coupures de votre zone, "
+                + "la consommation ou la météo.", false);
     }
 
-    private void initialiserComposants() {
-        root.getStyleClass().add("root-container");
+    public BorderPane getRoot() { return root; }
 
+    /** Selectionne une zone (par exemple celle de l'utilisateur connecte). */
+    public void choisirZone(String idZone) {
+        int i = idsZones.indexOf(idZone);
+        if (i >= 0) {
+            choixZone.getSelectionModel().select(i);
+            zoneChangee();
+        }
+    }
+
+    // ------------------------------------------------------------------ construction
+
+    private void chargerFeuilleDeStyle() {
+        URL css = getClass().getResource("/alertini.css");
+        if (css != null) {
+            root.getStylesheets().add(css.toExternalForm());
+        } else if (new File("alertini.css").exists()) {          // secours : fichier a la racine du projet
+            root.getStylesheets().add(new File("alertini.css").toURI().toString());
+        } else {
+            System.err.println("alertini.css introuvable : l'ecran s'affichera sans style.");
+        }
+    }
+
+    private void construire() {
+        root.getStyleClass().add("page");
+
+        // ----- en-tete
         Label titre = new Label("Assistant virtuel Alertini");
-        titre.getStyleClass().add("titre-principal");
-        Label sousTitre = new Label("Posez vos questions sur l'électricité, les coupures ou la météo");
-        sousTitre.getStyleClass().add("sous-titre");
-        VBox zoneTitre = new VBox(titre, sousTitre);
-        zoneTitre.getStyleClass().add("zone-titre");
-        root.setTop(zoneTitre);
+        titre.getStyleClass().add("titre-page");
+        Label sous = new Label("Posez vos questions sur l'électricité, les coupures ou la météo");
+        sous.getStyleClass().add("sous-titre");
+        VBox entete = new VBox(2, titre, sous);
+        entete.setPadding(new Insets(0, 0, 14, 0));
+        root.setTop(entete);
 
-        zoneMessages = new VBox();
-        zoneMessages.getStyleClass().add("zone-messages");
-        scrollMessages = new ScrollPane(zoneMessages);
-        scrollMessages.setFitToWidth(true);
-        scrollMessages.getStyleClass().add("scroll-messages");
-        VBox.setVgrow(scrollMessages, Priority.ALWAYS);
-        zoneMessages.heightProperty().addListener((obs, ancien, nouveau) -> scrollMessages.setVvalue(1.0));
-        ajouterMessage("Bonjour ! Posez-moi une question sur les coupures de votre zone, la consommation ou la météo.", false);
+        // ----- carte de discussion (gauche)
+        scroll.getStyleClass().add("zone-messages");
+        scroll.setFitToWidth(true);
+        scroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+        messages.getStyleClass().add("liste-messages");
+        messages.heightProperty().addListener((obs, ancien, nouveau) -> scroll.setVvalue(1.0));
+        VBox.setVgrow(scroll, Priority.ALWAYS);
 
-        champQuestion = new TextField();
         champQuestion.setPromptText("Écrivez votre question ici...");
-        champQuestion.getStyleClass().add("champ-question");
-        champQuestion.setMaxWidth(Double.MAX_VALUE);
+        champQuestion.getStyleClass().add("champ-texte");
+        champQuestion.setOnAction(e -> envoyer());
         HBox.setHgrow(champQuestion, Priority.ALWAYS);
+        boutonEnvoyer.getStyleClass().add("bouton-principal");
+        boutonEnvoyer.setOnAction(e -> envoyer());
+        HBox saisie = new HBox(10, champQuestion, boutonEnvoyer);
+        saisie.setAlignment(Pos.CENTER);
 
-        btnEnvoyer = new Button("Envoyer");
-        btnEnvoyer.getStyleClass().add("bouton-envoyer");
-
-        HBox barreSaisie = new HBox(champQuestion, btnEnvoyer);
-        barreSaisie.getStyleClass().add("barre-saisie");
-
-        VBox carteChat = new VBox(scrollMessages, barreSaisie);
+        VBox carteChat = new VBox(12, scroll, saisie);
         carteChat.getStyleClass().add("carte");
-        HBox.setHgrow(carteChat, Priority.ALWAYS);
+        root.setCenter(carteChat);
 
+        // ----- colonne de droite
+        root.setRight(construireColonneDroite());
+        BorderPane.setMargin(carteChat, new Insets(0, 16, 0, 0));
+    }
+
+    private VBox construireColonneDroite() {
+        // --- carte meteo
         Label titreMeteo = new Label("Météo de la zone");
-        titreMeteo.getStyleClass().add("carte-titre");
+        titreMeteo.getStyleClass().add("titre-carte");
 
-        comboGouvernorat = new ComboBox<>();
-        comboGouvernorat.setMaxWidth(Double.MAX_VALUE);
+        for (String id : idsZones) choixZone.getItems().add(gestionnaire.getLibelleZone(id));
+        choixZone.getStyleClass().add("liste-zones");
+        choixZone.setMaxWidth(Double.MAX_VALUE);
+        choixZone.setOnAction(e -> zoneChangee());
 
-        lblTemperature = new Label("-");
-        lblTemperature.getStyleClass().add("temperature");
-        lblDescription = new Label("-");
-        lblDescription.getStyleClass().add("condition");
-        lblMiseAJour = new Label("");
-        lblMiseAJour.getStyleClass().add("mise-a-jour");
+        temperature.getStyleClass().add("meteo-temperature");
+        condition.getStyleClass().add("meteo-condition");
+        majMeteo.getStyleClass().add("meteo-maj");
+        VBox bloc = new VBox(2, temperature, condition, majMeteo);
+        bloc.setAlignment(Pos.CENTER);
 
-        VBox blocTemperature = new VBox(lblTemperature, lblDescription, lblMiseAJour);
-        blocTemperature.getStyleClass().add("bloc-temperature");
-
-        champDate = new TextField();
         champDate.setPromptText("Date (JJ/MM/AAAA)");
-        champDate.getStyleClass().add("champ-question");
+        champDate.getStyleClass().add("champ-texte");
+        champDate.setOnAction(e -> rechercherMeteo());
         HBox.setHgrow(champDate, Priority.ALWAYS);
-        champDate.setMaxWidth(Double.MAX_VALUE);
+        boutonMeteo.getStyleClass().add("bouton-secondaire");
+        boutonMeteo.setOnAction(e -> rechercherMeteo());
+        boutonMeteo.setMinWidth(Button.USE_PREF_SIZE);          // evite que le texte soit tronque
+        HBox ligneDate = new HBox(8, champDate, boutonMeteo);
+        ligneDate.setAlignment(Pos.CENTER);
 
-        btnRechercherMeteo = new Button("Rechercher météo");
-        btnRechercherMeteo.getStyleClass().add("bouton-secondaire");
+        erreurDate.getStyleClass().add("message-erreur");
+        masquerErreur();
 
-        HBox barreDate = new HBox(champDate, btnRechercherMeteo);
-        barreDate.getStyleClass().add("barre-date");
-
-        VBox carteMeteo = new VBox(titreMeteo, comboGouvernorat, blocTemperature, barreDate);
+        VBox carteMeteo = new VBox(10, titreMeteo, choixZone, bloc, ligneDate, erreurDate);
         carteMeteo.getStyleClass().add("carte");
-        carteMeteo.getStyleClass().add("carte-droite");
 
-        Label titreQuestions = new Label("Questions suggérées");
-        titreQuestions.getStyleClass().add("carte-titre");
-
-        zoneQuestionsSuggerees = new FlowPane();
-        zoneQuestionsSuggerees.getStyleClass().add("zone-chips");
-
-        VBox carteQuestions = new VBox(titreQuestions, zoneQuestionsSuggerees);
-        carteQuestions.getStyleClass().add("carte");
-        carteQuestions.getStyleClass().add("carte-droite");
-
-        VBox colonneDroite = new VBox(carteMeteo, carteQuestions);
-        colonneDroite.getStyleClass().add("colonne-droite");
-        colonneDroite.setPrefWidth(300);
-        colonneDroite.setMinWidth(300);
-        colonneDroite.setMaxWidth(300);
-
-        HBox contenu = new HBox(carteChat, colonneDroite);
-        contenu.getStyleClass().add("contenu");
-        root.setCenter(contenu);
-    }
-
-    private void remplirListes() {
-        ArrayList<String> questions = gestionnaire.getListeQuestions();
-        ArrayList<String> dejaVues = new ArrayList<>();
-        for (int i = 0; i < questions.size(); i++) {
-            String q = questions.get(i);
-            if (!dejaVues.contains(q)) {
-                dejaVues.add(q);
-                Button chip = new Button(q);
-                chip.getStyleClass().add("chip");
-                chip.setOnAction(e -> envoyerQuestion(q));
-                zoneQuestionsSuggerees.getChildren().add(chip);
-            }
+        // --- carte suggestions
+        Label titreSugg = new Label("Questions suggérées");
+        titreSugg.getStyleClass().add("titre-carte");
+        VBox suggestions = new VBox(8, titreSugg);
+        suggestions.getStyleClass().add("carte");
+        for (String q : new String[]{"Y a-t-il une coupure dans ma zone ?", "Quand revient le courant ?",
+                "Quelle est la météo à Tunis ?", "Comment confirmer une coupure ?", "Où aller pendant une coupure ?"}) {
+            Button b = new Button(q);
+            b.getStyleClass().add("suggestion");
+            b.setOnAction(e -> { champQuestion.setText(q); envoyer(); });
+            suggestions.getChildren().add(b);
         }
 
-        ArrayList<Meteo> meteos = gestionnaire.getListeMeteo();
-        for (int i = 0; i < meteos.size(); i++) {
-            Meteo m = meteos.get(i);
-            String zone = m.getGouvernorat() + " - " + m.getDelegation();
-            if (!comboGouvernorat.getItems().contains(zone)) {
-                comboGouvernorat.getItems().add(zone);
-            }
-        }
-
-        if (!comboGouvernorat.getItems().isEmpty()) {
-            comboGouvernorat.getSelectionModel().selectFirst();
-            afficherMeteoSelectionnee();
-        }
+        VBox droite = new VBox(14, carteMeteo, suggestions);
+        droite.setPrefWidth(330);
+        droite.setMinWidth(330);
+        return droite;
     }
 
-    private void configurerEvenements() {
-        btnEnvoyer.setOnAction(e -> traiterEnvoiQuestion());
-        champQuestion.setOnAction(e -> traiterEnvoiQuestion());
+    // ------------------------------------------------------------------ actions
 
-        comboGouvernorat.setOnAction(e -> afficherMeteoSelectionnee());
-
-        btnRechercherMeteo.setOnAction(e -> rechercherMeteoParDate());
-        champDate.setOnAction(e -> rechercherMeteoParDate());
+    private String idZoneSelectionnee() {
+        int i = choixZone.getSelectionModel().getSelectedIndex();
+        return (i < 0 || i >= idsZones.size()) ? null : idsZones.get(i);
     }
 
-    private void traiterEnvoiQuestion() {
-        String question = champQuestion.getText();
-        envoyerQuestion(question);
-        champQuestion.setText("");
+    private void zoneChangee() {
+        String id = idZoneSelectionnee();
+        gestionnaire.setIdZoneCourante(id);
+        masquerErreur();
+        champDate.clear();
+        afficherMeteo(id == null ? null : gestionnaire.getMeteoParZone(id));
     }
 
-    private void envoyerQuestion(String question) {
-        if (question == null || question.trim().equals("")) {
+    private void rechercherMeteo() {
+        String id = idZoneSelectionnee();
+        String date = champDate.getText() == null ? "" : champDate.getText().trim();
+        if (id == null) return;
+        if (date.isEmpty()) {                                  // date vide : meteo la plus recente
+            masquerErreur();
+            afficherMeteo(gestionnaire.getMeteoParZone(id));
             return;
         }
-        ajouterMessage(question, true);
-        ajouterMessage(gestionnaire.repondre(question), false);
-    }
-
-    private void ajouterMessage(String texte, boolean estUtilisateur) {
-        Label bulle = new Label(texte);
-        bulle.setWrapText(true);
-        bulle.setMaxWidth(420);
-        if (estUtilisateur) {
-            bulle.getStyleClass().add("bulle-utilisateur");
-        } else {
-            bulle.getStyleClass().add("bulle-assistant");
-        }
-
-        HBox ligne = new HBox(bulle);
-        if (estUtilisateur) {
-            ligne.setAlignment(Pos.CENTER_RIGHT);
-        } else {
-            ligne.setAlignment(Pos.CENTER_LEFT);
-        }
-        zoneMessages.getChildren().add(ligne);
-    }
-
-    // partie de la création de l'affichage des informations météo de la zone sélectionnée
-    private void afficherMeteoSelectionnee() {
-        String zoneChoisie = comboGouvernorat.getValue();
-        if (zoneChoisie == null || zoneChoisie.equals("")) {
+        if (Meteo.parserDate(date) == null) {
+            montrerErreur("Format attendu : JJ/MM/AAAA");
             return;
         }
-
-        Meteo derniere = null;
-        ArrayList<Meteo> meteos = gestionnaire.getListeMeteo();
-        for (int i = 0; i < meteos.size(); i++) {
-            Meteo m = meteos.get(i);
-            if (zoneChoisie.equals(m.getGouvernorat() + " - " + m.getDelegation())) {
-                derniere = m;
-            }
-        }
-
-        afficherMeteo(derniere);
-    }
-
-    private void rechercherMeteoParDate() {
-        String zoneChoisie = comboGouvernorat.getValue();
-        String dateSaisie = champDate.getText();
-        if (zoneChoisie == null || dateSaisie == null || dateSaisie.trim().equals("")) {
-            afficherMeteoSelectionnee();
+        Meteo m = gestionnaire.getMeteoParZoneEtDate(id, date);
+        if (m == null) {
+            montrerErreur("Aucune météo enregistrée pour cette date.");
             return;
         }
-
-        Meteo trouvee = null;
-        ArrayList<Meteo> meteos = gestionnaire.getListeMeteo();
-        for (int i = 0; i < meteos.size(); i++) {
-            Meteo m = meteos.get(i);
-            if (zoneChoisie.equals(m.getGouvernorat() + " - " + m.getDelegation())
-                    && dateSaisie.trim().equals(m.getDateMaj())) {
-                trouvee = m;
-            }
-        }
-
-        afficherMeteo(trouvee);
+        masquerErreur();
+        afficherMeteo(m);
     }
 
     private void afficherMeteo(Meteo m) {
-        if (m == null) {
-            lblTemperature.setText("-");
-            lblDescription.setText("Pas de donnée pour cette date");
-            lblMiseAJour.setText("");
-        } else {
-            lblTemperature.setText(m.getTemperatureC() + " °C");
-            lblDescription.setText(m.getCondition());
-            lblMiseAJour.setText("Mis à jour : " + m.getDateMaj());
-        }
+        temperature.setText(m == null ? "--" : String.format(Locale.US, "%.1f °C", m.getTemperatureC()));
+        condition.setText(m == null ? "Pas de donnée" : m.getCondition());
+        majMeteo.setText(m == null ? "" : "Mise à jour : " + m.getDateMaj());
     }
 
-    // partie de la création du getter getRoot() utilisé par ChatBotDemoApp
-    public BorderPane getRoot() {
-        return root;
+    private void montrerErreur(String texte) {
+        erreurDate.setText(texte);
+        erreurDate.setVisible(true);
+        erreurDate.setManaged(true);
+    }
+
+    private void masquerErreur() {
+        erreurDate.setText("");
+        erreurDate.setVisible(false);
+        erreurDate.setManaged(false);
+    }
+
+    private void envoyer() {
+        String question = champQuestion.getText();
+        if (question == null || question.trim().isEmpty()) {
+            ajouterMessage("Veuillez saisir une question.", false);
+            return;
+        }
+        ajouterMessage(question.trim(), true);
+        champQuestion.clear();
+        ajouterMessage(gestionnaire.repondre(question, idZoneSelectionnee()), false);
+    }
+
+    private void ajouterMessage(String texte, boolean moi) {
+        Label bulle = new Label(texte);
+        bulle.setWrapText(true);
+        bulle.setMaxWidth(420);
+        bulle.getStyleClass().addAll("bulle", moi ? "bulle-moi" : "bulle-bot");
+        HBox ligne = new HBox(bulle);
+        ligne.setAlignment(moi ? Pos.CENTER_RIGHT : Pos.CENTER_LEFT);
+        messages.getChildren().add(ligne);
     }
 }

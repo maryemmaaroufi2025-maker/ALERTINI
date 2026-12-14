@@ -1,27 +1,22 @@
 package View;
 
 import Service.ChatBotGestionnaire;
+
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
+/** Lanceur autonome de l'ecran assistant (Working directory = dossier du projet). */
 public class ChatBotDemoApp extends Application {
-
     @Override
-    public void start(Stage primaryStage) throws Exception {
+    public void start(Stage stage) {
         ChatBotGestionnaire gestionnaire = new ChatBotGestionnaire();
-        gestionnaire.chargerQuestionsReponses();
-        gestionnaire.chargerMeteo();
-
-        ChatBotView vue = new ChatBotView(gestionnaire);
-        Scene scene = new Scene(vue.getRoot(), 950, 620);
-        scene.getStylesheets().add(new java.io.File("alertini.css").toURI().toString());
-        primaryStage.setTitle("Assistant Virtuel de Alertini - ");
-        primaryStage.setScene(scene);
-        primaryStage.show();
+        gestionnaire.chargerQuestionsReponsesCSV("data/questions_reponses.csv");
+        gestionnaire.chargerMeteoCSV("data/meteo.csv");
+        stage.setScene(new Scene(new ChatBotView(gestionnaire).getRoot(), 960, 560));
+        stage.setTitle("Alertini - Assistant virtuel");
+        stage.show();
     }
 
-    public static void main(String[] args) {
-        launch(args);
-    }
+    public static void main(String[] args) { launch(args); }
 }
