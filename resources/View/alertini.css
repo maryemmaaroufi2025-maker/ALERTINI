@@ -1,0 +1,199 @@
+/* Fond général de l'application */
+.root-container {
+    -fx-background-color: #F3F7F5;
+    -fx-padding: 20 24 24 24;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* Titre */
+.zone-titre {
+    -fx-spacing: 4;
+    -fx-padding: 0 0 14 0;
+}
+
+.titre-principal {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #14533B;
+}
+
+.sous-titre {
+    -fx-font-size: 13px;
+    -fx-text-fill: #3F5C4E;
+}
+
+/* Disposition générale */
+.contenu {
+    -fx-spacing: 16;
+}
+
+.colonne-droite {
+    -fx-spacing: 16;
+}
+
+/* Cartes blanches */
+.carte {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #DCE8E1;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+
+.carte-droite {
+    -fx-padding: 16;
+    -fx-spacing: 12;
+}
+
+.carte-titre {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1F3A2E;
+}
+
+/* Zone de discussion */
+.scroll-messages {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-messages > .viewport {
+    -fx-background-color: transparent;
+}
+
+.zone-messages {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12 12 0 0;
+    -fx-padding: 20;
+    -fx-spacing: 16;
+}
+
+.bulle-assistant {
+    -fx-background-color: #DDEFE5;
+    -fx-background-radius: 12;
+    -fx-text-fill: #1F3A2E;
+    -fx-font-size: 13px;
+    -fx-padding: 12 16;
+}
+
+.bulle-utilisateur {
+    -fx-background-color: #1E6F50;
+    -fx-background-radius: 12;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-padding: 12 16;
+}
+
+/* Barre de saisie */
+.barre-saisie {
+    -fx-spacing: 10;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14 20;
+    -fx-border-color: #E3EDE7 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+.champ-question {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #C7DDD0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 9 12;
+    -fx-font-size: 13px;
+    -fx-text-fill: #1F3A2E;
+    -fx-prompt-text-fill: #7D968A;
+}
+
+.champ-question:focus {
+    -fx-border-color: #1E6F50;
+    -fx-border-width: 1.5;
+}
+
+.bouton-envoyer {
+    -fx-background-color: #1E6F50;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 9 18;
+    -fx-cursor: hand;
+}
+
+.bouton-envoyer:hover {
+    -fx-background-color: #16563E;
+}
+
+/* Carte météo */
+.combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #C7DDD0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 13px;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #1F3A2E;
+}
+
+.bloc-temperature {
+    -fx-alignment: CENTER;
+    -fx-spacing: 2;
+    -fx-padding: 6 0 6 0;
+}
+
+.temperature {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #14533B;
+}
+
+.condition {
+    -fx-font-size: 13px;
+    -fx-text-fill: #1F3A2E;
+}
+
+.mise-a-jour {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6B8478;
+}
+
+.barre-date {
+    -fx-spacing: 8;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.bouton-secondaire {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #C7DDD0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #1F3A2E;
+    -fx-font-size: 12px;
+    -fx-padding: 9 10;
+    -fx-cursor: hand;
+}
+
+.bouton-secondaire:hover {
+    -fx-background-color: #EEF7F2;
+}
+
+/* Questions suggérées */
+.zone-chips {
+    -fx-hgap: 8;
+    -fx-vgap: 8;
+}
+
+.chip {
+    -fx-background-color: #DDEFE5;
+    -fx-background-radius: 14;
+    -fx-text-fill: #14533B;
+    -fx-font-size: 12px;
+    -fx-padding: 5 12;
+    -fx-cursor: hand;
+}
+
+.chip:hover {
+    -fx-background-color: #C6E5D3;
+}
