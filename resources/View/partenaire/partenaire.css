@@ -1,0 +1,22 @@
+.partenaire { -fx-font-family: "Segoe UI", sans-serif; -fx-font-size: 14px; -fx-background-color: #eef6ee; -fx-accent: #22643e; }
+.partenaire .scroll-pane, .partenaire .scroll-pane > .viewport { -fx-background-color: #eef6ee; }
+.partenaire .label { -fx-text-fill: #183e2c; }
+.partenaire .barre { -fx-background-color: #deeee1; -fx-border-color: transparent transparent #c4d8ca transparent; -fx-padding: 12 25; }
+.partenaire .marque { -fx-font-size: 23px; -fx-font-weight: bold; }
+.partenaire .titre { -fx-font-size: 32px; -fx-font-weight: bold; }
+.partenaire .section { -fx-font-size: 21px; -fx-font-weight: bold; }
+.partenaire .panneau { -fx-background-color: white; -fx-background-radius: 14; -fx-padding: 19; }
+.partenaire .carte { -fx-background-color: #fcfdfb; -fx-border-color: #d6e2d8; -fx-background-radius: 8; -fx-border-radius: 8; -fx-padding: 12; }
+.partenaire .type { -fx-background-color: #e4f1e3; -fx-background-radius: 9; -fx-padding: 2 8; -fx-font-size: 12px; }
+.partenaire .nom { -fx-font-weight: bold; -fx-font-size: 16px; }
+.partenaire .zone { -fx-text-fill: #526c5c; }
+.partenaire .champ { -fx-font-weight: bold; }
+.partenaire .primaire { -fx-background-color: #165c37; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand; }
+.partenaire .primaire:hover { -fx-background-color: #13472e; }
+
+.partenaire .contact { -fx-background-color: #f1f7f1; -fx-background-radius: 8; -fx-padding: 12; }
+.partenaire .sous-titre { -fx-font-size: 16px; -fx-font-weight: bold; }
+.partenaire .coordonnee { -fx-text-fill: #295c41; -fx-font-size: 13px; }
+.partenaire .text-field, .partenaire .combo-box-base {
+    -fx-focus-color: #29764b; -fx-faint-focus-color: #29764b20;
+}
