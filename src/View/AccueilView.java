@@ -93,28 +93,7 @@ public class AccueilView {
                 new ArrayList<>(new UtilisateurDAO().lister())).getView()));
 
         ajouterBouton(boutons, "Mon profil", () -> MainApp.afficher("profil"));
-        //ajout dapres membre5 : Bouton vers Lieux de repli & Statistiques (Membre 5)
-        Button btnServicesStats = Style.boutonSecondaire("Lieux de repli & Stats");
-        btnServicesStats.setOnAction(e -> {
-            Scene scene = page.getScene();
-            LieuStatService statService = new LieuStatService();
-            ServicesStatsController statsController = new ServicesStatsController(statService);
 
-            ArrayList<Coupure> coupures = new ArrayList<>();
-            ArrayList<Utilisateur> utilisateurs = new ArrayList<>();
-
-            Parent contenuStats = new ServicesStatsView(statsController, coupures, utilisateurs).getView();
-
-            Button retour = Style.boutonSecondaire("Retour à l'accueil");
-            retour.setOnAction(ev -> scene.setRoot(creer()));
-
-            VBox ecran = new VBox(10, retour, contenuStats);
-            VBox.setVgrow(contenuStats, Priority.ALWAYS);
-            ecran.setStyle(Style.PAGE);
-            scene.setRoot(ecran);
-        });
-        boutons.getChildren().add(btnServicesStats);
-       //fin ajout membre 5
 
         if (session.estAdmin()) {   // réservé à l'administrateur
             ajouterBouton(boutons, "Tableau de bord", () -> {
