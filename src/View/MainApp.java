@@ -84,7 +84,18 @@ public class MainApp extends Application {
             Utilisateur u = AuthService.getConnecte();    // qui s'est connecté
             session.ouvrirSession(u.getIdUtilisateur(), u.getNom(), u.getRole(),
                     u.getZone().getIdZone());
-            ecran = new AccueilView(session, notifications).creer();
+            if ("PARTENAIRE".equals(u.getRole())
+                    && "VALIDE".equals(u.getStatutCompte())) {
+                PartenaireView partenaire = new PartenaireView();
+
+                var quitter = Style.boutonSecondaire("Se déconnecter");
+                quitter.setOnAction(e -> MainApp.deconnecter());
+                partenaire.setBottom(quitter);
+
+                ecran = partenaire;
+            } else {
+                ecran = new AccueilView(session, notifications).creer();
+            }
         } else {
             try {                                         // lit le fichier .fxml
                 ecran = FXMLLoader.load(MainApp.class.getResource("/View/" + vue + ".fxml"));

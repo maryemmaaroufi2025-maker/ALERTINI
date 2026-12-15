@@ -8,7 +8,8 @@ import javafx.scene.image.Image;              // une image
 import javafx.scene.image.ImageView;          // le cadre de l'image
 import javafx.scene.layout.VBox;              // boîte en colonne
 import javafx.scene.web.WebView;              // affiche une page web (la carte)
-import java.net.URL;                          // adresse d'un fichier
+import java.net.URL;// adresse d'un fichier
+import models.Utilisateur;                       // pour lire le statut du compte
 
 public class ConnexionController {
     @FXML private TextField email;
@@ -39,7 +40,15 @@ public class ConnexionController {
 
     @FXML private void seConnecter() {
         try {
-            new AuthService().connecter(email.getText(), motDePasse.getText());
+            Utilisateur u = new AuthService().connecter(email.getText(), motDePasse.getText());
+            // un partenaire non validé n'entre pas : on lui explique pourquoi
+            if ("PARTENAIRE".equals(u.getRole()) && !"VALIDE".equals(u.getStatutCompte())) {
+                AuthService.deconnecter();                       // on annule la connexion
+                message.setText("EN_ATTENTE".equals(u.getStatutCompte())
+                        ? "Votre compte partenaire est en attente de validation par l'administrateur."
+                        : "Votre compte partenaire a été refusé par l'administrateur.");
+                return;                                          // on reste sur la connexion
+            }
             MainApp.afficher("accueil");
         } catch (IllegalArgumentException e) {
             message.setText(e.getMessage());  // e-mail ou mot de passe faux
